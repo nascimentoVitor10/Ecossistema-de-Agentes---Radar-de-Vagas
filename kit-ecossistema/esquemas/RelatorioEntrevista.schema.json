@@ -1,0 +1,181 @@
+{
+  "$defs": {
+    "Cabecalho": {
+      "additionalProperties": false,
+      "properties": {
+        "versao_contrato": {
+          "const": "1.0",
+          "default": "1.0",
+          "title": "Versao Contrato",
+          "type": "string"
+        },
+        "modulo": {
+          "minLength": 1,
+          "title": "Modulo",
+          "type": "string"
+        },
+        "gerado_em": {
+          "format": "date-time",
+          "title": "Gerado Em",
+          "type": "string"
+        },
+        "id_formando": {
+          "minLength": 1,
+          "title": "Id Formando",
+          "type": "string"
+        }
+      },
+      "required": [
+        "modulo",
+        "gerado_em",
+        "id_formando"
+      ],
+      "title": "Cabecalho",
+      "type": "object"
+    },
+    "NotaCompetencia": {
+      "additionalProperties": false,
+      "properties": {
+        "competencia": {
+          "minLength": 1,
+          "title": "Competencia",
+          "type": "string"
+        },
+        "nota": {
+          "maximum": 10,
+          "minimum": 0,
+          "title": "Nota",
+          "type": "number"
+        },
+        "comentario": {
+          "default": "",
+          "title": "Comentario",
+          "type": "string"
+        }
+      },
+      "required": [
+        "competencia",
+        "nota"
+      ],
+      "title": "NotaCompetencia",
+      "type": "object"
+    },
+    "PerguntaAvaliada": {
+      "additionalProperties": false,
+      "properties": {
+        "pergunta": {
+          "minLength": 1,
+          "title": "Pergunta",
+          "type": "string"
+        },
+        "tipo": {
+          "enum": [
+            "tecnica",
+            "comportamental",
+            "situacional",
+            "sobre_empresa"
+          ],
+          "title": "Tipo",
+          "type": "string"
+        },
+        "competencia": {
+          "minLength": 1,
+          "title": "Competencia",
+          "type": "string"
+        },
+        "resposta": {
+          "title": "Resposta",
+          "type": "string"
+        },
+        "nota": {
+          "maximum": 10,
+          "minimum": 0,
+          "title": "Nota",
+          "type": "integer"
+        },
+        "feedback": {
+          "minLength": 1,
+          "title": "Feedback",
+          "type": "string"
+        }
+      },
+      "required": [
+        "pergunta",
+        "tipo",
+        "competencia",
+        "resposta",
+        "nota",
+        "feedback"
+      ],
+      "title": "PerguntaAvaliada",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "cabecalho": {
+      "$ref": "#/$defs/Cabecalho"
+    },
+    "id_vaga": {
+      "minLength": 1,
+      "title": "Id Vaga",
+      "type": "string"
+    },
+    "perguntas": {
+      "items": {
+        "$ref": "#/$defs/PerguntaAvaliada"
+      },
+      "minItems": 1,
+      "title": "Perguntas",
+      "type": "array"
+    },
+    "notas_competencia": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/NotaCompetencia"
+      },
+      "title": "Notas Competencia",
+      "type": "array"
+    },
+    "nota_geral": {
+      "maximum": 10,
+      "minimum": 0,
+      "title": "Nota Geral",
+      "type": "number"
+    },
+    "pontos_fortes": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "Pontos Fortes",
+      "type": "array"
+    },
+    "pontos_melhorar": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "Pontos Melhorar",
+      "type": "array"
+    },
+    "recomendacoes": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "Recomendacoes",
+      "type": "array"
+    }
+  },
+  "required": [
+    "cabecalho",
+    "id_vaga",
+    "perguntas",
+    "nota_geral"
+  ],
+  "title": "RelatorioEntrevista",
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$comment": "Contrato do ecossistema, versão 1.0"
+}

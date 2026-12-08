@@ -1,0 +1,151 @@
+{
+  "$defs": {
+    "Cabecalho": {
+      "additionalProperties": false,
+      "properties": {
+        "versao_contrato": {
+          "const": "1.0",
+          "default": "1.0",
+          "title": "Versao Contrato",
+          "type": "string"
+        },
+        "modulo": {
+          "minLength": 1,
+          "title": "Modulo",
+          "type": "string"
+        },
+        "gerado_em": {
+          "format": "date-time",
+          "title": "Gerado Em",
+          "type": "string"
+        },
+        "id_formando": {
+          "minLength": 1,
+          "title": "Id Formando",
+          "type": "string"
+        }
+      },
+      "required": [
+        "modulo",
+        "gerado_em",
+        "id_formando"
+      ],
+      "title": "Cabecalho",
+      "type": "object"
+    },
+    "PerguntaPreparo": {
+      "additionalProperties": false,
+      "properties": {
+        "pergunta": {
+          "minLength": 1,
+          "title": "Pergunta",
+          "type": "string"
+        },
+        "tipo": {
+          "enum": [
+            "tecnica",
+            "comportamental",
+            "situacional",
+            "sobre_empresa"
+          ],
+          "title": "Tipo",
+          "type": "string"
+        },
+        "competencia": {
+          "minLength": 1,
+          "title": "Competencia",
+          "type": "string"
+        },
+        "o_que_se_avalia": {
+          "minLength": 1,
+          "title": "O Que Se Avalia",
+          "type": "string"
+        },
+        "resposta_formando": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Resposta Formando"
+        },
+        "feedback": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Feedback"
+        }
+      },
+      "required": [
+        "pergunta",
+        "tipo",
+        "competencia",
+        "o_que_se_avalia"
+      ],
+      "title": "PerguntaPreparo",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "cabecalho": {
+      "$ref": "#/$defs/Cabecalho"
+    },
+    "id_vaga": {
+      "minLength": 1,
+      "title": "Id Vaga",
+      "type": "string"
+    },
+    "perguntas": {
+      "items": {
+        "$ref": "#/$defs/PerguntaPreparo"
+      },
+      "minItems": 1,
+      "title": "Perguntas",
+      "type": "array"
+    },
+    "topicos_revisao": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "Topicos Revisao",
+      "type": "array"
+    },
+    "perguntas_ao_entrevistador": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "Perguntas Ao Entrevistador",
+      "type": "array"
+    },
+    "checklist": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "Checklist",
+      "type": "array"
+    }
+  },
+  "required": [
+    "cabecalho",
+    "id_vaga",
+    "perguntas"
+  ],
+  "title": "PlanoPreparacaoEntrevista",
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$comment": "Contrato do ecossistema, versão 1.0"
+}

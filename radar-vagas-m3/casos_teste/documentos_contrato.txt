@@ -1,0 +1,11 @@
+ConjuntoVagas
+Curriculo
+Lacunas
+PerfilCarreira
+PlanoEstudos
+PlanoIntegracao
+PlanoPreparacaoEntrevista
+RegistroProgresso
+RelatorioAderencia
+RelatorioEntrevista
+VagaAlvo

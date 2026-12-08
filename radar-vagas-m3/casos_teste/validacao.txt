@@ -1,0 +1,21 @@
+Aprovado: saídas de radar_vagas conformes ao contrato (0 aviso(s)).
+OK    saidas/f01/relatorio_aderencia.json: RelatorioAderencia (contrato 1.0)
+
+1 de 1 arquivo(s) válido(s).
+OK    saidas/f01/lacunas.json: Lacunas (contrato 1.0)
+
+1 de 1 arquivo(s) válido(s).
+Aprovado: saídas de radar_vagas conformes ao contrato (0 aviso(s)).
+OK    saidas/f02/relatorio_aderencia.json: RelatorioAderencia (contrato 1.0)
+
+1 de 1 arquivo(s) válido(s).
+OK    saidas/f02/lacunas.json: Lacunas (contrato 1.0)
+
+1 de 1 arquivo(s) válido(s).
+Aprovado: saídas de radar_vagas conformes ao contrato (0 aviso(s)).
+OK    saidas/f03/relatorio_aderencia.json: RelatorioAderencia (contrato 1.0)
+
+1 de 1 arquivo(s) válido(s).
+OK    saidas/f03/lacunas.json: Lacunas (contrato 1.0)
+
+1 de 1 arquivo(s) válido(s).

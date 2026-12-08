@@ -1,0 +1,233 @@
+{
+  "descricao": "Respostas que cada formando fictício daria nas conversas com os agentes. Use-as para simular o formando nos testes. Os currículos de f01, f02 e f03 estão em exemplos/<id>/curriculo.json; os formandos f04 a f15 servem apenas para o orientador de carreira.",
+  "formandos": [
+    {
+      "id_formando": "f01",
+      "nome": "Larissa Moreira Prado",
+      "respostas": {
+        "apresentacao": "Sou a Larissa, moro na Serra e estou no último ano de Sistemas de Informação no Ifes - Campus Serra. Comecei o curso em fevereiro de 2023 e devo concluir em dezembro de 2026.",
+        "interesses": "Gosto de descobrir coisas olhando para os dados, de fazer gráficos e de usar estatística para responder perguntas. Não me empolgo muito com montar servidores ou mexer em infraestrutura.",
+        "disciplinas": "As que eu mais gostei foram Banco de Dados, Inteligência Artificial e Probabilidade e Estatística.",
+        "experiencias": "Fui bolsista de iniciação científica de agosto de 2024 a julho de 2025, no próprio Ifes. Eu coletava e limpava microdados abertos de matrículas em Python com pandas e fazia análise exploratória e testes estatísticos sobre evasão, com gráficos no Matplotlib. Apresentei o relatório final na jornada de iniciação científica do campus. Depois, de março a dezembro de 2025, fui monitora de Banco de Dados: atendia alunos com dúvidas de SQL e modelagem, no PostgreSQL, e montava listas de exercícios. Atendia uns 40 alunos por semestre.",
+        "projetos": "Fiz um painel de indicadores de matrícula com Python, pandas e Plotly, que mostra a evolução de matrículas e evasão por curso; usei na apresentação da iniciação científica. Também fiz, na disciplina de IA, um classificador de chamados de suporte com scikit-learn, que teve acurácia de 0,82 no conjunto de teste. Os dois estão no meu GitHub, exemplo-larissa.",
+        "habilidades": "SQL e Python eu diria que estou no nível intermediário, pandas também. Estatística intermediário. Power BI eu só fiz um curso online, então básico. Git eu uso o básico nos meus projetos. Acho que me comunico bem, a monitoria ajudou nisso.",
+        "idiomas_certificacoes": "Inglês intermediário, leio bem documentação. Não tenho certificações.",
+        "preferencias": "Prefiro trabalho híbrido ou remoto, na Serra ou em Vitória.",
+        "objetivo": "Quero uma vaga de analista de dados júnior.",
+        "contato": "E-mail larissa.prado@example.com."
+      }
+    },
+    {
+      "id_formando": "f02",
+      "nome": "Diego Andrade Rocha",
+      "respostas": {
+        "apresentacao": "Sou o Diego, moro na Serra e curso Sistemas de Informação no Ifes - Campus Serra desde agosto de 2022; a previsão de conclusão é dezembro de 2026.",
+        "interesses": "Gosto de construir sistemas, principalmente a parte de servidor e as APIs. Tenho curiosidade sobre arquitetura de software. Prefiro mexer com regra de negócio a mexer com tela.",
+        "disciplinas": "Programação Orientada a Objetos, Desenvolvimento Web e Engenharia de Software.",
+        "experiencias": "Desde junho de 2025 faço estágio de desenvolvimento web na Sinergia Sistemas Ltda. Mantenho telas e rotas de um sistema interno em Django, com PostgreSQL, e corrijo defeitos que a equipe de suporte registra. Em seis meses corrigi 25 defeitos.",
+        "projetos": "Na disciplina de Desenvolvimento Web fiz uma API REST de agendamento de salas de aula, com Django, Django REST Framework e SQLite, que tem autenticação e verifica conflitos de horário. Também fiz um jogo da forca em Java, em modo texto, com orientação a objetos. Estão no GitHub, exemplo-diego.",
+        "habilidades": "Python intermediário, Java intermediário, Git intermediário. Django eu ainda considero básico, porque só uso o que o estágio pede. SQL básico. Docker básico, uso o ambiente do estágio. Trabalho bem em equipe.",
+        "idiomas_certificacoes": "Inglês básico. Nenhuma certificação.",
+        "preferencias": "Presencial ou híbrido, na Serra, em Vitória ou em Vila Velha.",
+        "objetivo": "Desenvolvedor back-end júnior em Python.",
+        "contato": "E-mail diego.rocha@example.com."
+      }
+    },
+    {
+      "id_formando": "f03",
+      "nome": "Tainá Ribeiro Costa",
+      "respostas": {
+        "apresentacao": "Sou a Tainá, moro na Serra e estou no meio do curso de Sistemas de Informação no Ifes - Campus Serra; comecei em fevereiro de 2024 e devo terminar em dezembro de 2027.",
+        "interesses": "Gosto de redes, de servidores Linux e de automatizar tarefas. Também me interesso por segurança.",
+        "disciplinas": "Redes de Computadores, Sistemas Operacionais e Segurança da Informação.",
+        "experiencias": "Fui monitora de Redes de Computadores de agosto a dezembro de 2025, ajudando nas práticas de configuração de rede no laboratório, com Linux e Cisco Packet Tracer. Antes, de maio de 2024 a junho de 2025, fiz suporte de TI voluntário na Associação Comunitária Bairro Novo: cuidava dos computadores e da rede, instalava sistemas e fazia cópias de segurança, em Linux e Windows. Reorganizei a rede da associação e deixei cópias de segurança semanais funcionando.",
+        "projetos": "Tenho um servidor Linux em casa com serviços em contêineres Docker e cópias de segurança automatizadas por Shell script. Também escrevi scripts de cópia de segurança incremental com rsync que mandam um relatório por e-mail. Esses projetos não estão publicados.",
+        "habilidades": "Linux intermediário, redes intermediário, Docker básico, Shell script básico, Python básico. Tenho experiência em atendimento ao usuário. Nunca usei Git de verdade.",
+        "idiomas_certificacoes": "Inglês intermediário. Tenho a certificação Linux Essentials, do Linux Professional Institute, de 2025.",
+        "preferencias": "Remoto ou híbrido, na Serra ou em Vitória.",
+        "objetivo": "Estágio em infraestrutura e DevOps.",
+        "contato": "E-mail taina.costa@example.com."
+      }
+    },
+    {
+      "id_formando": "f04",
+      "nome": "Rafael Souza Lima",
+      "respostas": {
+        "apresentacao": "Sou o Rafael, estou no sétimo período de Sistemas de Informação.",
+        "interesses": "Gosto muito de design e de ver o resultado visual do que eu programo. Me preocupo com a experiência de quem usa o sistema.",
+        "disciplinas": "Desenvolvimento Web e Interação Humano-Computador.",
+        "experiencias": "Fiz alguns sites para pequenos comércios do bairro como freelancer.",
+        "projetos": "Um site de receitas em React que consome uma API pública.",
+        "habilidades": "HTML, CSS e JavaScript intermediário, React básico, Git básico.",
+        "idiomas_certificacoes": "Inglês intermediário.",
+        "preferencias": "Remoto.",
+        "objetivo": "Ainda estou em dúvida entre front-end e design de interfaces."
+      }
+    },
+    {
+      "id_formando": "f05",
+      "nome": "Juliana Teixeira Alves",
+      "respostas": {
+        "apresentacao": "Sou a Juliana, estou terminando Sistemas de Informação.",
+        "interesses": "Na disciplina de Engenharia de Software, a parte de que mais gostei foi testes. Gosto de achar falhas e pensar nos casos que ninguém previu.",
+        "disciplinas": "Engenharia de Software e Programação.",
+        "experiencias": "Ajudei a testar o sistema de um projeto de extensão, registrando defeitos numa planilha.",
+        "projetos": "Escrevi testes com pytest para um trabalho de Estruturas de Dados.",
+        "habilidades": "Python básico, pytest básico, SQL básico.",
+        "idiomas_certificacoes": "Inglês básico.",
+        "preferencias": "Híbrido.",
+        "objetivo": "Quero trabalhar com qualidade, mas não sei se existe vaga de entrada."
+      }
+    },
+    {
+      "id_formando": "f06",
+      "nome": "Bruno Henrique Faria",
+      "respostas": {
+        "apresentacao": "Sou o Bruno, estou no quinto período de Sistemas de Informação e moro em Vila Velha.",
+        "interesses": "Gosto de entender como os sistemas são atacados e como se defendem. Passo horas resolvendo desafios de captura de bandeira (CTF) na internet.",
+        "disciplinas": "Segurança da Informação, Redes de Computadores e Sistemas Operacionais.",
+        "experiencias": "Ainda não trabalhei na área. Participei de duas competições de CTF universitárias com colegas do curso.",
+        "projetos": "Montei um laboratório em máquinas virtuais com Kali Linux e uma máquina vulnerável para praticar varredura de portas com Nmap e análise de tráfego com Wireshark.",
+        "habilidades": "Linux intermediário, redes básico, Python básico, Nmap e Wireshark básico.",
+        "idiomas_certificacoes": "Inglês intermediário. Estou estudando para uma certificação introdutória de segurança, mas ainda não fiz a prova.",
+        "preferencias": "Presencial ou híbrido, em Vitória ou Vila Velha.",
+        "objetivo": "Quero um estágio para começar em segurança."
+      }
+    },
+    {
+      "id_formando": "f07",
+      "nome": "Camila Rocha Bastos",
+      "respostas": {
+        "apresentacao": "Sou a Camila, termino Sistemas de Informação este ano e moro em Cariacica.",
+        "interesses": "Gosto de resolver o problema das pessoas na hora e de explicar tecnologia para quem não é da área. Não me vejo programando o dia inteiro.",
+        "disciplinas": "Sistemas Operacionais, Arquitetura de Computadores e Redes de Computadores.",
+        "experiencias": "Trabalhei um ano como atendente na assistência técnica de informática do meu tio, formatando computadores, instalando programas e atendendo clientes no balcão.",
+        "projetos": "Fiz um manual ilustrado de configuração de impressoras em rede para a secretaria da escola onde minha mãe trabalha.",
+        "habilidades": "Windows intermediário, montagem e manutenção de computadores intermediário, redes básico, Linux básico. Tenho paciência e me comunico bem.",
+        "idiomas_certificacoes": "Inglês básico.",
+        "preferencias": "Presencial, na Grande Vitória.",
+        "objetivo": "Quero começar logo a trabalhar, de preferência atendendo usuários."
+      }
+    },
+    {
+      "id_formando": "f08",
+      "nome": "Eduardo Martins Viana",
+      "respostas": {
+        "apresentacao": "Sou o Eduardo, estou no último período de Sistemas de Informação e moro na Serra.",
+        "interesses": "Gosto de fazer os dados chegarem limpos e organizados aonde precisam. Me interesso mais pelo encanamento dos dados do que pelos gráficos no final.",
+        "disciplinas": "Banco de Dados, Sistemas Distribuídos e Programação.",
+        "experiencias": "Fui bolsista de um projeto de extensão em que automatizei a carga diária de planilhas de uma cooperativa num banco PostgreSQL.",
+        "projetos": "Fiz um pipeline em Python que coleta dados de uma API pública de clima, trata com pandas e grava num banco, agendado com cron. Quero aprender Airflow.",
+        "habilidades": "Python intermediário, SQL intermediário, pandas intermediário, Linux básico, Docker básico.",
+        "idiomas_certificacoes": "Inglês intermediário.",
+        "preferencias": "Remoto ou híbrido.",
+        "objetivo": "Fico entre engenharia de dados e análise de dados, mas gosto mais da parte de preparar os dados."
+      }
+    },
+    {
+      "id_formando": "f09",
+      "nome": "Fernanda Lopes Carvalho",
+      "respostas": {
+        "apresentacao": "Sou a Fernanda, estou concluindo Sistemas de Informação e moro em Vitória.",
+        "interesses": "Gosto de conversar com as pessoas para entender o que elas precisam e transformar isso em algo que a equipe possa construir. Programo, mas não é o que mais me anima.",
+        "disciplinas": "Engenharia de Software, Análise e Projeto de Sistemas e Gestão de Projetos.",
+        "experiencias": "Na empresa júnior do curso, levantei os requisitos de um sistema de agendamento para uma clínica: entrevistei a recepção, escrevi as histórias de usuário e validei os protótipos com a cliente.",
+        "projetos": "Fiz os protótipos de telas desse sistema no Figma e o diagrama de casos de uso.",
+        "habilidades": "Levantamento de requisitos intermediário, UML intermediário, Figma básico, SQL básico, Scrum básico. Me comunico bem e organizo bem as reuniões.",
+        "idiomas_certificacoes": "Inglês intermediário. Espanhol básico.",
+        "preferencias": "Híbrido, em Vitória.",
+        "objetivo": "Analista de requisitos ou de negócios."
+      }
+    },
+    {
+      "id_formando": "f10",
+      "nome": "Gabriel Nunes Pereira",
+      "respostas": {
+        "apresentacao": "Sou o Gabriel, estou no quarto período de Sistemas de Informação e moro na Serra.",
+        "interesses": "Gosto de lógica e de fazer programas que resolvem problemas. Me divirto com exercícios de maratona de programação.",
+        "disciplinas": "Programação, Estruturas de Dados e Programação Orientada a Objetos.",
+        "experiencias": "Nunca trabalhei. Participei da maratona de programação do campus no ano passado.",
+        "projetos": "Um sistema de controle de biblioteca em Java, em modo texto, com cadastro de livros e empréstimos gravados em arquivo.",
+        "habilidades": "Java intermediário, Python básico, Git básico, SQL básico.",
+        "idiomas_certificacoes": "Inglês básico.",
+        "preferencias": "Presencial ou híbrido, perto da Serra.",
+        "objetivo": "Ainda não sei a área, mas quero um estágio para programar de verdade."
+      }
+    },
+    {
+      "id_formando": "f11",
+      "nome": "Helena Duarte Santos",
+      "respostas": {
+        "apresentacao": "Sou a Helena, estou no sexto período de Sistemas de Informação e moro em Vitória.",
+        "interesses": "Todo mundo diz que eu deveria ser desenvolvedora, mas o que eu mais gosto é de responder perguntas com dados. Também gosto de desenhar telas, então fico confusa.",
+        "disciplinas": "Probabilidade e Estatística, Mineração de Dados e Interação Humano-Computador.",
+        "experiencias": "Fui monitora de Probabilidade e Estatística por um semestre, tirando dúvidas e corrigindo listas.",
+        "projetos": "Fiz uma análise dos dados abertos de acidentes de trânsito do estado em Python, com gráficos em Seaborn, e um protótipo no Figma de um aplicativo para mostrar esses dados.",
+        "habilidades": "Python básico, pandas básico, estatística intermediário, Figma básico, Excel intermediário.",
+        "idiomas_certificacoes": "Inglês avançado.",
+        "preferencias": "Remoto.",
+        "objetivo": "Estou dividida entre dados e design de interfaces; queria entender melhor as duas opções."
+      }
+    },
+    {
+      "id_formando": "f12",
+      "nome": "Igor Alves Ribeiro",
+      "respostas": {
+        "apresentacao": "Sou o Igor, tenho 34 anos, trabalho há dez anos no setor financeiro de uma rede de lojas e estou terminando Sistemas de Informação à noite.",
+        "interesses": "No trabalho eu monto os relatórios de vendas e de inadimplência e gosto quando o gerente toma uma decisão com base num número que eu mostrei.",
+        "disciplinas": "Banco de Dados, Sistemas de Informação nas Organizações e Probabilidade e Estatística.",
+        "experiencias": "Assistente financeiro há dez anos. Automatizei o relatório mensal de inadimplência com tabelas dinâmicas e fórmulas no Excel, o que reduziu o fechamento de três dias para um.",
+        "projetos": "Na faculdade fiz um painel de vendas no Power BI com dados fictícios de uma loja.",
+        "habilidades": "Excel avançado, Power BI básico, SQL básico, Python básico.",
+        "idiomas_certificacoes": "Inglês básico.",
+        "preferencias": "Híbrido, em Vitória, porque tenho família e não quero mudar de cidade.",
+        "objetivo": "Quero mudar de área e sair do financeiro para trabalhar com TI, sem perder o que aprendi."
+      }
+    },
+    {
+      "id_formando": "f13",
+      "nome": "Jéssica Moura Lima",
+      "respostas": {
+        "apresentacao": "Sou a Jéssica, estou no quinto período de Sistemas de Informação e moro em Vila Velha.",
+        "interesses": "Sou muito detalhista. Nos trabalhos em grupo, sou eu quem acha os erros antes da entrega. Gosto de pensar em tudo o que pode dar errado.",
+        "disciplinas": "Engenharia de Software e Desenvolvimento Web.",
+        "experiencias": "Ainda não trabalhei na área. Fui voluntária na organização de um evento acadêmico, cuidando das inscrições.",
+        "projetos": "Escrevi casos de teste e testes automatizados com Selenium para o site de um trabalho de Desenvolvimento Web.",
+        "habilidades": "Python básico, Selenium básico, JavaScript básico, escrita de casos de teste intermediário.",
+        "idiomas_certificacoes": "Inglês intermediário.",
+        "preferencias": "Híbrido ou remoto.",
+        "objetivo": "Quero um estágio em que eu possa testar sistemas."
+      }
+    },
+    {
+      "id_formando": "f14",
+      "nome": "Leonardo Paiva Costa",
+      "respostas": {
+        "apresentacao": "Sou o Leonardo, estou terminando Sistemas de Informação e moro em Cariacica.",
+        "interesses": "Já trabalho com suporte e gosto, mas quero ir além de atender chamado: quero cuidar dos servidores, da nuvem e automatizar a infraestrutura.",
+        "disciplinas": "Redes de Computadores, Sistemas Distribuídos e Sistemas Operacionais.",
+        "experiencias": "Há dois anos sou técnico de suporte numa escola particular: atendo professores, mantenho os laboratórios e administro o servidor de arquivos Windows.",
+        "projetos": "Subi um site estático numa máquina virtual na nuvem usando a camada gratuita de um provedor e configurei o servidor web Nginx. Também escrevi scripts em PowerShell para criar contas de alunos em lote.",
+        "habilidades": "Windows Server intermediário, redes intermediário, Linux básico, PowerShell básico, Docker básico.",
+        "idiomas_certificacoes": "Inglês intermediário.",
+        "preferencias": "Presencial ou híbrido, na Grande Vitória.",
+        "objetivo": "Sair do suporte e ir para infraestrutura."
+      }
+    },
+    {
+      "id_formando": "f15",
+      "nome": "Marina Freitas Gomes",
+      "respostas": {
+        "apresentacao": "Sou a Marina, estou no quarto período de Sistemas de Informação e moro na Serra.",
+        "interesses": "Me importo com acessibilidade: minha irmã usa leitor de tela, e vejo como muitos sites são difíceis para ela. Gosto de fazer páginas que todo mundo consiga usar.",
+        "disciplinas": "Desenvolvimento Web e Interação Humano-Computador.",
+        "experiencias": "Não tenho experiência profissional. Fiz um curso online de acessibilidade na web.",
+        "projetos": "Refiz a página do grêmio estudantil em HTML, CSS e JavaScript, seguindo as recomendações de acessibilidade, e testei com um leitor de tela.",
+        "habilidades": "HTML intermediário, CSS intermediário, JavaScript básico, acessibilidade na web básico, Git básico.",
+        "idiomas_certificacoes": "Inglês intermediário.",
+        "preferencias": "Remoto ou híbrido.",
+        "objetivo": "Estágio em front-end, de preferência numa equipe que se importe com acessibilidade."
+      }
+    }
+  ]
+}

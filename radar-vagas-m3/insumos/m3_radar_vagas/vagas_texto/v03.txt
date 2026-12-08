@@ -1,0 +1,4 @@
+Cientista de Dados Pleno
+Atlântico Seguros S.A. — Vitória - ES
+
+A Atlântico Seguros busca cientista de dados pleno para o time de modelos de risco. Responsabilidades: Desenvolver modelos preditivos de sinistralidade; Colocar modelos em produção com o time de engenharia; Apresentar resultados para a diretoria. O que buscamos: Python avançado; Experiência sólida em machine learning (classificação e regressão); SQL intermediário; Experiência mínima de três anos na área; Spark (desejável). Benefícios: Plano de saúde; Participação nos lucros; Trabalho remoto.

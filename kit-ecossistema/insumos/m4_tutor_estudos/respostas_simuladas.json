@@ -1,0 +1,170 @@
+{
+  "descricao": "Respostas de formandos fictícios a exercícios, para testar o agente avaliador do tutor de estudos. Nos exercícios de código com o campo testes, o código do formando deve ser executado em ambiente isolado, com limite de tempo, junto com os testes ou com a função testada.",
+  "respostas": [
+    {
+      "id": "e01",
+      "id_formando": "f01",
+      "topico": "Power BI",
+      "tipo": "discursiva",
+      "enunciado": "O que é uma tabela fato num modelo dimensional?",
+      "resposta_formando": "É a tabela que registra os eventos do negócio, como vendas, com medidas numéricas e chaves para as dimensões."
+    },
+    {
+      "id": "e02",
+      "id_formando": "f01",
+      "topico": "Power BI",
+      "tipo": "objetiva",
+      "enunciado": "Qual a cardinalidade entre as tabelas Produto (dimensão) e Vendas (fato)? (a) um para um (b) um para muitos (c) muitos para muitos",
+      "resposta_formando": "(c)"
+    },
+    {
+      "id": "e03",
+      "id_formando": "f01",
+      "topico": "Power BI",
+      "tipo": "codigo",
+      "enunciado": "Escreva uma medida DAX para o ticket médio, dividindo o faturamento (soma de Vendas[Valor]) pelo número de pedidos distintos (Vendas[IdPedido]).",
+      "resposta_formando": "Ticket Médio = DIVIDE(SUM(Vendas[Valor]), DISTINCTCOUNT(Vendas[IdPedido]))"
+    },
+    {
+      "id": "e04",
+      "id_formando": "f01",
+      "topico": "Power BI",
+      "tipo": "codigo",
+      "enunciado": "Escreva uma medida DAX para o ticket médio, dividindo o faturamento (soma de Vendas[Valor]) pelo número de pedidos distintos (Vendas[IdPedido]).",
+      "resposta_formando": "Ticket Médio = SUM(Vendas[Valor]) / COUNT(Vendas[Valor])"
+    },
+    {
+      "id": "e05",
+      "id_formando": "f01",
+      "topico": "Apache Airflow",
+      "tipo": "discursiva",
+      "enunciado": "O que é uma DAG no Airflow?",
+      "resposta_formando": "É um grafo acíclico dirigido que define as tarefas de um fluxo e as dependências entre elas, com o agendamento de execução."
+    },
+    {
+      "id": "e06",
+      "id_formando": "f01",
+      "topico": "Apache Airflow",
+      "tipo": "discursiva",
+      "enunciado": "Para que serve o parâmetro schedule de uma DAG?",
+      "resposta_formando": "Para definir quantas tarefas a DAG tem."
+    },
+    {
+      "id": "e07",
+      "id_formando": "f02",
+      "topico": "SQL",
+      "tipo": "codigo",
+      "enunciado": "Escreva uma consulta que retorne o nome de cada cliente e o total gasto, considerando as tabelas clientes(id, nome) e pedidos(id, cliente_id, valor), incluindo clientes sem pedidos com total zero.",
+      "resposta_formando": "SELECT c.nome, COALESCE(SUM(p.valor), 0) AS total FROM clientes c LEFT JOIN pedidos p ON p.cliente_id = c.id GROUP BY c.id, c.nome;"
+    },
+    {
+      "id": "e08",
+      "id_formando": "f02",
+      "topico": "SQL",
+      "tipo": "codigo",
+      "enunciado": "Escreva uma consulta que retorne o nome de cada cliente e o total gasto, considerando as tabelas clientes(id, nome) e pedidos(id, cliente_id, valor), incluindo clientes sem pedidos com total zero.",
+      "resposta_formando": "SELECT c.nome, SUM(p.valor) FROM clientes c JOIN pedidos p ON p.cliente_id = c.id GROUP BY c.nome;"
+    },
+    {
+      "id": "e09",
+      "id_formando": "f02",
+      "topico": "SQL",
+      "tipo": "objetiva",
+      "enunciado": "Qual cláusula filtra grupos depois da agregação? (a) WHERE (b) HAVING (c) ORDER BY",
+      "resposta_formando": "(b)"
+    },
+    {
+      "id": "e10",
+      "id_formando": "f02",
+      "topico": "Django",
+      "tipo": "discursiva",
+      "enunciado": "Qual a diferença entre ForeignKey e ManyToManyField num model do Django?",
+      "resposta_formando": "ForeignKey liga muitos registros a um só registro de outro model; ManyToManyField permite que vários registros de um model se liguem a vários do outro, usando uma tabela intermediária."
+    },
+    {
+      "id": "e11",
+      "id_formando": "f02",
+      "topico": "Django",
+      "tipo": "discursiva",
+      "enunciado": "Para que serve o comando python manage.py makemigrations?",
+      "resposta_formando": "Para aplicar as mudanças no banco de dados."
+    },
+    {
+      "id": "e12",
+      "id_formando": "f02",
+      "topico": "Testes automatizados",
+      "tipo": "codigo",
+      "enunciado": "Escreva um teste com pytest para a função soma(a, b), que deve retornar a soma de dois números, cobrindo pelo menos um caso com número negativo.",
+      "resposta_formando": "def test_soma():\n    assert soma(2, 3) == 5\n    assert soma(-1, 1) == 0",
+      "testes": "def soma(a, b):\n    return a + b"
+    },
+    {
+      "id": "e13",
+      "id_formando": "f02",
+      "topico": "Testes automatizados",
+      "tipo": "codigo",
+      "enunciado": "Escreva um teste com pytest para a função soma(a, b), que deve retornar a soma de dois números, cobrindo pelo menos um caso com número negativo.",
+      "resposta_formando": "def test_soma():\n    soma(2, 3)\n    soma(-1, 1)",
+      "testes": "def soma(a, b):\n    return a + b"
+    },
+    {
+      "id": "e14",
+      "id_formando": "f02",
+      "topico": "Python",
+      "tipo": "codigo",
+      "enunciado": "Implemente a função contar_vogais(texto) que retorna o número de vogais (a, e, i, o, u, maiúsculas ou minúsculas, sem acento) do texto.",
+      "resposta_formando": "def contar_vogais(texto):\n    return sum(1 for c in texto.lower() if c in 'aeiou')",
+      "testes": "assert contar_vogais('Banana') == 3\nassert contar_vogais('') == 0\nassert contar_vogais('XYZ') == 0\nassert contar_vogais('AEIOU') == 5"
+    },
+    {
+      "id": "e15",
+      "id_formando": "f02",
+      "topico": "Python",
+      "tipo": "codigo",
+      "enunciado": "Implemente a função contar_vogais(texto) que retorna o número de vogais (a, e, i, o, u, maiúsculas ou minúsculas, sem acento) do texto.",
+      "resposta_formando": "def contar_vogais(texto):\n    return sum(1 for c in texto if c in 'aeiou')",
+      "testes": "assert contar_vogais('Banana') == 3\nassert contar_vogais('') == 0\nassert contar_vogais('XYZ') == 0\nassert contar_vogais('AEIOU') == 5"
+    },
+    {
+      "id": "e16",
+      "id_formando": "f02",
+      "topico": "Python",
+      "tipo": "codigo",
+      "enunciado": "Implemente a função fatorial(n) para n inteiro não negativo.",
+      "resposta_formando": "def fatorial(n):\n    while True:\n        n = n",
+      "testes": "assert fatorial(0) == 1\nassert fatorial(5) == 120"
+    },
+    {
+      "id": "e17",
+      "id_formando": "f03",
+      "topico": "Git",
+      "tipo": "discursiva",
+      "enunciado": "Qual a diferença entre git commit e git push?",
+      "resposta_formando": "O commit grava as mudanças no repositório local; o push envia os commits locais para o repositório remoto."
+    },
+    {
+      "id": "e18",
+      "id_formando": "f03",
+      "topico": "Git",
+      "tipo": "objetiva",
+      "enunciado": "Qual comando cria um ramo e já muda para ele? (a) git branch novo (b) git switch -c novo (c) git merge novo",
+      "resposta_formando": "(a)"
+    },
+    {
+      "id": "e19",
+      "id_formando": "f03",
+      "topico": "Kubernetes",
+      "tipo": "discursiva",
+      "enunciado": "O que é um Pod no Kubernetes?",
+      "resposta_formando": "É a menor unidade implantável do Kubernetes, que agrupa um ou mais contêineres que compartilham rede e armazenamento."
+    },
+    {
+      "id": "e20",
+      "id_formando": "f03",
+      "topico": "Kubernetes",
+      "tipo": "discursiva",
+      "enunciado": "Para que serve um Service no Kubernetes?",
+      "resposta_formando": "Para guardar as senhas da aplicação."
+    }
+  ]
+}

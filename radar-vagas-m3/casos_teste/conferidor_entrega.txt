@@ -1,0 +1,22 @@
+
+Arquivos do repositório
+  ✅ README.md presente
+  ✅ Versão do Agno fixada em pyproject.toml
+  ✅ .env.exemplo presente
+  ✅ .env fora do repositório
+  ✅ casos_teste/ presente
+
+Saídas dos formandos do kit
+  ✅ saidas/f01: conformes ao contrato
+  ✅ saidas/f02: conformes ao contrato
+  ✅ saidas/f03: conformes ao contrato
+
+Relatório
+  ✅ relatorio/relatorio.typ presente
+  ✅ Relatório com 5 páginas de conteúdo (limite: 12)
+
+Checklist
+  ⚠️  CHECKLIST.md: 6 de 40 itens marcados
+       → Marque os itens à medida que forem concluídos.
+
+Tudo pronto para entregar (1 aviso(s)). Lembre-se também dos itens que não são conferidos por código, no CHECKLIST.md.

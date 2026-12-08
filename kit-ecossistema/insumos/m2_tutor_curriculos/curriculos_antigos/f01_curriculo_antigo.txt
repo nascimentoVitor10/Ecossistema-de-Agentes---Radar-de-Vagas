@@ -1,0 +1,13 @@
+LARISSA M. PRADO
+larissa.prado@example.com | Serra - ES | github: exemplo-larissa
+
+Estudante de sistemas de informação (Ifes Serra, 2023 - ...)
+
+Experiências:
+* Iniciação científica no Ifes, ago/2024 - atual -> dados de matrícula e evasão, python, pandas, gráficos
+* monitora de banco de dados (comecei em março/2025), SQL e postgres
+
+projetos: painel de matrículas (plotly) ; classificador de chamados (sklearn, trabalho de IA)
+
+sei: python, sql, pandas, estatistica, um pouco de power bi, git
+ingles intermediario

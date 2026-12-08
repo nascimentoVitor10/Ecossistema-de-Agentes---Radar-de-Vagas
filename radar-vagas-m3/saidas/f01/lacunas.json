@@ -1,0 +1,708 @@
+{
+  "cabecalho": {
+    "versao_contrato": "1.0",
+    "modulo": "radar_vagas",
+    "gerado_em": "2026-11-27T02:55:43.591530Z",
+    "id_formando": "f01"
+  },
+  "id_vaga_alvo": "v04",
+  "itens": [
+    {
+      "habilidade": "Linux",
+      "nivel_atual": "nenhum",
+      "nivel_necessario": "avancado",
+      "prioridade": "alta",
+      "obrigatoria": true,
+      "frequencia": 9,
+      "vagas_relacionadas": [
+        "v14",
+        "v15",
+        "v16",
+        "v17",
+        "v18",
+        "v19",
+        "v24",
+        "v26",
+        "vf03"
+      ]
+    },
+    {
+      "habilidade": "Redes de computadores",
+      "nivel_atual": "nenhum",
+      "nivel_necessario": "intermediario",
+      "prioridade": "alta",
+      "obrigatoria": true,
+      "frequencia": 6,
+      "vagas_relacionadas": [
+        "v14",
+        "v15",
+        "v18",
+        "v19",
+        "v24",
+        "vf03"
+      ]
+    },
+    {
+      "habilidade": "Docker",
+      "nivel_atual": "nenhum",
+      "nivel_necessario": "basico",
+      "prioridade": "alta",
+      "obrigatoria": true,
+      "frequencia": 10,
+      "vagas_relacionadas": [
+        "v05",
+        "v07",
+        "v10",
+        "v15",
+        "v17",
+        "v23",
+        "v24",
+        "v25",
+        "vf02",
+        "vf03"
+      ]
+    },
+    {
+      "habilidade": "Atendimento ao usuário",
+      "nivel_atual": "nenhum",
+      "nivel_necessario": "basico",
+      "prioridade": "alta",
+      "obrigatoria": true,
+      "frequencia": 3,
+      "vagas_relacionadas": [
+        "v19",
+        "v24",
+        "v26"
+      ]
+    },
+    {
+      "habilidade": "Power BI",
+      "nivel_atual": "basico",
+      "nivel_necessario": "avancado",
+      "prioridade": "alta",
+      "obrigatoria": true,
+      "frequencia": 3,
+      "vagas_relacionadas": [
+        "v02",
+        "v27",
+        "vf01"
+      ]
+    },
+    {
+      "habilidade": "Python",
+      "nivel_atual": "intermediario",
+      "nivel_necessario": "avancado",
+      "prioridade": "alta",
+      "obrigatoria": true,
+      "frequencia": 3,
+      "vagas_relacionadas": [
+        "v03",
+        "v10",
+        "v22"
+      ]
+    },
+    {
+      "habilidade": "SQL",
+      "nivel_atual": "intermediario",
+      "nivel_necessario": "avancado",
+      "prioridade": "alta",
+      "obrigatoria": true,
+      "frequencia": 3,
+      "vagas_relacionadas": [
+        "v05",
+        "v22",
+        "v27"
+      ]
+    },
+    {
+      "habilidade": "Windows",
+      "nivel_atual": "nenhum",
+      "nivel_necessario": "basico",
+      "prioridade": "alta",
+      "obrigatoria": true,
+      "frequencia": 3,
+      "vagas_relacionadas": [
+        "v14",
+        "v19",
+        "v26"
+      ]
+    },
+    {
+      "habilidade": "Kubernetes",
+      "nivel_atual": "nenhum",
+      "nivel_necessario": "intermediario",
+      "prioridade": "alta",
+      "obrigatoria": true,
+      "frequencia": 3,
+      "vagas_relacionadas": [
+        "v10",
+        "v16",
+        "vf03"
+      ]
+    },
+    {
+      "habilidade": "Django",
+      "nivel_atual": "nenhum",
+      "nivel_necessario": "intermediario",
+      "prioridade": "alta",
+      "obrigatoria": true,
+      "frequencia": 2,
+      "vagas_relacionadas": [
+        "v07",
+        "vf02"
+      ]
+    },
+    {
+      "habilidade": "Excel",
+      "nivel_atual": "nenhum",
+      "nivel_necessario": "avancado",
+      "prioridade": "alta",
+      "obrigatoria": true,
+      "frequencia": 2,
+      "vagas_relacionadas": [
+        "v01",
+        "v02"
+      ]
+    },
+    {
+      "habilidade": "Experiência profissional de 3 anos",
+      "nivel_atual": "nenhum",
+      "nivel_necessario": "basico",
+      "prioridade": "alta",
+      "obrigatoria": true,
+      "frequencia": 2,
+      "vagas_relacionadas": [
+        "v03",
+        "v16"
+      ]
+    },
+    {
+      "habilidade": "Java",
+      "nivel_atual": "nenhum",
+      "nivel_necessario": "intermediario",
+      "prioridade": "alta",
+      "obrigatoria": true,
+      "frequencia": 2,
+      "vagas_relacionadas": [
+        "v08",
+        "v23"
+      ]
+    },
+    {
+      "habilidade": "JavaScript",
+      "nivel_atual": "nenhum",
+      "nivel_necessario": "intermediario",
+      "prioridade": "alta",
+      "obrigatoria": true,
+      "frequencia": 2,
+      "vagas_relacionadas": [
+        "v11",
+        "v13"
+      ]
+    },
+    {
+      "habilidade": "Machine learning",
+      "nivel_atual": "nenhum",
+      "nivel_necessario": "basico",
+      "prioridade": "alta",
+      "obrigatoria": true,
+      "frequencia": 2,
+      "vagas_relacionadas": [
+        "v03",
+        "v21"
+      ]
+    },
+    {
+      "habilidade": "Shell script",
+      "nivel_atual": "nenhum",
+      "nivel_necessario": "basico",
+      "prioridade": "media",
+      "obrigatoria": true,
+      "frequencia": 3,
+      "vagas_relacionadas": [
+        "v14",
+        "v15",
+        "v24"
+      ]
+    },
+    {
+      "habilidade": "AWS",
+      "nivel_atual": "nenhum",
+      "nivel_necessario": "basico",
+      "prioridade": "media",
+      "obrigatoria": true,
+      "frequencia": 2,
+      "vagas_relacionadas": [
+        "v16",
+        "vf02"
+      ]
+    },
+    {
+      "habilidade": "CI/CD",
+      "nivel_atual": "nenhum",
+      "nivel_necessario": "basico",
+      "prioridade": "media",
+      "obrigatoria": true,
+      "frequencia": 2,
+      "vagas_relacionadas": [
+        "v16",
+        "v17"
+      ]
+    },
+    {
+      "habilidade": "pytest",
+      "nivel_atual": "nenhum",
+      "nivel_necessario": "basico",
+      "prioridade": "media",
+      "obrigatoria": true,
+      "frequencia": 2,
+      "vagas_relacionadas": [
+        "v07",
+        "v12"
+      ]
+    },
+    {
+      "habilidade": "Spring Boot",
+      "nivel_atual": "nenhum",
+      "nivel_necessario": "basico",
+      "prioridade": "media",
+      "obrigatoria": true,
+      "frequencia": 2,
+      "vagas_relacionadas": [
+        "v08",
+        "v23"
+      ]
+    },
+    {
+      "habilidade": "Terraform",
+      "nivel_atual": "nenhum",
+      "nivel_necessario": "basico",
+      "prioridade": "media",
+      "obrigatoria": true,
+      "frequencia": 2,
+      "vagas_relacionadas": [
+        "v16",
+        "vf03"
+      ]
+    },
+    {
+      "habilidade": "Testes automatizados",
+      "nivel_atual": "nenhum",
+      "nivel_necessario": "basico",
+      "prioridade": "media",
+      "obrigatoria": true,
+      "frequencia": 2,
+      "vagas_relacionadas": [
+        "v25",
+        "vf02"
+      ]
+    },
+    {
+      "habilidade": "APIs REST",
+      "nivel_atual": "nenhum",
+      "nivel_necessario": "basico",
+      "prioridade": "media",
+      "obrigatoria": true,
+      "frequencia": 1,
+      "vagas_relacionadas": [
+        "v08"
+      ]
+    },
+    {
+      "habilidade": "Banco de dados",
+      "nivel_atual": "nenhum",
+      "nivel_necessario": "basico",
+      "prioridade": "media",
+      "obrigatoria": true,
+      "frequencia": 1,
+      "vagas_relacionadas": [
+        "v09"
+      ]
+    },
+    {
+      "habilidade": "CSS",
+      "nivel_atual": "nenhum",
+      "nivel_necessario": "intermediario",
+      "prioridade": "media",
+      "obrigatoria": true,
+      "frequencia": 1,
+      "vagas_relacionadas": [
+        "v13"
+      ]
+    },
+    {
+      "habilidade": "DAX",
+      "nivel_atual": "nenhum",
+      "nivel_necessario": "basico",
+      "prioridade": "media",
+      "obrigatoria": true,
+      "frequencia": 1,
+      "vagas_relacionadas": [
+        "v02"
+      ]
+    },
+    {
+      "habilidade": "Disponibilidade à tarde",
+      "nivel_atual": "nenhum",
+      "nivel_necessario": "basico",
+      "prioridade": "media",
+      "obrigatoria": true,
+      "frequencia": 1,
+      "vagas_relacionadas": [
+        "v19"
+      ]
+    },
+    {
+      "habilidade": "Estatística",
+      "nivel_atual": "intermediario",
+      "nivel_necessario": "avancado",
+      "prioridade": "media",
+      "obrigatoria": true,
+      "frequencia": 1,
+      "vagas_relacionadas": [
+        "v22"
+      ]
+    },
+    {
+      "habilidade": "Experiência profissional de 3 anos em análise de dados",
+      "nivel_atual": "nenhum",
+      "nivel_necessario": "basico",
+      "prioridade": "media",
+      "obrigatoria": true,
+      "frequencia": 1,
+      "vagas_relacionadas": [
+        "v22"
+      ]
+    },
+    {
+      "habilidade": "Experiência profissional de 4 anos em desenvolvimento",
+      "nivel_atual": "nenhum",
+      "nivel_necessario": "basico",
+      "prioridade": "media",
+      "obrigatoria": true,
+      "frequencia": 1,
+      "vagas_relacionadas": [
+        "v10"
+      ]
+    },
+    {
+      "habilidade": "Experiência profissional de 6 anos",
+      "nivel_atual": "nenhum",
+      "nivel_necessario": "basico",
+      "prioridade": "media",
+      "obrigatoria": true,
+      "frequencia": 1,
+      "vagas_relacionadas": [
+        "v27"
+      ]
+    },
+    {
+      "habilidade": "FastAPI",
+      "nivel_atual": "nenhum",
+      "nivel_necessario": "basico",
+      "prioridade": "media",
+      "obrigatoria": true,
+      "frequencia": 1,
+      "vagas_relacionadas": [
+        "v10"
+      ]
+    },
+    {
+      "habilidade": "Formação superior em andamento",
+      "nivel_atual": "nenhum",
+      "nivel_necessario": "basico",
+      "prioridade": "media",
+      "obrigatoria": true,
+      "frequencia": 1,
+      "vagas_relacionadas": [
+        "v01"
+      ]
+    },
+    {
+      "habilidade": "HTML",
+      "nivel_atual": "nenhum",
+      "nivel_necessario": "intermediario",
+      "prioridade": "media",
+      "obrigatoria": true,
+      "frequencia": 1,
+      "vagas_relacionadas": [
+        "v13"
+      ]
+    },
+    {
+      "habilidade": "Levantamento de requisitos",
+      "nivel_atual": "nenhum",
+      "nivel_necessario": "basico",
+      "prioridade": "media",
+      "obrigatoria": true,
+      "frequencia": 1,
+      "vagas_relacionadas": [
+        "v20"
+      ]
+    },
+    {
+      "habilidade": "Liderança de equipes",
+      "nivel_atual": "nenhum",
+      "nivel_necessario": "basico",
+      "prioridade": "media",
+      "obrigatoria": true,
+      "frequencia": 1,
+      "vagas_relacionadas": [
+        "v27"
+      ]
+    },
+    {
+      "habilidade": "Lógica de programação",
+      "nivel_atual": "nenhum",
+      "nivel_necessario": "basico",
+      "prioridade": "media",
+      "obrigatoria": true,
+      "frequencia": 1,
+      "vagas_relacionadas": [
+        "v09"
+      ]
+    },
+    {
+      "habilidade": "Métodos ágeis",
+      "nivel_atual": "nenhum",
+      "nivel_necessario": "basico",
+      "prioridade": "media",
+      "obrigatoria": true,
+      "frequencia": 1,
+      "vagas_relacionadas": [
+        "v20"
+      ]
+    },
+    {
+      "habilidade": "Orquestração de dados",
+      "nivel_atual": "nenhum",
+      "nivel_necessario": "basico",
+      "prioridade": "media",
+      "obrigatoria": true,
+      "frequencia": 1,
+      "vagas_relacionadas": [
+        "v05"
+      ]
+    },
+    {
+      "habilidade": "Python com Django",
+      "nivel_atual": "nenhum",
+      "nivel_necessario": "basico",
+      "prioridade": "media",
+      "obrigatoria": true,
+      "frequencia": 1,
+      "vagas_relacionadas": [
+        "v11"
+      ]
+    },
+    {
+      "habilidade": "RabbitMQ",
+      "nivel_atual": "nenhum",
+      "nivel_necessario": "basico",
+      "prioridade": "media",
+      "obrigatoria": true,
+      "frequencia": 1,
+      "vagas_relacionadas": [
+        "v10"
+      ]
+    },
+    {
+      "habilidade": "React",
+      "nivel_atual": "nenhum",
+      "nivel_necessario": "basico",
+      "prioridade": "media",
+      "obrigatoria": true,
+      "frequencia": 1,
+      "vagas_relacionadas": [
+        "v11"
+      ]
+    },
+    {
+      "habilidade": "Segurança da informação",
+      "nivel_atual": "nenhum",
+      "nivel_necessario": "basico",
+      "prioridade": "media",
+      "obrigatoria": true,
+      "frequencia": 1,
+      "vagas_relacionadas": [
+        "v18"
+      ]
+    },
+    {
+      "habilidade": "Teste de software",
+      "nivel_atual": "nenhum",
+      "nivel_necessario": "basico",
+      "prioridade": "media",
+      "obrigatoria": true,
+      "frequencia": 1,
+      "vagas_relacionadas": [
+        "v12"
+      ]
+    },
+    {
+      "habilidade": "Trabalho em equipe",
+      "nivel_atual": "nenhum",
+      "nivel_necessario": "basico",
+      "prioridade": "media",
+      "obrigatoria": true,
+      "frequencia": 1,
+      "vagas_relacionadas": [
+        "v09"
+      ]
+    },
+    {
+      "habilidade": "Virtualização",
+      "nivel_atual": "nenhum",
+      "nivel_necessario": "basico",
+      "prioridade": "media",
+      "obrigatoria": true,
+      "frequencia": 1,
+      "vagas_relacionadas": [
+        "v15"
+      ]
+    },
+    {
+      "habilidade": "Visualização de dados",
+      "nivel_atual": "nenhum",
+      "nivel_necessario": "basico",
+      "prioridade": "media",
+      "obrigatoria": true,
+      "frequencia": 1,
+      "vagas_relacionadas": [
+        "v06"
+      ]
+    },
+    {
+      "habilidade": "Vontade de aprender",
+      "nivel_atual": "nenhum",
+      "nivel_necessario": "basico",
+      "prioridade": "media",
+      "obrigatoria": true,
+      "frequencia": 1,
+      "vagas_relacionadas": [
+        "v09"
+      ]
+    },
+    {
+      "habilidade": "Vue",
+      "nivel_atual": "nenhum",
+      "nivel_necessario": "basico",
+      "prioridade": "media",
+      "obrigatoria": true,
+      "frequencia": 1,
+      "vagas_relacionadas": [
+        "v13"
+      ]
+    },
+    {
+      "habilidade": "Acessibilidade",
+      "nivel_atual": "nenhum",
+      "nivel_necessario": "basico",
+      "prioridade": "baixa",
+      "obrigatoria": false,
+      "frequencia": 1,
+      "vagas_relacionadas": [
+        "v13"
+      ]
+    },
+    {
+      "habilidade": "Apache Airflow",
+      "nivel_atual": "nenhum",
+      "nivel_necessario": "basico",
+      "prioridade": "baixa",
+      "obrigatoria": false,
+      "frequencia": 1,
+      "vagas_relacionadas": [
+        "vf01"
+      ]
+    },
+    {
+      "habilidade": "BPMN",
+      "nivel_atual": "nenhum",
+      "nivel_necessario": "basico",
+      "prioridade": "baixa",
+      "obrigatoria": false,
+      "frequencia": 1,
+      "vagas_relacionadas": [
+        "v20"
+      ]
+    },
+    {
+      "habilidade": "Certificação em segurança",
+      "nivel_atual": "nenhum",
+      "nivel_necessario": "basico",
+      "prioridade": "baixa",
+      "obrigatoria": false,
+      "frequencia": 1,
+      "vagas_relacionadas": [
+        "v18"
+      ]
+    },
+    {
+      "habilidade": "Certificação Linux",
+      "nivel_atual": "nenhum",
+      "nivel_necessario": "basico",
+      "prioridade": "baixa",
+      "obrigatoria": false,
+      "frequencia": 1,
+      "vagas_relacionadas": [
+        "v15"
+      ]
+    },
+    {
+      "habilidade": "GCP",
+      "nivel_atual": "nenhum",
+      "nivel_necessario": "basico",
+      "prioridade": "baixa",
+      "obrigatoria": false,
+      "frequencia": 1,
+      "vagas_relacionadas": [
+        "v05"
+      ]
+    },
+    {
+      "habilidade": "Inglês",
+      "nivel_atual": "intermediario",
+      "nivel_necessario": "avancado",
+      "prioridade": "baixa",
+      "obrigatoria": false,
+      "frequencia": 1,
+      "vagas_relacionadas": [
+        "v10"
+      ]
+    },
+    {
+      "habilidade": "Modelagem dimensional",
+      "nivel_atual": "nenhum",
+      "nivel_necessario": "basico",
+      "prioridade": "baixa",
+      "obrigatoria": false,
+      "frequencia": 1,
+      "vagas_relacionadas": [
+        "v02"
+      ]
+    },
+    {
+      "habilidade": "Spark",
+      "nivel_atual": "nenhum",
+      "nivel_necessario": "basico",
+      "prioridade": "baixa",
+      "obrigatoria": false,
+      "frequencia": 1,
+      "vagas_relacionadas": [
+        "v03"
+      ]
+    },
+    {
+      "habilidade": "TypeScript",
+      "nivel_atual": "nenhum",
+      "nivel_necessario": "basico",
+      "prioridade": "baixa",
+      "obrigatoria": false,
+      "frequencia": 1,
+      "vagas_relacionadas": [
+        "v13"
+      ]
+    }
+  ]
+}

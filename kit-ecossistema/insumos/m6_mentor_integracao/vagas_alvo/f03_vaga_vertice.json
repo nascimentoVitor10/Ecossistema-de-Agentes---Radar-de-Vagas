@@ -1,0 +1,58 @@
+{
+  "cabecalho": {
+    "versao_contrato": "1.0",
+    "modulo": "kit",
+    "gerado_em": "2026-11-13T09:00:00-03:00",
+    "id_formando": "f03"
+  },
+  "vaga": {
+    "id_vaga": "vt03",
+    "titulo": "Estágio em Infraestrutura",
+    "empresa": "Vértice Logística S.A.",
+    "cidade": "Vitória - ES",
+    "regime": "hibrido",
+    "nivel": "estagio",
+    "descricao": "Estágio no setor de Infraestrutura da Vértice Logística, com suporte aos colaboradores e apoio à manutenção de servidores Linux e contêineres.",
+    "requisitos": [
+      {
+        "descricao": "Linux básico",
+        "habilidade": "Linux",
+        "nivel_minimo": "basico",
+        "obrigatorio": true
+      },
+      {
+        "descricao": "Redes básico",
+        "habilidade": "Redes de computadores",
+        "nivel_minimo": "basico",
+        "obrigatorio": true
+      },
+      {
+        "descricao": "Docker básico",
+        "habilidade": "Docker",
+        "nivel_minimo": "basico",
+        "obrigatorio": false
+      },
+      {
+        "descricao": "Git básico",
+        "habilidade": "Git",
+        "nivel_minimo": "basico",
+        "obrigatorio": false
+      },
+      {
+        "descricao": "Atendimento ao usuário",
+        "habilidade": "Atendimento ao usuário",
+        "nivel_minimo": "basico",
+        "obrigatorio": true
+      }
+    ],
+    "responsabilidades": [
+      "Atender chamados de suporte",
+      "Apoiar a manutenção de servidores e contêineres",
+      "Documentar procedimentos"
+    ],
+    "beneficios": [
+      "Bolsa-auxílio",
+      "Auxílio-transporte"
+    ]
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "$defs": {
+    "Cabecalho": {
+      "additionalProperties": false,
+      "properties": {
+        "versao_contrato": {
+          "const": "1.0",
+          "default": "1.0",
+          "title": "Versao Contrato",
+          "type": "string"
+        },
+        "modulo": {
+          "minLength": 1,
+          "title": "Modulo",
+          "type": "string"
+        },
+        "gerado_em": {
+          "format": "date-time",
+          "title": "Gerado Em",
+          "type": "string"
+        },
+        "id_formando": {
+          "minLength": 1,
+          "title": "Id Formando",
+          "type": "string"
+        }
+      },
+      "required": [
+        "modulo",
+        "gerado_em",
+        "id_formando"
+      ],
+      "title": "Cabecalho",
+      "type": "object"
+    },
+    "Lacuna": {
+      "additionalProperties": false,
+      "properties": {
+        "habilidade": {
+          "minLength": 1,
+          "title": "Habilidade",
+          "type": "string"
+        },
+        "nivel_atual": {
+          "enum": [
+            "nenhum",
+            "basico",
+            "intermediario",
+            "avancado"
+          ],
+          "title": "Nivel Atual",
+          "type": "string"
+        },
+        "nivel_necessario": {
+          "enum": [
+            "basico",
+            "intermediario",
+            "avancado"
+          ],
+          "title": "Nivel Necessario",
+          "type": "string"
+        },
+        "prioridade": {
+          "enum": [
+            "alta",
+            "media",
+            "baixa"
+          ],
+          "title": "Prioridade",
+          "type": "string"
+        },
+        "obrigatoria": {
+          "title": "Obrigatoria",
+          "type": "boolean"
+        },
+        "frequencia": {
+          "minimum": 0,
+          "title": "Frequencia",
+          "type": "integer"
+        },
+        "vagas_relacionadas": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Vagas Relacionadas",
+          "type": "array"
+        }
+      },
+      "required": [
+        "habilidade",
+        "nivel_atual",
+        "nivel_necessario",
+        "prioridade",
+        "obrigatoria",
+        "frequencia"
+      ],
+      "title": "Lacuna",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "cabecalho": {
+      "$ref": "#/$defs/Cabecalho"
+    },
+    "id_vaga_alvo": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Id Vaga Alvo"
+    },
+    "itens": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/Lacuna"
+      },
+      "title": "Itens",
+      "type": "array"
+    }
+  },
+  "required": [
+    "cabecalho"
+  ],
+  "title": "Lacunas",
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$comment": "Contrato do ecossistema, versão 1.0"
+}

@@ -1,0 +1,72 @@
+{
+  "cabecalho": {
+    "versao_contrato": "1.0",
+    "modulo": "orientador_carreira",
+    "gerado_em": "2026-11-13T09:00:00-03:00",
+    "id_formando": "f01"
+  },
+  "nome": "Larissa Moreira Prado",
+  "interesses": [
+    "análise de dados",
+    "visualização de dados",
+    "estatística aplicada"
+  ],
+  "disciplinas_preferidas": [
+    "Banco de Dados",
+    "Inteligência Artificial",
+    "Probabilidade e Estatística"
+  ],
+  "experiencias_previas": [
+    "Monitoria de Banco de Dados por dois semestres",
+    "Iniciação científica sobre evasão escolar com dados abertos",
+    "Painel de indicadores de matrícula em Python"
+  ],
+  "preferencias_regime": [
+    "hibrido",
+    "remoto"
+  ],
+  "preferencias_cidades": [
+    "Serra",
+    "Vitória"
+  ],
+  "areas_recomendadas": [
+    {
+      "area": "Análise e ciência de dados",
+      "compatibilidade": 0.88,
+      "justificativa": "Gosta de Banco de Dados e Estatística, fez iniciação científica com dados abertos e construiu um painel de indicadores.",
+      "competencias_chave": [
+        "SQL",
+        "Python",
+        "Estatística",
+        "Visualização de dados"
+      ],
+      "dia_a_dia": "Levantar perguntas de negócio, consultar bases, tratar dados, construir painéis e comunicar resultados."
+    },
+    {
+      "area": "Engenharia de dados",
+      "compatibilidade": 0.64,
+      "justificativa": "Tem base em SQL e Python, mas relatou menos interesse em infraestrutura e pipelines.",
+      "competencias_chave": [
+        "SQL",
+        "Python",
+        "Orquestração de pipelines",
+        "Modelagem de dados"
+      ],
+      "dia_a_dia": "Construir e manter pipelines que levam dados das fontes até o armazém de dados."
+    },
+    {
+      "area": "Desenvolvimento back-end",
+      "compatibilidade": 0.41,
+      "justificativa": "Programa em Python, mas declarou preferir analisar dados a construir sistemas.",
+      "competencias_chave": [
+        "Python ou Java",
+        "APIs REST",
+        "Bancos de dados"
+      ],
+      "dia_a_dia": "Implementar regras de negócio e serviços consumidos por outras aplicações."
+    }
+  ],
+  "area_escolhida": "Análise e ciência de dados",
+  "cargo_pretendido": "Analista de dados júnior",
+  "nivel_pretendido": "junior"
+}

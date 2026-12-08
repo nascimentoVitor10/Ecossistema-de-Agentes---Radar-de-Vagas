@@ -1,0 +1,156 @@
+{
+  "$defs": {
+    "Cabecalho": {
+      "additionalProperties": false,
+      "properties": {
+        "versao_contrato": {
+          "const": "1.0",
+          "default": "1.0",
+          "title": "Versao Contrato",
+          "type": "string"
+        },
+        "modulo": {
+          "minLength": 1,
+          "title": "Modulo",
+          "type": "string"
+        },
+        "gerado_em": {
+          "format": "date-time",
+          "title": "Gerado Em",
+          "type": "string"
+        },
+        "id_formando": {
+          "minLength": 1,
+          "title": "Id Formando",
+          "type": "string"
+        }
+      },
+      "required": [
+        "modulo",
+        "gerado_em",
+        "id_formando"
+      ],
+      "title": "Cabecalho",
+      "type": "object"
+    },
+    "TopicoEstudo": {
+      "additionalProperties": false,
+      "properties": {
+        "ordem": {
+          "minimum": 1,
+          "title": "Ordem",
+          "type": "integer"
+        },
+        "habilidade": {
+          "minLength": 1,
+          "title": "Habilidade",
+          "type": "string"
+        },
+        "titulo": {
+          "minLength": 1,
+          "title": "Titulo",
+          "type": "string"
+        },
+        "objetivos": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Objetivos",
+          "type": "array"
+        },
+        "prerequisitos": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Prerequisitos",
+          "type": "array"
+        },
+        "horas_estimadas": {
+          "exclusiveMinimum": 0,
+          "title": "Horas Estimadas",
+          "type": "number"
+        },
+        "atividades": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Atividades",
+          "type": "array"
+        },
+        "projeto_pratico": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Projeto Pratico"
+        },
+        "situacao": {
+          "default": "pendente",
+          "enum": [
+            "pendente",
+            "em_andamento",
+            "concluido"
+          ],
+          "title": "Situacao",
+          "type": "string"
+        }
+      },
+      "required": [
+        "ordem",
+        "habilidade",
+        "titulo",
+        "horas_estimadas"
+      ],
+      "title": "TopicoEstudo",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "cabecalho": {
+      "$ref": "#/$defs/Cabecalho"
+    },
+    "horas_semanais": {
+      "exclusiveMinimum": 0,
+      "title": "Horas Semanais",
+      "type": "number"
+    },
+    "data_inicio": {
+      "format": "date",
+      "title": "Data Inicio",
+      "type": "string"
+    },
+    "data_prevista_conclusao": {
+      "format": "date",
+      "title": "Data Prevista Conclusao",
+      "type": "string"
+    },
+    "topicos": {
+      "items": {
+        "$ref": "#/$defs/TopicoEstudo"
+      },
+      "minItems": 1,
+      "title": "Topicos",
+      "type": "array"
+    }
+  },
+  "required": [
+    "cabecalho",
+    "horas_semanais",
+    "data_inicio",
+    "data_prevista_conclusao",
+    "topicos"
+  ],
+  "title": "PlanoEstudos",
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$comment": "Contrato do ecossistema, versão 1.0"
+}

@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "radar-vagas-m3"
+version = "1.0.0"
+requires-python = ">=3.10"
+dependencies = [
+  "carreira-contratos==1.0.0", "agno==3.2.0", "fastapi[standard]==0.128.2",
+  "uvicorn==0.48.0", "sqlalchemy[asyncio]==2.0.50", "python-dotenv==1.2.2",
+  "pydantic==2.13.5", "groq==1.7.0"
+]
+[project.optional-dependencies]
+testes = ["pytest==9.0.2", "httpx==0.28.1", "pypdf==5.9.0"]
+[project.scripts]
+radar-vagas = "radar_vagas.cli:main"
+[tool.setuptools.packages.find]
+where = ["src"]
+[tool.pytest.ini_options]
+pythonpath = ["src", "contratos/src"]
+testpaths = ["tests"]

@@ -1,0 +1,70 @@
+{
+  "cabecalho": {
+    "versao_contrato": "1.0",
+    "modulo": "orientador_carreira",
+    "gerado_em": "2026-11-13T09:00:00-03:00",
+    "id_formando": "f02"
+  },
+  "nome": "Diego Andrade Rocha",
+  "interesses": [
+    "desenvolvimento de sistemas",
+    "APIs",
+    "arquitetura de software"
+  ],
+  "disciplinas_preferidas": [
+    "Programação Orientada a Objetos",
+    "Desenvolvimento Web",
+    "Engenharia de Software"
+  ],
+  "experiencias_previas": [
+    "Estágio em desenvolvimento web",
+    "API de agendamento de salas em Django"
+  ],
+  "preferencias_regime": [
+    "presencial",
+    "hibrido"
+  ],
+  "preferencias_cidades": [
+    "Serra",
+    "Vitória",
+    "Vila Velha"
+  ],
+  "areas_recomendadas": [
+    {
+      "area": "Desenvolvimento back-end",
+      "compatibilidade": 0.91,
+      "justificativa": "Prefere construir sistemas, faz estágio em desenvolvimento web e desenvolveu uma API em Django.",
+      "competencias_chave": [
+        "Python ou Java",
+        "APIs REST",
+        "Bancos de dados",
+        "Testes automatizados"
+      ],
+      "dia_a_dia": "Implementar regras de negócio, criar e manter APIs e integrar sistemas."
+    },
+    {
+      "area": "Desenvolvimento full stack",
+      "compatibilidade": 0.7,
+      "justificativa": "Tem experiência com páginas web no estágio, embora prefira o lado do servidor.",
+      "competencias_chave": [
+        "JavaScript",
+        "Framework web",
+        "APIs REST"
+      ],
+      "dia_a_dia": "Atuar tanto na interface quanto no servidor das aplicações."
+    },
+    {
+      "area": "Qualidade de software",
+      "compatibilidade": 0.45,
+      "justificativa": "Gosta de Engenharia de Software, mas ainda não trabalhou com testes.",
+      "competencias_chave": [
+        "Testes automatizados",
+        "Planejamento de testes"
+      ],
+      "dia_a_dia": "Planejar e automatizar testes para garantir a qualidade das entregas."
+    }
+  ],
+  "area_escolhida": "Desenvolvimento back-end",
+  "cargo_pretendido": "Desenvolvedor back-end júnior",
+  "nivel_pretendido": "junior"
+}

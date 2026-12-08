@@ -1,0 +1,317 @@
+{
+  "$defs": {
+    "Cabecalho": {
+      "additionalProperties": false,
+      "properties": {
+        "versao_contrato": {
+          "const": "1.0",
+          "default": "1.0",
+          "title": "Versao Contrato",
+          "type": "string"
+        },
+        "modulo": {
+          "minLength": 1,
+          "title": "Modulo",
+          "type": "string"
+        },
+        "gerado_em": {
+          "format": "date-time",
+          "title": "Gerado Em",
+          "type": "string"
+        },
+        "id_formando": {
+          "minLength": 1,
+          "title": "Id Formando",
+          "type": "string"
+        }
+      },
+      "required": [
+        "modulo",
+        "gerado_em",
+        "id_formando"
+      ],
+      "title": "Cabecalho",
+      "type": "object"
+    },
+    "EtapaIntegracao": {
+      "additionalProperties": false,
+      "properties": {
+        "semana": {
+          "minimum": 1,
+          "title": "Semana",
+          "type": "integer"
+        },
+        "objetivos": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Objetivos",
+          "type": "array"
+        },
+        "topicos": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Topicos",
+          "type": "array"
+        },
+        "documentos_referencia": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Documentos Referencia",
+          "type": "array"
+        },
+        "atividades": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Atividades",
+          "type": "array"
+        },
+        "situacao": {
+          "default": "pendente",
+          "enum": [
+            "pendente",
+            "em_andamento",
+            "concluido"
+          ],
+          "title": "Situacao",
+          "type": "string"
+        }
+      },
+      "required": [
+        "semana"
+      ],
+      "title": "EtapaIntegracao",
+      "type": "object"
+    },
+    "Exercicio": {
+      "additionalProperties": false,
+      "properties": {
+        "enunciado": {
+          "minLength": 1,
+          "title": "Enunciado",
+          "type": "string"
+        },
+        "tipo": {
+          "enum": [
+            "objetiva",
+            "discursiva",
+            "codigo"
+          ],
+          "title": "Tipo",
+          "type": "string"
+        },
+        "resposta_formando": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Resposta Formando"
+        },
+        "correto": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Correto"
+        },
+        "feedback": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Feedback"
+        }
+      },
+      "required": [
+        "enunciado",
+        "tipo"
+      ],
+      "title": "Exercicio",
+      "type": "object"
+    },
+    "Lacuna": {
+      "additionalProperties": false,
+      "properties": {
+        "habilidade": {
+          "minLength": 1,
+          "title": "Habilidade",
+          "type": "string"
+        },
+        "nivel_atual": {
+          "enum": [
+            "nenhum",
+            "basico",
+            "intermediario",
+            "avancado"
+          ],
+          "title": "Nivel Atual",
+          "type": "string"
+        },
+        "nivel_necessario": {
+          "enum": [
+            "basico",
+            "intermediario",
+            "avancado"
+          ],
+          "title": "Nivel Necessario",
+          "type": "string"
+        },
+        "prioridade": {
+          "enum": [
+            "alta",
+            "media",
+            "baixa"
+          ],
+          "title": "Prioridade",
+          "type": "string"
+        },
+        "obrigatoria": {
+          "title": "Obrigatoria",
+          "type": "boolean"
+        },
+        "frequencia": {
+          "minimum": 0,
+          "title": "Frequencia",
+          "type": "integer"
+        },
+        "vagas_relacionadas": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Vagas Relacionadas",
+          "type": "array"
+        }
+      },
+      "required": [
+        "habilidade",
+        "nivel_atual",
+        "nivel_necessario",
+        "prioridade",
+        "obrigatoria",
+        "frequencia"
+      ],
+      "title": "Lacuna",
+      "type": "object"
+    },
+    "SessaoEstudo": {
+      "additionalProperties": false,
+      "properties": {
+        "data": {
+          "format": "date-time",
+          "title": "Data",
+          "type": "string"
+        },
+        "topico": {
+          "minLength": 1,
+          "title": "Topico",
+          "type": "string"
+        },
+        "resumo_explicacao": {
+          "default": "",
+          "title": "Resumo Explicacao",
+          "type": "string"
+        },
+        "exercicios": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/Exercicio"
+          },
+          "title": "Exercicios",
+          "type": "array"
+        },
+        "desempenho": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Desempenho",
+          "type": "number"
+        }
+      },
+      "required": [
+        "data",
+        "topico",
+        "desempenho"
+      ],
+      "title": "SessaoEstudo",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "cabecalho": {
+      "$ref": "#/$defs/Cabecalho"
+    },
+    "empresa": {
+      "minLength": 1,
+      "title": "Empresa",
+      "type": "string"
+    },
+    "setor": {
+      "minLength": 1,
+      "title": "Setor",
+      "type": "string"
+    },
+    "cargo": {
+      "minLength": 1,
+      "title": "Cargo",
+      "type": "string"
+    },
+    "lacunas_funcao": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/Lacuna"
+      },
+      "title": "Lacunas Funcao",
+      "type": "array"
+    },
+    "etapas": {
+      "items": {
+        "$ref": "#/$defs/EtapaIntegracao"
+      },
+      "minItems": 1,
+      "title": "Etapas",
+      "type": "array"
+    },
+    "sessoes": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/SessaoEstudo"
+      },
+      "title": "Sessoes",
+      "type": "array"
+    }
+  },
+  "required": [
+    "cabecalho",
+    "empresa",
+    "setor",
+    "cargo",
+    "etapas"
+  ],
+  "title": "PlanoIntegracao",
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$comment": "Contrato do ecossistema, versão 1.0"
+}

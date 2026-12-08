@@ -1,0 +1,60 @@
+{
+  "cabecalho": {
+    "versao_contrato": "1.0",
+    "modulo": "tutor_estudos",
+    "gerado_em": "2026-11-13T11:00:00-03:00",
+    "id_formando": "f01"
+  },
+  "sessoes": [
+    {
+      "data": "2026-11-17T19:00:00-03:00",
+      "topico": "Modelagem de dados no Power BI",
+      "resumo_explicacao": "Tabelas fato e dimensão, esquema estrela e relacionamentos um para muitos.",
+      "exercicios": [
+        {
+          "enunciado": "Numa base de vendas, a tabela de itens vendidos é fato ou dimensão? Justifique.",
+          "tipo": "discursiva",
+          "resposta_formando": "Fato, porque registra os eventos de venda com valores numéricos.",
+          "correto": true,
+          "feedback": "Correto."
+        },
+        {
+          "enunciado": "Qual a cardinalidade entre Produto e Vendas?",
+          "tipo": "objetiva",
+          "resposta_formando": "Muitos para muitos",
+          "correto": false,
+          "feedback": "É um para muitos: cada produto aparece em várias vendas, e cada venda se refere a um produto."
+        }
+      ],
+      "desempenho": 0.5
+    },
+    {
+      "data": "2026-11-19T19:00:00-03:00",
+      "topico": "Modelagem de dados no Power BI",
+      "resumo_explicacao": "Revisão de cardinalidade e direção de filtro.",
+      "exercicios": [
+        {
+          "enunciado": "Qual a cardinalidade entre Cliente e Vendas?",
+          "tipo": "objetiva",
+          "resposta_formando": "Um para muitos",
+          "correto": true,
+          "feedback": "Correto."
+        }
+      ],
+      "desempenho": 1.0
+    }
+  ],
+  "habilidades_adquiridas": [
+    {
+      "nome": "Modelagem dimensional",
+      "categoria": "tecnica",
+      "nivel": "basico",
+      "evidencias": [
+        "Exercícios de modelagem das sessões de 17 e 19/11/2026"
+      ]
+    }
+  ],
+  "ajustes_plano": [
+    "Sessão extra de revisão de cardinalidade após desempenho de 50% em 17/11/2026"
+  ]
+}

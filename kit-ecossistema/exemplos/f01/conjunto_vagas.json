@@ -1,0 +1,54 @@
+{
+  "cabecalho": {
+    "versao_contrato": "1.0",
+    "modulo": "kit",
+    "gerado_em": "2026-11-13T09:00:00-03:00",
+    "id_formando": "f01"
+  },
+  "vagas": [
+    {
+      "id_vaga": "vf01",
+      "titulo": "Analista de Dados Júnior",
+      "empresa": "Vértice Logística S.A.",
+      "cidade": "Vitória - ES",
+      "regime": "hibrido",
+      "nivel": "junior",
+      "descricao": "A Vértice Logística busca analista de dados júnior para a área de Inteligência Operacional. Responsabilidades: construir e manter painéis de indicadores de entregas; escrever consultas SQL para extração de dados; apoiar as áreas de operação na análise de desempenho. Requisitos: SQL intermediário; Python básico para tratamento de dados; Power BI intermediário; conhecimentos de estatística descritiva. Desejável: Git; noções de Apache Airflow; inglês intermediário para leitura. Benefícios: vale-refeição, plano de saúde, dois dias de trabalho remoto por semana.",
+      "requisitos": [],
+      "responsabilidades": [
+        "Construir e manter painéis de indicadores de entregas",
+        "Escrever consultas SQL para extração de dados",
+        "Apoiar as áreas de operação na análise de desempenho"
+      ],
+      "beneficios": [
+        "Vale-refeição",
+        "Plano de saúde",
+        "Dois dias de trabalho remoto por semana"
+      ]
+    },
+    {
+      "id_vaga": "vx01",
+      "titulo": "Analista de BI Júnior",
+      "empresa": "Mar Azul Varejo Ltda.",
+      "cidade": "Vila Velha - ES",
+      "regime": "presencial",
+      "nivel": "junior",
+      "descricao": "Requisitos: Power BI avançado; SQL intermediário; Excel avançado. Desejável: DAX.",
+      "requisitos": [],
+      "responsabilidades": [],
+      "beneficios": []
+    },
+    {
+      "id_vaga": "vx02",
+      "titulo": "Cientista de Dados Pleno",
+      "empresa": "Atlântico Seguros S.A.",
+      "cidade": "Vitória - ES",
+      "regime": "remoto",
+      "nivel": "pleno",
+      "descricao": "Requisitos: Python avançado; Machine Learning avançado; experiência de três anos; SQL intermediário. Desejável: Spark.",
+      "requisitos": [],
+      "responsabilidades": [],
+      "beneficios": []
+    }
+  ]
+}

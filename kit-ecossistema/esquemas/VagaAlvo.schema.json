@@ -1,0 +1,183 @@
+{
+  "$defs": {
+    "Cabecalho": {
+      "additionalProperties": false,
+      "properties": {
+        "versao_contrato": {
+          "const": "1.0",
+          "default": "1.0",
+          "title": "Versao Contrato",
+          "type": "string"
+        },
+        "modulo": {
+          "minLength": 1,
+          "title": "Modulo",
+          "type": "string"
+        },
+        "gerado_em": {
+          "format": "date-time",
+          "title": "Gerado Em",
+          "type": "string"
+        },
+        "id_formando": {
+          "minLength": 1,
+          "title": "Id Formando",
+          "type": "string"
+        }
+      },
+      "required": [
+        "modulo",
+        "gerado_em",
+        "id_formando"
+      ],
+      "title": "Cabecalho",
+      "type": "object"
+    },
+    "Requisito": {
+      "additionalProperties": false,
+      "properties": {
+        "descricao": {
+          "minLength": 1,
+          "title": "Descricao",
+          "type": "string"
+        },
+        "habilidade": {
+          "minLength": 1,
+          "title": "Habilidade",
+          "type": "string"
+        },
+        "nivel_minimo": {
+          "anyOf": [
+            {
+              "enum": [
+                "basico",
+                "intermediario",
+                "avancado"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Nivel Minimo"
+        },
+        "obrigatorio": {
+          "title": "Obrigatorio",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "descricao",
+        "habilidade",
+        "obrigatorio"
+      ],
+      "title": "Requisito",
+      "type": "object"
+    },
+    "Vaga": {
+      "additionalProperties": false,
+      "properties": {
+        "id_vaga": {
+          "minLength": 1,
+          "title": "Id Vaga",
+          "type": "string"
+        },
+        "titulo": {
+          "minLength": 1,
+          "title": "Titulo",
+          "type": "string"
+        },
+        "empresa": {
+          "minLength": 1,
+          "title": "Empresa",
+          "type": "string"
+        },
+        "cidade": {
+          "minLength": 1,
+          "title": "Cidade",
+          "type": "string"
+        },
+        "regime": {
+          "enum": [
+            "presencial",
+            "hibrido",
+            "remoto"
+          ],
+          "title": "Regime",
+          "type": "string"
+        },
+        "nivel": {
+          "enum": [
+            "estagio",
+            "trainee",
+            "junior",
+            "pleno",
+            "senior"
+          ],
+          "title": "Nivel",
+          "type": "string"
+        },
+        "descricao": {
+          "minLength": 1,
+          "title": "Descricao",
+          "type": "string"
+        },
+        "requisitos": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/Requisito"
+          },
+          "title": "Requisitos",
+          "type": "array"
+        },
+        "responsabilidades": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Responsabilidades",
+          "type": "array"
+        },
+        "beneficios": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Beneficios",
+          "type": "array"
+        }
+      },
+      "required": [
+        "id_vaga",
+        "titulo",
+        "empresa",
+        "cidade",
+        "regime",
+        "nivel",
+        "descricao"
+      ],
+      "title": "Vaga",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "description": "Uma única vaga, entrada dos módulos que trabalham com a vaga escolhida.",
+  "properties": {
+    "cabecalho": {
+      "$ref": "#/$defs/Cabecalho"
+    },
+    "vaga": {
+      "$ref": "#/$defs/Vaga"
+    }
+  },
+  "required": [
+    "cabecalho",
+    "vaga"
+  ],
+  "title": "VagaAlvo",
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$comment": "Contrato do ecossistema, versão 1.0"
+}

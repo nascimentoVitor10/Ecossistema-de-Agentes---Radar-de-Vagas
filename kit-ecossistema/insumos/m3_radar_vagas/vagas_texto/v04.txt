@@ -1,0 +1,4 @@
+Analista de Dados Júnior
+Rede Capixaba de Farmácias Ltda. — Cariacica - ES
+
+A Rede Capixaba de Farmácias contrata analista de dados júnior para a área de Compras. Atividades: analisar giro de estoque e ruptura; construir relatórios com Python e SQL; apoiar o time de compras em análises de fornecedores. Requisitos: Bancos de dados relacionais (PostgreSQL ou SQL Server) em nível intermediário; Python com pandas; Python; Estatística básica. Diferenciais: Git para versionamento; Inglês técnico para leitura. Oferecemos: plano de saúde, vale-refeição, auxílio-educação.

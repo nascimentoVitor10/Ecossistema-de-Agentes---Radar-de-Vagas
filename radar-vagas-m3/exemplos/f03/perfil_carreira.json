@@ -1,0 +1,72 @@
+{
+  "cabecalho": {
+    "versao_contrato": "1.0",
+    "modulo": "orientador_carreira",
+    "gerado_em": "2026-11-13T09:00:00-03:00",
+    "id_formando": "f03"
+  },
+  "nome": "Tainá Ribeiro Costa",
+  "interesses": [
+    "redes de computadores",
+    "servidores Linux",
+    "automação de infraestrutura"
+  ],
+  "disciplinas_preferidas": [
+    "Redes de Computadores",
+    "Sistemas Operacionais",
+    "Segurança da Informação"
+  ],
+  "experiencias_previas": [
+    "Monitoria de Redes de Computadores",
+    "Suporte de TI voluntário em uma associação comunitária",
+    "Servidor doméstico com contêineres"
+  ],
+  "preferencias_regime": [
+    "remoto",
+    "hibrido"
+  ],
+  "preferencias_cidades": [
+    "Serra",
+    "Vitória"
+  ],
+  "areas_recomendadas": [
+    {
+      "area": "Infraestrutura e DevOps",
+      "compatibilidade": 0.86,
+      "justificativa": "Gosta de Redes e Sistemas Operacionais, administra um servidor doméstico com contêineres e quer automatizar tarefas.",
+      "competencias_chave": [
+        "Linux",
+        "Redes",
+        "Contêineres",
+        "Automação",
+        "Nuvem"
+      ],
+      "dia_a_dia": "Manter servidores e ambientes de execução, automatizar implantações e monitorar sistemas."
+    },
+    {
+      "area": "Segurança da informação",
+      "compatibilidade": 0.68,
+      "justificativa": "Gostou de Segurança da Informação e tem base em redes.",
+      "competencias_chave": [
+        "Redes",
+        "Linux",
+        "Análise de vulnerabilidades"
+      ],
+      "dia_a_dia": "Monitorar eventos de segurança, analisar vulnerabilidades e aplicar controles."
+    },
+    {
+      "area": "Suporte técnico",
+      "compatibilidade": 0.55,
+      "justificativa": "Tem experiência em suporte voluntário, mas busca atividades mais técnicas.",
+      "competencias_chave": [
+        "Atendimento ao usuário",
+        "Sistemas operacionais",
+        "Redes"
+      ],
+      "dia_a_dia": "Resolver problemas de usuários e manter equipamentos e sistemas funcionando."
+    }
+  ],
+  "area_escolhida": "Infraestrutura e DevOps",
+  "cargo_pretendido": "Estagiária de infraestrutura e DevOps",
+  "nivel_pretendido": "estagio"
+}

@@ -1,0 +1,4 @@
+Engenheiro(a) de Dados Júnior
+Porto Digital Logística Ltda. — Vitória - ES
+
+A Porto Digital Logística está ampliando o time de dados e procura engenheiro(a) de dados júnior. Você vai: desenvolver pipelines de ingestão de dados, manter tabelas do armazém de dados, monitorar as cargas diárias. Precisamos que você tenha: SQL avançado, Python intermediário, Apache Airflow ou outro orquestrador, Git. Será um diferencial: experiência com serviços de nuvem (AWS, Azure ou GCP), Docker. Benefícios: vale-refeição, plano de saúde, auxílio para certificações.

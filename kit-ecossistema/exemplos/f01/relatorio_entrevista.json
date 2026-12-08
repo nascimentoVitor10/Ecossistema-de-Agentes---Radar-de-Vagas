@@ -1,0 +1,63 @@
+{
+  "cabecalho": {
+    "versao_contrato": "1.0",
+    "modulo": "preparador_entrevistas",
+    "gerado_em": "2026-11-13T12:00:00-03:00",
+    "id_formando": "f01"
+  },
+  "id_vaga": "vf01",
+  "perguntas": [
+    {
+      "pergunta": "Conte sobre um projeto em que você analisou dados.",
+      "tipo": "comportamental",
+      "competencia": "Análise de dados",
+      "resposta": "Descreveu a iniciação científica, as etapas de limpeza e análise e o relatório apresentado.",
+      "nota": 8,
+      "feedback": "Boa estrutura; poderia quantificar o volume de dados tratado."
+    },
+    {
+      "pergunta": "Calcule a taxa de entregas no prazo por região.",
+      "tipo": "tecnica",
+      "competencia": "SQL",
+      "resposta": "Usou GROUP BY região com contagem condicional dividida pelo total.",
+      "nota": 9,
+      "feedback": "Correto e bem explicado."
+    },
+    {
+      "pergunta": "Como você criaria uma medida de ticket médio no Power BI?",
+      "tipo": "tecnica",
+      "competencia": "Power BI",
+      "resposta": "Respondeu que somaria os valores, sem dividir pelo número de pedidos.",
+      "nota": 4,
+      "feedback": "O ticket médio é a soma do faturamento dividida pela contagem de pedidos; revise medidas DAX."
+    }
+  ],
+  "notas_competencia": [
+    {
+      "competencia": "Análise de dados",
+      "nota": 8.0,
+      "comentario": ""
+    },
+    {
+      "competencia": "SQL",
+      "nota": 9.0,
+      "comentario": ""
+    },
+    {
+      "competencia": "Power BI",
+      "nota": 4.0,
+      "comentario": "Principal ponto a reforçar."
+    }
+  ],
+  "nota_geral": 7.0,
+  "pontos_fortes": [
+    "Domínio de SQL",
+    "Clareza ao relatar projetos"
+  ],
+  "pontos_melhorar": [
+    "Medidas DAX no Power BI"
+  ],
+  "recomendacoes": [
+    "Concluir o tópico 2 do plano de estudos antes da entrevista"
+  ]
+}

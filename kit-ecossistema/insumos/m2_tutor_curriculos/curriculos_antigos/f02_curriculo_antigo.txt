@@ -1,0 +1,19 @@
+DIEGO A. ROCHA
+diego.rocha@example.com  - Serra/ES
+
+OBJETIVO: trabalhar na área de TI
+
+FORMAÇÃO
+Sistemas de Informação Ifes Serra 2022 - atual
+
+EXPERIENCIA
+estagio Sinergia Sistemas jun/2025 até hoje
+- mexo no sistema interno (django)
+- arrumo bugs
+
+PROJETOS
+api de agendamento de salas (django rest)
+jogo da forca java
+
+CONHECIMENTOS
+python, java, django, sql, git, docker, trabalho em equipe, ingles basico

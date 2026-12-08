@@ -1,0 +1,49 @@
+{
+  "cabecalho": {
+    "versao_contrato": "1.0",
+    "modulo": "preparador_entrevistas",
+    "gerado_em": "2026-11-13T11:30:00-03:00",
+    "id_formando": "f01"
+  },
+  "id_vaga": "vf01",
+  "perguntas": [
+    {
+      "pergunta": "Conte sobre um projeto em que você analisou dados para responder a uma pergunta.",
+      "tipo": "comportamental",
+      "competencia": "Análise de dados",
+      "o_que_se_avalia": "Capacidade de estruturar um problema e comunicar resultados.",
+      "resposta_formando": "Na iniciação científica, analisei dados abertos de matrículas para entender a evasão.",
+      "feedback": "Use a estrutura situação, tarefa, ação e resultado e mencione o resultado concreto: o relatório apresentado na jornada."
+    },
+    {
+      "pergunta": "Como você calcularia a taxa de entregas no prazo por região em SQL?",
+      "tipo": "tecnica",
+      "competencia": "SQL",
+      "o_que_se_avalia": "Uso de agregações, filtros e agrupamentos.",
+      "resposta_formando": null,
+      "feedback": null
+    },
+    {
+      "pergunta": "Um gestor discorda do número do seu painel. O que você faz?",
+      "tipo": "situacional",
+      "competencia": "Comunicação",
+      "o_que_se_avalia": "Postura diante de questionamentos e verificação da origem dos dados.",
+      "resposta_formando": null,
+      "feedback": null
+    }
+  ],
+  "topicos_revisao": [
+    "Funções de agregação e GROUP BY",
+    "Medidas DAX básicas",
+    "Média, mediana e desvio padrão"
+  ],
+  "perguntas_ao_entrevistador": [
+    "Quais indicadores a área de Inteligência Operacional acompanha hoje?",
+    "Como é o processo de validação dos painéis com as áreas de operação?"
+  ],
+  "checklist": [
+    "Revisar os projetos do currículo",
+    "Ter um exemplo de consulta SQL explicado em voz alta",
+    "Testar câmera e microfone, se a entrevista for remota"
+  ]
+}

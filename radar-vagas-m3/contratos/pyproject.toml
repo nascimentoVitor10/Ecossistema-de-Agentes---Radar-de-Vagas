@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "carreira-contratos"
+version = "1.0.0"
+description = "Contratos de dados do ecossistema de agentes \"Do diploma ao primeiro emprego\""
+requires-python = ">=3.10"
+dependencies = ["pydantic>=2.7,<3"]
+
+[project.optional-dependencies]
+entrega = ["pypdf>=4"]
+
+[project.scripts]
+carreira-validar = "carreira_contratos.validar:main"
+carreira-verificar = "carreira_contratos.verificar:main"
+carreira-esquemas = "carreira_contratos.esquemas:main"
+carreira-checar-entrega = "carreira_contratos.entrega:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

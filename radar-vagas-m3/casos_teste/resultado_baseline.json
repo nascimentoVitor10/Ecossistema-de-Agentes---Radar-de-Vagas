@@ -1,0 +1,54 @@
+{
+  "modo": "baseline_anotado",
+  "extracao": null,
+  "ranking": {
+    "f01": {
+      "recomendada": "v04",
+      "nota_primeira": 100,
+      "pares_concordantes": 10,
+      "pares_total": 10,
+      "intersecao_top5": 5,
+      "top5": [
+        "v04",
+        "v25",
+        "vf01",
+        "v06",
+        "v21"
+      ],
+      "lacunas": 59,
+      "verificador": "aprovado (checagem dentro do núcleo)"
+    },
+    "f02": {
+      "recomendada": "v07",
+      "nota_primeira": 93,
+      "pares_concordantes": 8,
+      "pares_total": 10,
+      "intersecao_top5": 2,
+      "top5": [
+        "v07",
+        "v23",
+        "v17",
+        "v25",
+        "v05"
+      ],
+      "lacunas": 57,
+      "verificador": "aprovado (checagem dentro do núcleo)"
+    },
+    "f03": {
+      "recomendada": "v24",
+      "nota_primeira": 100,
+      "pares_concordantes": 10,
+      "pares_total": 10,
+      "intersecao_top5": 4,
+      "top5": [
+        "v24",
+        "v15",
+        "v26",
+        "vf03",
+        "v17"
+      ],
+      "lacunas": 58,
+      "verificador": "aprovado (checagem dentro do núcleo)"
+    }
+  }
+}

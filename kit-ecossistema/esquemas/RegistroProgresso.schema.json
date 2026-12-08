@@ -1,0 +1,220 @@
+{
+  "$defs": {
+    "Cabecalho": {
+      "additionalProperties": false,
+      "properties": {
+        "versao_contrato": {
+          "const": "1.0",
+          "default": "1.0",
+          "title": "Versao Contrato",
+          "type": "string"
+        },
+        "modulo": {
+          "minLength": 1,
+          "title": "Modulo",
+          "type": "string"
+        },
+        "gerado_em": {
+          "format": "date-time",
+          "title": "Gerado Em",
+          "type": "string"
+        },
+        "id_formando": {
+          "minLength": 1,
+          "title": "Id Formando",
+          "type": "string"
+        }
+      },
+      "required": [
+        "modulo",
+        "gerado_em",
+        "id_formando"
+      ],
+      "title": "Cabecalho",
+      "type": "object"
+    },
+    "Exercicio": {
+      "additionalProperties": false,
+      "properties": {
+        "enunciado": {
+          "minLength": 1,
+          "title": "Enunciado",
+          "type": "string"
+        },
+        "tipo": {
+          "enum": [
+            "objetiva",
+            "discursiva",
+            "codigo"
+          ],
+          "title": "Tipo",
+          "type": "string"
+        },
+        "resposta_formando": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Resposta Formando"
+        },
+        "correto": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Correto"
+        },
+        "feedback": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Feedback"
+        }
+      },
+      "required": [
+        "enunciado",
+        "tipo"
+      ],
+      "title": "Exercicio",
+      "type": "object"
+    },
+    "Habilidade": {
+      "additionalProperties": false,
+      "properties": {
+        "nome": {
+          "minLength": 1,
+          "title": "Nome",
+          "type": "string"
+        },
+        "categoria": {
+          "enum": [
+            "tecnica",
+            "ferramenta",
+            "comportamental",
+            "idioma"
+          ],
+          "title": "Categoria",
+          "type": "string"
+        },
+        "nivel": {
+          "enum": [
+            "basico",
+            "intermediario",
+            "avancado"
+          ],
+          "title": "Nivel",
+          "type": "string"
+        },
+        "evidencias": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Evidencias",
+          "type": "array"
+        }
+      },
+      "required": [
+        "nome",
+        "categoria",
+        "nivel"
+      ],
+      "title": "Habilidade",
+      "type": "object"
+    },
+    "SessaoEstudo": {
+      "additionalProperties": false,
+      "properties": {
+        "data": {
+          "format": "date-time",
+          "title": "Data",
+          "type": "string"
+        },
+        "topico": {
+          "minLength": 1,
+          "title": "Topico",
+          "type": "string"
+        },
+        "resumo_explicacao": {
+          "default": "",
+          "title": "Resumo Explicacao",
+          "type": "string"
+        },
+        "exercicios": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/Exercicio"
+          },
+          "title": "Exercicios",
+          "type": "array"
+        },
+        "desempenho": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Desempenho",
+          "type": "number"
+        }
+      },
+      "required": [
+        "data",
+        "topico",
+        "desempenho"
+      ],
+      "title": "SessaoEstudo",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "cabecalho": {
+      "$ref": "#/$defs/Cabecalho"
+    },
+    "sessoes": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/SessaoEstudo"
+      },
+      "title": "Sessoes",
+      "type": "array"
+    },
+    "habilidades_adquiridas": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/Habilidade"
+      },
+      "title": "Habilidades Adquiridas",
+      "type": "array"
+    },
+    "ajustes_plano": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "Ajustes Plano",
+      "type": "array"
+    }
+  },
+  "required": [
+    "cabecalho"
+  ],
+  "title": "RegistroProgresso",
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$comment": "Contrato do ecossistema, versão 1.0"
+}

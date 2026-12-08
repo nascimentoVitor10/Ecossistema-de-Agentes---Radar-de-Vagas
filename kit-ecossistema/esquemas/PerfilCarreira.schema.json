@@ -1,0 +1,172 @@
+{
+  "$defs": {
+    "AreaRecomendada": {
+      "additionalProperties": false,
+      "properties": {
+        "area": {
+          "minLength": 1,
+          "title": "Area",
+          "type": "string"
+        },
+        "compatibilidade": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Compatibilidade",
+          "type": "number"
+        },
+        "justificativa": {
+          "minLength": 1,
+          "title": "Justificativa",
+          "type": "string"
+        },
+        "competencias_chave": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Competencias Chave",
+          "type": "array"
+        },
+        "dia_a_dia": {
+          "default": "",
+          "title": "Dia A Dia",
+          "type": "string"
+        }
+      },
+      "required": [
+        "area",
+        "compatibilidade",
+        "justificativa"
+      ],
+      "title": "AreaRecomendada",
+      "type": "object"
+    },
+    "Cabecalho": {
+      "additionalProperties": false,
+      "properties": {
+        "versao_contrato": {
+          "const": "1.0",
+          "default": "1.0",
+          "title": "Versao Contrato",
+          "type": "string"
+        },
+        "modulo": {
+          "minLength": 1,
+          "title": "Modulo",
+          "type": "string"
+        },
+        "gerado_em": {
+          "format": "date-time",
+          "title": "Gerado Em",
+          "type": "string"
+        },
+        "id_formando": {
+          "minLength": 1,
+          "title": "Id Formando",
+          "type": "string"
+        }
+      },
+      "required": [
+        "modulo",
+        "gerado_em",
+        "id_formando"
+      ],
+      "title": "Cabecalho",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "cabecalho": {
+      "$ref": "#/$defs/Cabecalho"
+    },
+    "nome": {
+      "minLength": 1,
+      "title": "Nome",
+      "type": "string"
+    },
+    "interesses": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "Interesses",
+      "type": "array"
+    },
+    "disciplinas_preferidas": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "Disciplinas Preferidas",
+      "type": "array"
+    },
+    "experiencias_previas": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "Experiencias Previas",
+      "type": "array"
+    },
+    "preferencias_regime": {
+      "default": [],
+      "items": {
+        "enum": [
+          "presencial",
+          "hibrido",
+          "remoto"
+        ],
+        "type": "string"
+      },
+      "title": "Preferencias Regime",
+      "type": "array"
+    },
+    "preferencias_cidades": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "Preferencias Cidades",
+      "type": "array"
+    },
+    "areas_recomendadas": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/AreaRecomendada"
+      },
+      "title": "Areas Recomendadas",
+      "type": "array"
+    },
+    "area_escolhida": {
+      "minLength": 1,
+      "title": "Area Escolhida",
+      "type": "string"
+    },
+    "cargo_pretendido": {
+      "minLength": 1,
+      "title": "Cargo Pretendido",
+      "type": "string"
+    },
+    "nivel_pretendido": {
+      "enum": [
+        "estagio",
+        "trainee",
+        "junior"
+      ],
+      "title": "Nivel Pretendido",
+      "type": "string"
+    }
+  },
+  "required": [
+    "cabecalho",
+    "nome",
+    "area_escolhida",
+    "cargo_pretendido",
+    "nivel_pretendido"
+  ],
+  "title": "PerfilCarreira",
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$comment": "Contrato do ecossistema, versão 1.0"
+}

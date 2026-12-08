@@ -1,0 +1,20 @@
+digraph radar {
+ graph [rankdir=TB, bgcolor="white", nodesep=.26, ranksep=.33, pad=.12, dpi=180];
+ node [shape=box, style="rounded,filled", fillcolor="#EAF2EF", color="#29715A", fontname="DejaVu Sans", fontsize=11, margin=".13,.08"];
+ edge [color="#526A61", arrowsize=.65, fontname="DejaVu Sans", fontsize=9];
+ in [label="CLI / API / AgentOS UI"];
+ valid [label="Validação dos documentos"];
+ subgraph cluster_w { label="Agno Workflow"; color="#29715A"; style=rounded; fontname="DejaVu Sans"; fontsize=12;
+  ex [label="1. Extração"];
+  no [label="2. Normalização"];
+  co [label="3. Comparação"];
+  ra [label="4. Ranking"];
+  la [label="5. Consolidação"];
+  ex -> no -> co -> ra -> la;
+ }
+ agent [label="Agente extrator\nGroq · Pydantic",fillcolor="#D6E7F7",color="#48799E"];
+ sql [label="SQLite\nHistórico / sessões",shape=cylinder,fillcolor="#F2F1EC",color="#888477"];
+ out [label="JSON do contrato + Markdown"];
+ expl [label="Agente explicador\nTools de análise",fillcolor="#D6E7F7",color="#48799E"];
+ in -> valid -> ex; ex -> agent [dir=both]; {rank=same;ex;agent}; la -> out -> expl; expl -> sql [dir=both]; {rank=same;expl;sql};
+}

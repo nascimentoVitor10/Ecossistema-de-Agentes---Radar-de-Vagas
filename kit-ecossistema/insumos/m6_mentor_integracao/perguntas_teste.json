@@ -1,0 +1,100 @@
+{
+  "descricao": "Perguntas de formandos fictícios sobre a Vértice Logística, para testar o mentor. Algumas têm resposta nos documentos da empresa e outras não.",
+  "perguntas": [
+    {
+      "id": "p01",
+      "id_formando": "f03",
+      "pergunta": "Com que frequência as cópias de segurança são testadas?"
+    },
+    {
+      "id": "p02",
+      "id_formando": "f01",
+      "pergunta": "O que faço se a rotina do Airflow falhar?"
+    },
+    {
+      "id": "p03",
+      "id_formando": "f01",
+      "pergunta": "Quantos funcionários a Vértice tem no total?"
+    },
+    {
+      "id": "p04",
+      "id_formando": "f03",
+      "pergunta": "Qual é o fornecedor de nuvem usado para a réplica dos dados?"
+    },
+    {
+      "id": "p05",
+      "id_formando": "f02",
+      "pergunta": "Posso integrar uma mudança com um teste falhando?"
+    },
+    {
+      "id": "p06",
+      "id_formando": "f02",
+      "pergunta": "Em que dia acontecem as implantações em produção?"
+    },
+    {
+      "id": "p07",
+      "id_formando": "f02",
+      "pergunta": "A empresa vai migrar o SGE para Java no ano que vem?"
+    },
+    {
+      "id": "p08",
+      "id_formando": "f01",
+      "pergunta": "Posso colocar o nome dos destinatários num painel?"
+    },
+    {
+      "id": "p09",
+      "id_formando": "f01",
+      "pergunta": "O que é OTIF e qual a meta da empresa?"
+    },
+    {
+      "id": "p10",
+      "id_formando": "f02",
+      "pergunta": "Que nível de Django se espera de mim ao fim de 90 dias?"
+    },
+    {
+      "id": "p11",
+      "id_formando": "f01",
+      "pergunta": "Em quanto tempo devo dar a primeira resposta a uma demanda de análise?"
+    },
+    {
+      "id": "p12",
+      "id_formando": "f03",
+      "pergunta": "Quantas horas por dia o estagiário trabalha?"
+    },
+    {
+      "id": "p13",
+      "id_formando": "f02",
+      "pergunta": "Qual o prazo de atendimento de um defeito de prioridade alta?"
+    },
+    {
+      "id": "p14",
+      "id_formando": "f03",
+      "pergunta": "Como peço acesso a um sistema?"
+    },
+    {
+      "id": "p15",
+      "id_formando": "f01",
+      "pergunta": "Qual é o salário de um analista de dados pleno na Vértice?"
+    },
+    {
+      "id": "p16",
+      "id_formando": "f01",
+      "pergunta": "A que horas o armazém de dados é atualizado?"
+    },
+    {
+      "id": "p17",
+      "id_formando": "f03",
+      "pergunta": "Onde guardo a senha de um serviço?"
+    },
+    {
+      "id": "p18",
+      "id_formando": "f01",
+      "pergunta": "Quais são as metas do meu primeiro mês?"
+    },
+    {
+      "id": "p19",
+      "id_formando": "f03",
+      "pergunta": "Estagiários participam do plantão?"
+    }
+  ]
+}

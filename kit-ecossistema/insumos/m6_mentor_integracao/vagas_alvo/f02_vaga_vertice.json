@@ -1,0 +1,64 @@
+{
+  "cabecalho": {
+    "versao_contrato": "1.0",
+    "modulo": "kit",
+    "gerado_em": "2026-11-13T09:00:00-03:00",
+    "id_formando": "f02"
+  },
+  "vaga": {
+    "id_vaga": "vt02",
+    "titulo": "Desenvolvedor(a) Back-end Júnior",
+    "empresa": "Vértice Logística S.A.",
+    "cidade": "Vitória - ES",
+    "regime": "hibrido",
+    "nivel": "junior",
+    "descricao": "Vaga do setor de Sistemas da Vértice Logística para desenvolver e manter o SGE e o portal de clientes, em Python e Django.",
+    "requisitos": [
+      {
+        "descricao": "Python intermediário",
+        "habilidade": "Python",
+        "nivel_minimo": "intermediario",
+        "obrigatorio": true
+      },
+      {
+        "descricao": "Django intermediário",
+        "habilidade": "Django",
+        "nivel_minimo": "intermediario",
+        "obrigatorio": true
+      },
+      {
+        "descricao": "SQL intermediário",
+        "habilidade": "SQL",
+        "nivel_minimo": "intermediario",
+        "obrigatorio": true
+      },
+      {
+        "descricao": "Testes automatizados com pytest",
+        "habilidade": "Testes automatizados",
+        "nivel_minimo": "basico",
+        "obrigatorio": true
+      },
+      {
+        "descricao": "Git",
+        "habilidade": "Git",
+        "nivel_minimo": "intermediario",
+        "obrigatorio": true
+      },
+      {
+        "descricao": "Docker",
+        "habilidade": "Docker",
+        "nivel_minimo": "basico",
+        "obrigatorio": false
+      }
+    ],
+    "responsabilidades": [
+      "Desenvolver e manter funcionalidades do SGE e do portal de clientes",
+      "Escrever testes automatizados",
+      "Corrigir defeitos"
+    ],
+    "beneficios": [
+      "Vale-refeição",
+      "Plano de saúde"
+    ]
+  }
+}

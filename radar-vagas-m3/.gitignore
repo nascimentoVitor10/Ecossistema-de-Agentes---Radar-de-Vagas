@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+dados/
+*.db
+*.db-*
+payload.json
+saidas_llm/
+saidas_demo/
+saidas_texto/

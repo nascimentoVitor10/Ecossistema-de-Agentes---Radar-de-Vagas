@@ -1,0 +1,71 @@
+{
+  "cabecalho": {
+    "versao_contrato": "1.0",
+    "modulo": "kit",
+    "gerado_em": "2026-11-13T09:00:00-03:00",
+    "id_formando": "f03"
+  },
+  "vaga": {
+    "id_vaga": "vf03",
+    "titulo": "Estágio em Infraestrutura e DevOps",
+    "empresa": "Horizonte Cloud Serviços Ltda.",
+    "cidade": "Vitória - ES",
+    "regime": "remoto",
+    "nivel": "estagio",
+    "descricao": "A Horizonte Cloud oferece estágio em Infraestrutura e DevOps. Atividades: apoiar a manutenção de servidores Linux; automatizar tarefas com scripts; acompanhar implantações com contêineres. Requisitos: Linux básico; redes básico; Docker básico; Git básico. Desejável: noções de Kubernetes; noções de Terraform; Python básico. Benefícios: bolsa-auxílio, auxílio-transporte, curso preparatório para certificação em nuvem.",
+    "requisitos": [
+      {
+        "descricao": "Linux básico",
+        "habilidade": "Linux",
+        "nivel_minimo": "basico",
+        "obrigatorio": true
+      },
+      {
+        "descricao": "Redes básico",
+        "habilidade": "Redes de computadores",
+        "nivel_minimo": "basico",
+        "obrigatorio": true
+      },
+      {
+        "descricao": "Docker básico",
+        "habilidade": "Docker",
+        "nivel_minimo": "basico",
+        "obrigatorio": true
+      },
+      {
+        "descricao": "Git básico",
+        "habilidade": "Git",
+        "nivel_minimo": "basico",
+        "obrigatorio": true
+      },
+      {
+        "descricao": "Noções de Kubernetes",
+        "habilidade": "Kubernetes",
+        "nivel_minimo": "basico",
+        "obrigatorio": false
+      },
+      {
+        "descricao": "Noções de Terraform",
+        "habilidade": "Terraform",
+        "nivel_minimo": "basico",
+        "obrigatorio": false
+      },
+      {
+        "descricao": "Python básico",
+        "habilidade": "Python",
+        "nivel_minimo": "basico",
+        "obrigatorio": false
+      }
+    ],
+    "responsabilidades": [
+      "Apoiar a manutenção de servidores Linux",
+      "Automatizar tarefas com scripts",
+      "Acompanhar implantações com contêineres"
+    ],
+    "beneficios": [
+      "Bolsa-auxílio",
+      "Auxílio-transporte",
+      "Curso preparatório para certificação em nuvem"
+    ]
+  }
+}

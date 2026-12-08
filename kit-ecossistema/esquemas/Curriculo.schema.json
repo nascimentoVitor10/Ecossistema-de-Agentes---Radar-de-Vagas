@@ -1,0 +1,433 @@
+{
+  "$defs": {
+    "Cabecalho": {
+      "additionalProperties": false,
+      "properties": {
+        "versao_contrato": {
+          "const": "1.0",
+          "default": "1.0",
+          "title": "Versao Contrato",
+          "type": "string"
+        },
+        "modulo": {
+          "minLength": 1,
+          "title": "Modulo",
+          "type": "string"
+        },
+        "gerado_em": {
+          "format": "date-time",
+          "title": "Gerado Em",
+          "type": "string"
+        },
+        "id_formando": {
+          "minLength": 1,
+          "title": "Id Formando",
+          "type": "string"
+        }
+      },
+      "required": [
+        "modulo",
+        "gerado_em",
+        "id_formando"
+      ],
+      "title": "Cabecalho",
+      "type": "object"
+    },
+    "Certificacao": {
+      "additionalProperties": false,
+      "properties": {
+        "nome": {
+          "minLength": 1,
+          "title": "Nome",
+          "type": "string"
+        },
+        "emissor": {
+          "minLength": 1,
+          "title": "Emissor",
+          "type": "string"
+        },
+        "ano": {
+          "maximum": 2100,
+          "minimum": 1950,
+          "title": "Ano",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "nome",
+        "emissor",
+        "ano"
+      ],
+      "title": "Certificacao",
+      "type": "object"
+    },
+    "DadosPessoais": {
+      "additionalProperties": false,
+      "properties": {
+        "nome": {
+          "minLength": 1,
+          "title": "Nome",
+          "type": "string"
+        },
+        "email": {
+          "pattern": "^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$",
+          "title": "Email",
+          "type": "string"
+        },
+        "telefone": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Telefone"
+        },
+        "cidade": {
+          "minLength": 1,
+          "title": "Cidade",
+          "type": "string"
+        },
+        "links": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Links",
+          "type": "array"
+        }
+      },
+      "required": [
+        "nome",
+        "email",
+        "cidade"
+      ],
+      "title": "DadosPessoais",
+      "type": "object"
+    },
+    "Experiencia": {
+      "additionalProperties": false,
+      "properties": {
+        "cargo": {
+          "minLength": 1,
+          "title": "Cargo",
+          "type": "string"
+        },
+        "organizacao": {
+          "minLength": 1,
+          "title": "Organizacao",
+          "type": "string"
+        },
+        "tipo": {
+          "enum": [
+            "emprego",
+            "estagio",
+            "monitoria",
+            "iniciacao_cientifica",
+            "voluntariado",
+            "freelance"
+          ],
+          "title": "Tipo",
+          "type": "string"
+        },
+        "inicio": {
+          "pattern": "^\\d{4}-(0[1-9]|1[0-2])$",
+          "title": "Inicio",
+          "type": "string"
+        },
+        "fim": {
+          "anyOf": [
+            {
+              "pattern": "^\\d{4}-(0[1-9]|1[0-2])$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Fim"
+        },
+        "atividades": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Atividades",
+          "type": "array"
+        },
+        "resultados": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Resultados",
+          "type": "array"
+        },
+        "tecnologias": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Tecnologias",
+          "type": "array"
+        }
+      },
+      "required": [
+        "cargo",
+        "organizacao",
+        "tipo",
+        "inicio"
+      ],
+      "title": "Experiencia",
+      "type": "object"
+    },
+    "Formacao": {
+      "additionalProperties": false,
+      "properties": {
+        "curso": {
+          "minLength": 1,
+          "title": "Curso",
+          "type": "string"
+        },
+        "instituicao": {
+          "minLength": 1,
+          "title": "Instituicao",
+          "type": "string"
+        },
+        "inicio": {
+          "pattern": "^\\d{4}-(0[1-9]|1[0-2])$",
+          "title": "Inicio",
+          "type": "string"
+        },
+        "conclusao": {
+          "anyOf": [
+            {
+              "pattern": "^\\d{4}-(0[1-9]|1[0-2])$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Conclusao"
+        },
+        "situacao": {
+          "enum": [
+            "cursando",
+            "concluido",
+            "trancado"
+          ],
+          "title": "Situacao",
+          "type": "string"
+        }
+      },
+      "required": [
+        "curso",
+        "instituicao",
+        "inicio",
+        "situacao"
+      ],
+      "title": "Formacao",
+      "type": "object"
+    },
+    "Habilidade": {
+      "additionalProperties": false,
+      "properties": {
+        "nome": {
+          "minLength": 1,
+          "title": "Nome",
+          "type": "string"
+        },
+        "categoria": {
+          "enum": [
+            "tecnica",
+            "ferramenta",
+            "comportamental",
+            "idioma"
+          ],
+          "title": "Categoria",
+          "type": "string"
+        },
+        "nivel": {
+          "enum": [
+            "basico",
+            "intermediario",
+            "avancado"
+          ],
+          "title": "Nivel",
+          "type": "string"
+        },
+        "evidencias": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Evidencias",
+          "type": "array"
+        }
+      },
+      "required": [
+        "nome",
+        "categoria",
+        "nivel"
+      ],
+      "title": "Habilidade",
+      "type": "object"
+    },
+    "Idioma": {
+      "additionalProperties": false,
+      "properties": {
+        "idioma": {
+          "minLength": 1,
+          "title": "Idioma",
+          "type": "string"
+        },
+        "nivel": {
+          "enum": [
+            "basico",
+            "intermediario",
+            "avancado",
+            "fluente"
+          ],
+          "title": "Nivel",
+          "type": "string"
+        }
+      },
+      "required": [
+        "idioma",
+        "nivel"
+      ],
+      "title": "Idioma",
+      "type": "object"
+    },
+    "Projeto": {
+      "additionalProperties": false,
+      "properties": {
+        "nome": {
+          "minLength": 1,
+          "title": "Nome",
+          "type": "string"
+        },
+        "descricao": {
+          "minLength": 1,
+          "title": "Descricao",
+          "type": "string"
+        },
+        "tecnologias": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Tecnologias",
+          "type": "array"
+        },
+        "link": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Link"
+        },
+        "resultados": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Resultados",
+          "type": "array"
+        }
+      },
+      "required": [
+        "nome",
+        "descricao"
+      ],
+      "title": "Projeto",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "cabecalho": {
+      "$ref": "#/$defs/Cabecalho"
+    },
+    "dados_pessoais": {
+      "$ref": "#/$defs/DadosPessoais"
+    },
+    "objetivo": {
+      "default": "",
+      "title": "Objetivo",
+      "type": "string"
+    },
+    "resumo": {
+      "default": "",
+      "title": "Resumo",
+      "type": "string"
+    },
+    "formacao": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/Formacao"
+      },
+      "title": "Formacao",
+      "type": "array"
+    },
+    "experiencias": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/Experiencia"
+      },
+      "title": "Experiencias",
+      "type": "array"
+    },
+    "projetos": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/Projeto"
+      },
+      "title": "Projetos",
+      "type": "array"
+    },
+    "habilidades": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/Habilidade"
+      },
+      "title": "Habilidades",
+      "type": "array"
+    },
+    "idiomas": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/Idioma"
+      },
+      "title": "Idiomas",
+      "type": "array"
+    },
+    "certificacoes": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/Certificacao"
+      },
+      "title": "Certificacoes",
+      "type": "array"
+    }
+  },
+  "required": [
+    "cabecalho",
+    "dados_pessoais"
+  ],
+  "title": "Curriculo",
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$comment": "Contrato do ecossistema, versão 1.0"
+}

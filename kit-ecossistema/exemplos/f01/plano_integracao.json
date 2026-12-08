@@ -1,0 +1,63 @@
+{
+  "cabecalho": {
+    "versao_contrato": "1.0",
+    "modulo": "mentor_integracao",
+    "gerado_em": "2026-11-13T12:30:00-03:00",
+    "id_formando": "f01"
+  },
+  "empresa": "Vértice Logística S.A.",
+  "setor": "Inteligência Operacional",
+  "cargo": "Analista de Dados Júnior",
+  "lacunas_funcao": [
+    {
+      "habilidade": "Indicadores logísticos",
+      "nivel_atual": "nenhum",
+      "nivel_necessario": "basico",
+      "prioridade": "alta",
+      "obrigatoria": true,
+      "frequencia": 1,
+      "vagas_relacionadas": [
+        "vf01"
+      ]
+    }
+  ],
+  "etapas": [
+    {
+      "semana": 1,
+      "objetivos": [
+        "Conhecer o setor e os indicadores acompanhados"
+      ],
+      "topicos": [
+        "Estrutura do setor",
+        "Glossário de indicadores logísticos"
+      ],
+      "documentos_referencia": [
+        "manual_inteligencia_operacional.md",
+        "glossario.md"
+      ],
+      "atividades": [
+        "Ler o manual do setor",
+        "Listar os indicadores do painel principal"
+      ],
+      "situacao": "concluido"
+    },
+    {
+      "semana": 2,
+      "objetivos": [
+        "Entender o fluxo de dados das entregas"
+      ],
+      "topicos": [
+        "Origem dos dados de entregas",
+        "Procedimento de atualização dos painéis"
+      ],
+      "documentos_referencia": [
+        "procedimentos.md"
+      ],
+      "atividades": [
+        "Acompanhar uma atualização de painel"
+      ],
+      "situacao": "em_andamento"
+    }
+  ],
+  "sessoes": []
+}

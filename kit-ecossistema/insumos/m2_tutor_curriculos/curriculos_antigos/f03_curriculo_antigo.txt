@@ -1,0 +1,7 @@
+Tainá Ribeiro Costa — Serra, ES — taina.costa@example.com
+
+Sou estudante de SI no Ifes e gosto de redes e linux. Fiz monitoria de redes no 2º semestre de 2025 e antes disso fui voluntária fazendo suporte na Associação Comunitária Bairro Novo (2024 a 2025), onde cuidava de computadores, rede e backup.
+
+Em casa tenho um servidor linux com docker e uns scripts de backup em shell com rsync.
+
+Certificado Linux Essentials (LPI) 2025. Inglês intermediário. Python básico.

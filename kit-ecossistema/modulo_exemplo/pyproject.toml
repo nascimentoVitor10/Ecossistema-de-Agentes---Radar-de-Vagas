@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "exemplo-pitch"
+version = "1.0.0"
+description = "Módulo de exemplo do ecossistema \"Do diploma ao primeiro emprego\": apresentação pessoal de 30 segundos"
+requires-python = ">=3.10"
+dependencies = [
+    "carreira-contratos>=1.0,<2",
+    "agno==3.2.0",
+    "fastapi[standard]>=0.115",
+    "sqlalchemy[asyncio]>=2.0",
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+groq = ["groq"]
+google = ["google-genai"]
+ollama = ["ollama"]
+testes = ["pytest", "httpx"]
+
+[project.scripts]
+exemplo-pitch = "exemplo_pitch.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

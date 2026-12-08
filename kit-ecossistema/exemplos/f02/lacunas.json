@@ -1,0 +1,55 @@
+{
+  "cabecalho": {
+    "versao_contrato": "1.0",
+    "modulo": "radar_vagas",
+    "gerado_em": "2026-11-13T10:00:00-03:00",
+    "id_formando": "f02"
+  },
+  "id_vaga_alvo": "vf02",
+  "itens": [
+    {
+      "habilidade": "Django",
+      "nivel_atual": "basico",
+      "nivel_necessario": "intermediario",
+      "prioridade": "alta",
+      "obrigatoria": true,
+      "frequencia": 1,
+      "vagas_relacionadas": [
+        "vf02"
+      ]
+    },
+    {
+      "habilidade": "SQL",
+      "nivel_atual": "basico",
+      "nivel_necessario": "intermediario",
+      "prioridade": "alta",
+      "obrigatoria": true,
+      "frequencia": 1,
+      "vagas_relacionadas": [
+        "vf02"
+      ]
+    },
+    {
+      "habilidade": "Testes automatizados",
+      "nivel_atual": "nenhum",
+      "nivel_necessario": "basico",
+      "prioridade": "alta",
+      "obrigatoria": true,
+      "frequencia": 1,
+      "vagas_relacionadas": [
+        "vf02"
+      ]
+    },
+    {
+      "habilidade": "AWS",
+      "nivel_atual": "nenhum",
+      "nivel_necessario": "basico",
+      "prioridade": "baixa",
+      "obrigatoria": false,
+      "frequencia": 1,
+      "vagas_relacionadas": [
+        "vf02"
+      ]
+    }
+  ]
+}

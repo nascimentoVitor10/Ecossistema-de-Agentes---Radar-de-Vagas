@@ -1,0 +1,65 @@
+{
+  "cabecalho": {
+    "versao_contrato": "1.0",
+    "modulo": "kit",
+    "gerado_em": "2026-11-13T09:00:00-03:00",
+    "id_formando": "f02"
+  },
+  "vaga": {
+    "id_vaga": "vf02",
+    "titulo": "Desenvolvedor(a) Back-end Júnior",
+    "empresa": "Nimbus Tecnologia Ltda.",
+    "cidade": "Serra - ES",
+    "regime": "presencial",
+    "nivel": "junior",
+    "descricao": "A Nimbus Tecnologia contrata desenvolvedor(a) back-end júnior para o time de produtos. Responsabilidades: desenvolver e manter APIs REST em Python; escrever testes automatizados; participar das revisões de código. Requisitos: Python intermediário; Django intermediário; SQL intermediário; noções de testes automatizados. Desejável: Docker; noções de AWS. Benefícios: vale-alimentação, plano de saúde e odontológico, auxílio para cursos.",
+    "requisitos": [
+      {
+        "descricao": "Python intermediário",
+        "habilidade": "Python",
+        "nivel_minimo": "intermediario",
+        "obrigatorio": true
+      },
+      {
+        "descricao": "Django intermediário",
+        "habilidade": "Django",
+        "nivel_minimo": "intermediario",
+        "obrigatorio": true
+      },
+      {
+        "descricao": "SQL intermediário",
+        "habilidade": "SQL",
+        "nivel_minimo": "intermediario",
+        "obrigatorio": true
+      },
+      {
+        "descricao": "Noções de testes automatizados",
+        "habilidade": "Testes automatizados",
+        "nivel_minimo": "basico",
+        "obrigatorio": true
+      },
+      {
+        "descricao": "Docker",
+        "habilidade": "Docker",
+        "nivel_minimo": "basico",
+        "obrigatorio": false
+      },
+      {
+        "descricao": "Noções de AWS",
+        "habilidade": "AWS",
+        "nivel_minimo": "basico",
+        "obrigatorio": false
+      }
+    ],
+    "responsabilidades": [
+      "Desenvolver e manter APIs REST em Python",
+      "Escrever testes automatizados",
+      "Participar das revisões de código"
+    ],
+    "beneficios": [
+      "Vale-alimentação",
+      "Plano de saúde e odontológico",
+      "Auxílio para cursos"
+    ]
+  }
+}
