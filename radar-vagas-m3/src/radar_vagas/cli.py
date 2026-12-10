@@ -58,7 +58,8 @@ def main(argv=None):
         gravar(saida,args.saida,resolver_filtros(e,f),origem)
         print(f'Recomendação: {saida.relatorio_aderencia.id_vaga_recomendada} | {len(saida.relatorio_aderencia.avaliacoes)} vagas | {origem}\nArquivos: {args.saida}')
         if args.cmd=='conversar':
-            id_sessao=str(uuid.uuid4());estado={'resultado':saida.model_dump(mode='json')}
+            # Só o resumo vai para o contexto; o explicador busca o detalhe de cada vaga pelas tools.
+            id_sessao=str(uuid.uuid4());estado={'resumo':sv.resumo_dict(saida.relatorio_aderencia.cabecalho.id_formando)}
             print('Sessão:',id_sessao,'(digite /fim para sair)')
             primeira=True
             while True:

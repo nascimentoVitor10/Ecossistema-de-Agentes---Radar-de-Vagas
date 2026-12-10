@@ -65,18 +65,49 @@ def avaliar(vaga, inv):
     return AvaliacaoVaga(id_vaga=vaga.id_vaga,nota=nota,requisitos_atendidos=atendidos,
       requisitos_parciais=parciais,requisitos_faltantes=faltantes,justificativa=justificativa),gaps
 
-def consolidar(gaps):
+# Vaga "ao alcance": o formando já atende pelo menos metade dela. Lacunas de vagas distantes
+# (de outra área, por exemplo) ficam com prioridade baixa.
+NOTA_AO_ALCANCE = 50
+
+
+def prioridade_lacuna(ids, obrig, notas, recomendada):
+    """Regra da prioridade de uma lacuna.
+
+    ids: vagas elegíveis que pedem a habilidade; obrig: as que a pedem como obrigatória;
+    notas: nota de cada vaga; recomendada: ID da vaga recomendada.
+    - alta: obrigatória na vaga recomendada, ou obrigatória em 2+ vagas ao alcance;
+    - media: pedida na recomendada, obrigatória em 1 vaga ao alcance, ou pedida em 2+ vagas ao alcance;
+    - baixa: só aparece em vagas distantes ou em uma única vaga ao alcance como desejável.
+    """
+    perto={i for i in ids if notas.get(i,100)>=NOTA_AO_ALCANCE}
+    obrig_perto=obrig&perto
+    if recomendada in obrig or len(obrig_perto)>=2:return 'alta'
+    if recomendada in ids or obrig_perto or len(perto)>=2:return 'media'
+    return 'baixa'
+
+
+def consolidar(gaps, notas=None, recomendada=None, elegiveis=None):
+    """Junta as faltas de todas as vagas em lacunas por habilidade.
+
+    Só contam as vagas elegíveis (as que passam nos filtros do perfil ou da CLI). Sem notas, todas
+    as vagas contam como ao alcance (comportamento antigo, usado nos testes unitários).
+    Ordem: prioridade; depois relevância (soma de peso x nota das vagas que pedem: obrigatório 3,
+    desejável 1); depois frequência; depois nome.
+    """
+    notas=notas or {}
     grupos={}
     for nome,n,minimo,obrigatorio,id_ in gaps:
+        if elegiveis is not None and id_ not in elegiveis:continue
         k=chave(nome); g=grupos.setdefault(k,{'nome':nome,'n':n,'minimo':minimo,'obrig':set(),'ids':set()})
         g['minimo']=max(g['minimo'],minimo); g['ids'].add(id_)
         if obrigatorio:g['obrig'].add(id_)
     itens=[]
     for g in grupos.values():
-        freq=len(g['ids']); o=len(g['obrig']); prioridade='alta' if o>=2 else 'media' if o or freq>=2 else 'baixa'
+        prioridade=prioridade_lacuna(g['ids'],g['obrig'],notas,recomendada)
+        relevancia=sum((3 if i in g['obrig'] else 1)*notas.get(i,100) for i in g['ids'])
         l=Lacuna(habilidade=g['nome'],nivel_atual=NOME_NIVEL[g['n']],nivel_necessario=NOME_NIVEL[g['minimo']],
-          prioridade=prioridade,obrigatoria=bool(o),frequencia=freq,vagas_relacionadas=sorted(g['ids']))
-        itens.append((l,o))
+          prioridade=prioridade,obrigatoria=bool(g['obrig']),frequencia=len(g['ids']),vagas_relacionadas=sorted(g['ids']))
+        itens.append((l,relevancia))
     ordem={'alta':0,'media':1,'baixa':2}
     return [l for l,_ in sorted(itens,key=lambda t:(ordem[t[0].prioridade],-t[1],-t[0].frequencia,chave(t[0].habilidade)))]
 
@@ -110,7 +141,11 @@ def finalizar(entrada,vagas,comparacoes,ranking,filtros):
     r=RelatorioAderencia(cabecalho=cab,vagas_estruturadas=vagas,avaliacoes=avs,id_vaga_recomendada=rec.id_vaga,
       justificativa_recomendacao=f'{rec.id_vaga} tem a maior nota entre vagas elegíveis ({rec.nota}/100); empate por ID. Filtros: {filtros.model_dump_json()}. '+rec.justificativa,
       competencias_mais_pedidas=[n for n,_ in frequencias(vagas)])
-    l=Lacunas(cabecalho=cab,id_vaga_alvo=rec.id_vaga,itens=consolidar([g for _,gs in comparacoes for g in gs]))
+    # Lacunas: só vagas elegíveis, ponderadas pela nota de cada vaga e pela vaga recomendada.
+    elegiveis={v.id_vaga for v in vagas if elegivel(v,filtros)}
+    notas={a.id_vaga:a.nota for a in avs}
+    l=Lacunas(cabecalho=cab,id_vaga_alvo=rec.id_vaga,
+      itens=consolidar([g for _,gs in comparacoes for g in gs],notas=notas,recomendada=rec.id_vaga,elegiveis=elegiveis))
     result=Saida(relatorio_aderencia=r,lacunas=l)
     check=verificar('radar_vagas',{'Curriculo':entrada.curriculo,'ConjuntoVagas':entrada.conjunto_vagas},{'RelatorioAderencia':r,'Lacunas':l})
     if check.erros: raise ValueError('; '.join(check.erros))

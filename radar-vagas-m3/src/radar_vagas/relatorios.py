@@ -10,7 +10,7 @@ def markdown(saida, filtros, origem):
       '| Posição | ID | Título | Nota | Elegível |','|---:|---|---|---:|---|']
     for i,a in enumerate(r.avaliacoes,1):
         v=vagas[a.id_vaga]; linhas.append(f'| {i} | {cel(a.id_vaga)} | {cel(v.titulo)} | {a.nota} | {"Sim" if elegivel(v,filtros) else "Não"} |')
-    linhas += ['', '## Lacunas no conjunto completo','| Habilidade | Atual | Necessário | Prioridade | Frequência | Obrigatória | Vagas |','|---|---|---|---|---:|---|---|']
+    linhas += ['', '## Lacunas (vagas elegíveis, por prioridade)','| Habilidade | Atual | Necessário | Prioridade | Frequência | Obrigatória | Vagas |','|---|---|---|---|---:|---|---|']
     for x in l.itens: linhas.append(f'| {cel(x.habilidade)} | {x.nivel_atual} | {x.nivel_necessario} | {x.prioridade} | {x.frequencia} | {x.obrigatoria} | {cel(", ".join(x.vagas_relacionadas))} |')
     linhas += ['', '## Competências mais pedidas (vagas distintas)']+[f'- {n}: {q}' for n,q in frequencias(r.vagas_estruturadas)]
     linhas += ['', '## Justificativas por vaga']

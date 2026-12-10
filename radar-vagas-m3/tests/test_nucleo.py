@@ -23,6 +23,13 @@ def req(h,n=None,o=True):return Requisito(descricao=h,habilidade=h,nivel_minimo=
 @pytest.mark.parametrize('origem,esperado',[('PostgreSQL','SQL'),('Python avançado','Python'),('REDES TCP/IP','Redes de computadores'),('PowerBI','Power BI'),('Django','Django')])
 def test_alias(origem,esperado):assert canonico(origem)==esperado
 
+@pytest.mark.parametrize('origem,esperado',[('atendimento_ao_usuario','Atendimento ao usuário'),('banco de dados relacionais','SQL'),('power_bi','Power BI'),('Noções de AWS','AWS'),('Fundamentos de estatística','Estatística'),('Conhecimento em Linux','Linux')])
+def test_alias_variacoes_do_modelo(origem,esperado):assert canonico(origem)==esperado
+
+def test_sublinhado_casa_com_o_curriculo(entrada):
+    inv=inventario(entrada.curriculo.model_copy(update={'habilidades':[h.model_copy(update={'nome':'Trabalho em equipe'}) for h in entrada.curriculo.habilidades[:1]]}))
+    assert float(comparar_requisito(req('trabalho_em_equipe'),inv)[0])==1
+
 @pytest.mark.parametrize('h,n,esperado',[('Python','intermediario',1),('Python','avancado',2/3),('Docker','basico',0),('Python ou Java','basico',1),('Inglês','intermediario',1),('SQL',None,1)])
 def test_comparacao(entrada,h,n,esperado):assert float(comparar_requisito(req(h,n),inventario(entrada.curriculo))[0])==pytest.approx(esperado)
 

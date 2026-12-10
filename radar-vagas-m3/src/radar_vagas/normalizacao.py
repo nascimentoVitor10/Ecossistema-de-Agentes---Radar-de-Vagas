@@ -5,11 +5,13 @@ NIVEIS = {'nenhum': 0, 'basico': 1, 'intermediario': 2, 'avancado': 3, 'fluente'
 NOME_NIVEL = ['nenhum','basico','intermediario','avancado']
 
 def chave(s: str) -> str:
+    # O modelo às vezes devolve nomes em snake_case ("atendimento_ao_usuario"); "_" vale como espaço.
+    s = s.replace('_', ' ')
     return ' '.join(''.join(c for c in unicodedata.normalize('NFKD', s.casefold()) if not unicodedata.combining(c)).split())
 
 # Equivalências de competência, não inferência de domínio de tecnologias adjacentes.
 GRUPOS = {
-    'SQL': ['PostgreSQL','SQL Server','MySQL','Bancos de dados relacionais','Banco de dados relacional','consultas SQL'],
+    'SQL': ['PostgreSQL','SQL Server','MySQL','Bancos de dados relacionais','Banco de dados relacional','Banco de dados relacionais','consultas SQL'],
     'Python': ['linguagem Python'], 'Power BI': ['PowerBI'], 'Git': ['versionamento com Git'],
     'Estatística': ['Estatística descritiva','Fundamentos de estatística'],
     'Redes de computadores': ['Redes','TCP/IP','Redes TCP/IP'],
@@ -24,6 +26,8 @@ ALIASES = {chave(a): canon for canon, aliases in GRUPOS.items() for a in [canon,
 
 def canonico(nome: str) -> str:
     nome = re.sub(r'\s+(básic[oa]|basic[oa]|intermediári[oa]|intermediari[oa]|avançad[oa]|avancad[oa])$', '', nome.strip(), flags=re.I)
+    # "Noções de X", "Fundamentos de X", "Conhecimento em X" falam do nível (já em nivel_minimo), não da habilidade.
+    nome = re.sub(r'^(no[çc][õo]es|fundamentos|conhecimentos?)\s+(de|em|sobre)\s+', '', nome.strip(), flags=re.I)
     return ALIASES.get(chave(nome), nome.strip())
 
 def alternativas(nome: str) -> list[str]:
