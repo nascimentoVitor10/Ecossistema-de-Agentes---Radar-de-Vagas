@@ -1,0 +1,69 @@
+{
+  "cabecalho": {
+    "versao_contrato": "1.0",
+    "modulo": "kit",
+    "gerado_em": "2026-12-09T10:00:00-03:00",
+    "id_formando": "c02"
+  },
+  "dados_pessoais": {
+    "nome": "Caio Teste Infra",
+    "email": "c02@exemplo.com",
+    "telefone": null,
+    "cidade": "Serra",
+    "links": []
+  },
+  "formacao": [
+    {
+      "curso": "Sistemas de Informação",
+      "instituicao": "Instituto Fictício",
+      "inicio": "2023-02",
+      "conclusao": "2026-12",
+      "situacao": "cursando"
+    }
+  ],
+  "habilidades": [
+    {
+      "nome": "Linux",
+      "categoria": "tecnica",
+      "nivel": "avancado",
+      "evidencias": []
+    },
+    {
+      "nome": "Redes de computadores",
+      "categoria": "tecnica",
+      "nivel": "avancado",
+      "evidencias": []
+    },
+    {
+      "nome": "Windows",
+      "categoria": "tecnica",
+      "nivel": "intermediario",
+      "evidencias": []
+    },
+    {
+      "nome": "Bash",
+      "categoria": "tecnica",
+      "nivel": "intermediario",
+      "evidencias": []
+    },
+    {
+      "nome": "Atendimento ao usuário",
+      "categoria": "comportamental",
+      "nivel": "intermediario",
+      "evidencias": []
+    },
+    {
+      "nome": "Virtualização",
+      "categoria": "tecnica",
+      "nivel": "intermediario",
+      "evidencias": []
+    },
+    {
+      "nome": "Docker",
+      "categoria": "ferramenta",
+      "nivel": "basico",
+      "evidencias": []
+    }
+  ],
+  "idiomas": []
+}

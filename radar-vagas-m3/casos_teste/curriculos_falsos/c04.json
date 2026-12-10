@@ -1,0 +1,26 @@
+{
+  "cabecalho": {
+    "versao_contrato": "1.0",
+    "modulo": "kit",
+    "gerado_em": "2026-12-09T10:00:00-03:00",
+    "id_formando": "c04"
+  },
+  "dados_pessoais": {
+    "nome": "Edu Teste Vazio",
+    "email": "c04@exemplo.com",
+    "telefone": null,
+    "cidade": "Serra",
+    "links": []
+  },
+  "formacao": [
+    {
+      "curso": "Sistemas de Informação",
+      "instituicao": "Instituto Fictício",
+      "inicio": "2023-02",
+      "conclusao": "2026-12",
+      "situacao": "cursando"
+    }
+  ],
+  "habilidades": [],
+  "idiomas": []
+}

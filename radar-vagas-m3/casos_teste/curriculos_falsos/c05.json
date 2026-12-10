@@ -1,0 +1,63 @@
+{
+  "cabecalho": {
+    "versao_contrato": "1.0",
+    "modulo": "kit",
+    "gerado_em": "2026-12-09T10:00:00-03:00",
+    "id_formando": "c05"
+  },
+  "dados_pessoais": {
+    "nome": "Fabi Teste Projetos",
+    "email": "c05@exemplo.com",
+    "telefone": null,
+    "cidade": "Serra",
+    "links": []
+  },
+  "formacao": [
+    {
+      "curso": "Sistemas de Informação",
+      "instituicao": "Instituto Fictício",
+      "inicio": "2023-02",
+      "conclusao": "2026-12",
+      "situacao": "cursando"
+    }
+  ],
+  "habilidades": [
+    {
+      "nome": "Comunicação",
+      "categoria": "comportamental",
+      "nivel": "basico",
+      "evidencias": []
+    }
+  ],
+  "idiomas": [],
+  "projetos": [
+    {
+      "nome": "Cluster caseiro",
+      "descricao": "Projeto pessoal com contêineres.",
+      "tecnologias": [
+        "Docker",
+        "Kubernetes",
+        "React"
+      ],
+      "link": null,
+      "resultados": []
+    }
+  ],
+  "experiencias": [
+    {
+      "cargo": "Monitor",
+      "organizacao": "Instituto Fictício",
+      "tipo": "monitoria",
+      "inicio": "2025-03",
+      "fim": "2025-12",
+      "atividades": [
+        "Apoio em laboratório"
+      ],
+      "resultados": [],
+      "tecnologias": [
+        "Docker",
+        "Linux"
+      ]
+    }
+  ]
+}
