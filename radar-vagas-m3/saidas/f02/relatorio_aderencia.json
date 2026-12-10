@@ -2,7 +2,7 @@
   "cabecalho": {
     "versao_contrato": "1.0",
     "modulo": "radar_vagas",
-    "gerado_em": "2026-11-27T02:55:43.603977Z",
+    "gerado_em": "2026-12-09T21:49:30.002211-03:00",
     "id_formando": "f02"
   },
   "vagas_estruturadas": [
@@ -17,7 +17,7 @@
       "requisitos": [
         {
           "descricao": "Cursando Sistemas de Informação, Ciência da Computação, Estatística ou áreas afins",
-          "habilidade": "Formação superior em andamento",
+          "habilidade": "Cursando Sistemas de Informação, Ciência da Computação, Estatística ou áreas afins",
           "nivel_minimo": null,
           "obrigatorio": true
         },
@@ -73,7 +73,7 @@
           "obrigatorio": true
         },
         {
-          "descricao": "incluindo DAX",
+          "descricao": "DAX",
           "habilidade": "DAX",
           "nivel_minimo": null,
           "obrigatorio": true
@@ -92,7 +92,7 @@
         },
         {
           "descricao": "Conhecimentos em modelagem dimensional",
-          "habilidade": "Modelagem dimensional",
+          "habilidade": "modelagem dimensional",
           "nivel_minimo": null,
           "obrigatorio": false
         }
@@ -137,7 +137,7 @@
         },
         {
           "descricao": "Experiência mínima de três anos na área",
-          "habilidade": "Experiência profissional de 3 anos",
+          "habilidade": "Experiência mínima de três anos na área",
           "nivel_minimo": null,
           "obrigatorio": true
         },
@@ -175,7 +175,7 @@
           "obrigatorio": true
         },
         {
-          "descricao": "Python com pandas | Python;",
+          "descricao": "Python",
           "habilidade": "Python",
           "nivel_minimo": null,
           "obrigatorio": true
@@ -239,7 +239,7 @@
         },
         {
           "descricao": "Apache Airflow ou outro orquestrador",
-          "habilidade": "Apache Airflow ou Orquestração de dados",
+          "habilidade": "Apache Airflow ou outro orquestrador",
           "nivel_minimo": null,
           "obrigatorio": true
         },
@@ -251,7 +251,7 @@
         },
         {
           "descricao": "experiência com serviços de nuvem (AWS, Azure ou GCP)",
-          "habilidade": "AWS ou Azure ou GCP",
+          "habilidade": "experiência com serviços de nuvem (AWS, Azure ou GCP)",
           "nivel_minimo": null,
           "obrigatorio": false
         },
@@ -358,7 +358,7 @@
         },
         {
           "descricao": "testes com pytest",
-          "habilidade": "pytest",
+          "habilidade": "testes com pytest",
           "nivel_minimo": null,
           "obrigatorio": false
         },
@@ -460,7 +460,7 @@
         },
         {
           "descricao": "Noções de banco de dados",
-          "habilidade": "Banco de dados",
+          "habilidade": "banco de dados",
           "nivel_minimo": "basico",
           "obrigatorio": true
         },
@@ -472,7 +472,7 @@
         },
         {
           "descricao": "trabalhar em equipe",
-          "habilidade": "Trabalho em equipe",
+          "habilidade": "trabalhar em equipe",
           "nivel_minimo": null,
           "obrigatorio": true
         },
@@ -516,26 +516,26 @@
           "obrigatorio": true
         },
         {
-          "descricao": "Mensageria (RabbitMQ ou Kafka)",
+          "descricao": "RabbitMQ ou Kafka",
           "habilidade": "RabbitMQ ou Kafka",
           "nivel_minimo": null,
           "obrigatorio": true
         },
         {
-          "descricao": "Docker e Kubernetes",
+          "descricao": "Docker",
           "habilidade": "Docker",
           "nivel_minimo": null,
           "obrigatorio": true
         },
         {
-          "descricao": "Docker e Kubernetes",
+          "descricao": "Kubernetes",
           "habilidade": "Kubernetes",
           "nivel_minimo": null,
           "obrigatorio": true
         },
         {
           "descricao": "Experiência de quatro anos com desenvolvimento",
-          "habilidade": "Experiência profissional de 4 anos em desenvolvimento",
+          "habilidade": "Experiência de quatro anos com desenvolvimento",
           "nivel_minimo": null,
           "obrigatorio": true
         },
@@ -618,13 +618,13 @@
       "requisitos": [
         {
           "descricao": "Fundamentos de teste de software",
-          "habilidade": "Teste de software",
+          "habilidade": "teste de software",
           "nivel_minimo": null,
           "obrigatorio": true
         },
         {
           "descricao": "Automação de testes com Python (pytest) ou Java",
-          "habilidade": "pytest ou Automação de testes em Java",
+          "habilidade": "Python (pytest) ou Java",
           "nivel_minimo": null,
           "obrigatorio": true
         },
@@ -668,19 +668,19 @@
       "descricao": "A Onda Web procura desenvolvedor(a) front-end júnior para projetos de e-commerce. Atividades: desenvolver interfaces responsivas; consumir APIs REST; garantir acessibilidade das páginas. Requisitos: HTML, CSS e JavaScript intermediários; React ou Vue; Git. Diferenciais: TypeScript; Noções de acessibilidade. Oferecemos: trabalho remoto, auxílio home office.",
       "requisitos": [
         {
-          "descricao": "HTML, CSS e JavaScript intermediários",
+          "descricao": "HTML",
           "habilidade": "HTML",
           "nivel_minimo": "intermediario",
           "obrigatorio": true
         },
         {
-          "descricao": "HTML, CSS e JavaScript intermediários",
+          "descricao": "CSS",
           "habilidade": "CSS",
           "nivel_minimo": "intermediario",
           "obrigatorio": true
         },
         {
-          "descricao": "HTML, CSS e JavaScript intermediários",
+          "descricao": "JavaScript intermediários",
           "habilidade": "JavaScript",
           "nivel_minimo": "intermediario",
           "obrigatorio": true
@@ -705,7 +705,7 @@
         },
         {
           "descricao": "Noções de acessibilidade",
-          "habilidade": "Acessibilidade",
+          "habilidade": "acessibilidade",
           "nivel_minimo": "basico",
           "obrigatorio": false
         }
@@ -736,13 +736,13 @@
           "obrigatorio": true
         },
         {
-          "descricao": "Windows e Linux",
+          "descricao": "Windows",
           "habilidade": "Windows",
           "nivel_minimo": null,
           "obrigatorio": true
         },
         {
-          "descricao": "Windows e Linux",
+          "descricao": "Linux",
           "habilidade": "Linux",
           "nivel_minimo": null,
           "obrigatorio": true
@@ -811,7 +811,7 @@
         },
         {
           "descricao": "certificação Linux (desejável)",
-          "habilidade": "Certificação Linux",
+          "habilidade": "certificação Linux",
           "nivel_minimo": null,
           "obrigatorio": false
         }
@@ -868,7 +868,7 @@
         },
         {
           "descricao": "Experiência de três anos",
-          "habilidade": "Experiência profissional de 3 anos",
+          "habilidade": "Experiência de três anos",
           "nivel_minimo": null,
           "obrigatorio": true
         }
@@ -957,7 +957,7 @@
         },
         {
           "descricao": "Fundamentos de segurança da informação",
-          "habilidade": "Segurança da informação",
+          "habilidade": "segurança da informação",
           "nivel_minimo": null,
           "obrigatorio": true
         },
@@ -969,7 +969,7 @@
         },
         {
           "descricao": "certificação em segurança (desejável)",
-          "habilidade": "Certificação em segurança",
+          "habilidade": "certificação em segurança",
           "nivel_minimo": null,
           "obrigatorio": false
         }
@@ -994,13 +994,13 @@
       "descricao": "Escola particular contrata técnico(a) de suporte. Atividades: atender professores e funcionários; manter laboratórios de informática; configurar projetores e redes sem fio. Requisitos: Windows e Linux básicos; Redes básico; Atendimento ao usuário; Disponibilidade para o turno da tarde. Oferecemos: vale-transporte, bolsa de estudos para dependentes.",
       "requisitos": [
         {
-          "descricao": "Windows e Linux básicos",
+          "descricao": "Windows",
           "habilidade": "Windows",
           "nivel_minimo": "basico",
           "obrigatorio": true
         },
         {
-          "descricao": "Windows e Linux básicos",
+          "descricao": "Linux básicos",
           "habilidade": "Linux",
           "nivel_minimo": "basico",
           "obrigatorio": true
@@ -1019,7 +1019,7 @@
         },
         {
           "descricao": "Disponibilidade para o turno da tarde",
-          "habilidade": "Disponibilidade à tarde",
+          "habilidade": "Disponibilidade para o turno da tarde",
           "nivel_minimo": null,
           "obrigatorio": true
         }
@@ -1069,7 +1069,7 @@
         },
         {
           "descricao": "Modelagem de processos (BPMN)",
-          "habilidade": "BPMN",
+          "habilidade": "Modelagem de processos (BPMN)",
           "nivel_minimo": null,
           "obrigatorio": false
         }
@@ -1102,7 +1102,7 @@
         {
           "descricao": "Fundamentos de machine learning",
           "habilidade": "Machine learning",
-          "nivel_minimo": null,
+          "nivel_minimo": "basico",
           "obrigatorio": true
         },
         {
@@ -1163,7 +1163,7 @@
         },
         {
           "descricao": "Experiência de três anos com análise de dados",
-          "habilidade": "Experiência profissional de 3 anos em análise de dados",
+          "habilidade": "Experiência de três anos com análise de dados",
           "nivel_minimo": null,
           "obrigatorio": true
         },
@@ -1351,13 +1351,13 @@
       "descricao": "A Garoa Pagamentos oferece estágio em suporte de TI. Você vai: atender colaboradores, configurar notebooks e contas, registrar soluções na base de conhecimento. Precisamos que você tenha: Windows e Linux, Atendimento ao usuário. Será um diferencial: Inglês intermediário. Benefícios: bolsa-auxílio, vale-refeição.",
       "requisitos": [
         {
-          "descricao": "Windows e Linux",
+          "descricao": "Windows",
           "habilidade": "Windows",
           "nivel_minimo": null,
           "obrigatorio": true
         },
         {
-          "descricao": "Windows e Linux",
+          "descricao": "Linux",
           "habilidade": "Linux",
           "nivel_minimo": null,
           "obrigatorio": true
@@ -1414,7 +1414,7 @@
         },
         {
           "descricao": "Experiência de seis anos",
-          "habilidade": "Experiência profissional de 6 anos",
+          "habilidade": "Experiência de seis anos",
           "nivel_minimo": null,
           "obrigatorio": true
         }
@@ -1472,7 +1472,7 @@
         {
           "descricao": "noções de Apache Airflow",
           "habilidade": "Apache Airflow",
-          "nivel_minimo": "basico",
+          "nivel_minimo": null,
           "obrigatorio": false
         },
         {
@@ -1627,9 +1627,9 @@
       ],
       "requisitos_parciais": [],
       "requisitos_faltantes": [
-        "pytest"
+        "testes com pytest"
       ],
-      "justificativa": "Vaga v07: 93/100 pela fórmula ponderada. Atendidos (5): Python, Django, SQL, Git, Docker; parciais (0): nenhum; não evidenciados (1): pytest. Fonte: requisitos da vaga e habilidades/idiomas declarados no currículo."
+      "justificativa": "Vaga v07: 93/100 pela fórmula ponderada. Atendidos (5): Python, Django, SQL, Git, Docker; parciais (0): nenhum; não evidenciados (1): testes com pytest. Fonte: requisitos da vaga e habilidades/idiomas declarados no currículo."
     },
     {
       "id_vaga": "v23",
@@ -1646,6 +1646,21 @@
         "Spring Boot"
       ],
       "justificativa": "Vaga v23: 77/100 pela fórmula ponderada. Atendidos (3): Java, Git, Docker; parciais (1): SQL; não evidenciados (1): Spring Boot. Fonte: requisitos da vaga e habilidades/idiomas declarados no currículo."
+    },
+    {
+      "id_vaga": "v12",
+      "nota": 73,
+      "requisitos_atendidos": [
+        "Python (pytest) ou Java",
+        "Python",
+        "SQL",
+        "Git"
+      ],
+      "requisitos_parciais": [],
+      "requisitos_faltantes": [
+        "teste de software"
+      ],
+      "justificativa": "Vaga v12: 73/100 pela fórmula ponderada. Atendidos (4): Python (pytest) ou Java, Python, SQL, Git; parciais (0): nenhum; não evidenciados (1): teste de software. Fonte: requisitos da vaga e habilidades/idiomas declarados no currículo."
     },
     {
       "id_vaga": "v17",
@@ -1691,10 +1706,10 @@
         "SQL"
       ],
       "requisitos_faltantes": [
-        "Apache Airflow ou Orquestração de dados",
-        "AWS ou Azure ou GCP"
+        "Apache Airflow ou outro orquestrador",
+        "experiência com serviços de nuvem (AWS, Azure ou GCP)"
       ],
-      "justificativa": "Vaga v05: 57/100 pela fórmula ponderada. Atendidos (3): Python, Git, Docker; parciais (1): SQL; não evidenciados (2): Apache Airflow ou Orquestração de dados, AWS ou Azure ou GCP. Fonte: requisitos da vaga e habilidades/idiomas declarados no currículo."
+      "justificativa": "Vaga v05: 57/100 pela fórmula ponderada. Atendidos (3): Python, Git, Docker; parciais (1): SQL; não evidenciados (2): Apache Airflow ou outro orquestrador, experiência com serviços de nuvem (AWS, Azure ou GCP). Fonte: requisitos da vaga e habilidades/idiomas declarados no currículo."
     },
     {
       "id_vaga": "v08",
@@ -1765,37 +1780,6 @@
       "justificativa": "Vaga v04: 46/100 pela fórmula ponderada. Atendidos (3): Python, Git, Inglês; parciais (1): SQL; não evidenciados (2): pandas, Estatística. Fonte: requisitos da vaga e habilidades/idiomas declarados no currículo."
     },
     {
-      "id_vaga": "v12",
-      "nota": 45,
-      "requisitos_atendidos": [
-        "Python",
-        "SQL",
-        "Git"
-      ],
-      "requisitos_parciais": [],
-      "requisitos_faltantes": [
-        "Teste de software",
-        "pytest ou Automação de testes em Java"
-      ],
-      "justificativa": "Vaga v12: 45/100 pela fórmula ponderada. Atendidos (3): Python, SQL, Git; parciais (0): nenhum; não evidenciados (2): Teste de software, pytest ou Automação de testes em Java. Fonte: requisitos da vaga e habilidades/idiomas declarados no currículo."
-    },
-    {
-      "id_vaga": "v09",
-      "nota": 44,
-      "requisitos_atendidos": [
-        "Python ou Java",
-        "Trabalho em equipe",
-        "Git"
-      ],
-      "requisitos_parciais": [],
-      "requisitos_faltantes": [
-        "Lógica de programação",
-        "Banco de dados",
-        "Vontade de aprender"
-      ],
-      "justificativa": "Vaga v09: 44/100 pela fórmula ponderada. Atendidos (3): Python ou Java, Trabalho em equipe, Git; parciais (0): nenhum; não evidenciados (3): Lógica de programação, Banco de dados, Vontade de aprender. Fonte: requisitos da vaga e habilidades/idiomas declarados no currículo."
-    },
-    {
       "id_vaga": "v10",
       "nota": 44,
       "requisitos_atendidos": [
@@ -1809,9 +1793,9 @@
       "requisitos_faltantes": [
         "RabbitMQ ou Kafka",
         "Kubernetes",
-        "Experiência profissional de 4 anos em desenvolvimento"
+        "Experiência de quatro anos com desenvolvimento"
       ],
-      "justificativa": "Vaga v10: 44/100 pela fórmula ponderada. Atendidos (2): Django ou FastAPI, Docker; parciais (2): Python, Inglês; não evidenciados (3): RabbitMQ ou Kafka, Kubernetes, Experiência profissional de 4 anos em desenvolvimento. Fonte: requisitos da vaga e habilidades/idiomas declarados no currículo."
+      "justificativa": "Vaga v10: 44/100 pela fórmula ponderada. Atendidos (2): Django ou FastAPI, Docker; parciais (2): Python, Inglês; não evidenciados (3): RabbitMQ ou Kafka, Kubernetes, Experiência de quatro anos com desenvolvimento. Fonte: requisitos da vaga e habilidades/idiomas declarados no currículo."
     },
     {
       "id_vaga": "v21",
@@ -1871,11 +1855,11 @@
       ],
       "requisitos_parciais": [],
       "requisitos_faltantes": [
-        "Formação superior em andamento",
+        "Cursando Sistemas de Informação, Ciência da Computação, Estatística ou áreas afins",
         "Excel",
         "Power BI"
       ],
-      "justificativa": "Vaga v01: 36/100 pela fórmula ponderada. Atendidos (2): SQL, Python; parciais (0): nenhum; não evidenciados (3): Formação superior em andamento, Excel, Power BI. Fonte: requisitos da vaga e habilidades/idiomas declarados no currículo."
+      "justificativa": "Vaga v01: 36/100 pela fórmula ponderada. Atendidos (2): SQL, Python; parciais (0): nenhum; não evidenciados (3): Cursando Sistemas de Informação, Ciência da Computação, Estatística ou áreas afins, Excel, Power BI. Fonte: requisitos da vaga e habilidades/idiomas declarados no currículo."
     },
     {
       "id_vaga": "v06",
@@ -1902,10 +1886,26 @@
       ],
       "requisitos_faltantes": [
         "Machine learning",
-        "Experiência profissional de 3 anos",
+        "Experiência mínima de três anos na área",
         "Spark"
       ],
-      "justificativa": "Vaga v03: 27/100 pela fórmula ponderada. Atendidos (0): nenhum; parciais (2): Python, SQL; não evidenciados (3): Machine learning, Experiência profissional de 3 anos, Spark. Fonte: requisitos da vaga e habilidades/idiomas declarados no currículo."
+      "justificativa": "Vaga v03: 27/100 pela fórmula ponderada. Atendidos (0): nenhum; parciais (2): Python, SQL; não evidenciados (3): Machine learning, Experiência mínima de três anos na área, Spark. Fonte: requisitos da vaga e habilidades/idiomas declarados no currículo."
+    },
+    {
+      "id_vaga": "v09",
+      "nota": 25,
+      "requisitos_atendidos": [
+        "Python ou Java",
+        "Git"
+      ],
+      "requisitos_parciais": [],
+      "requisitos_faltantes": [
+        "Lógica de programação",
+        "banco de dados",
+        "Vontade de aprender",
+        "trabalhar em equipe"
+      ],
+      "justificativa": "Vaga v09: 25/100 pela fórmula ponderada. Atendidos (2): Python ou Java, Git; parciais (0): nenhum; não evidenciados (4): Lógica de programação, banco de dados, Vontade de aprender, trabalhar em equipe. Fonte: requisitos da vaga e habilidades/idiomas declarados no currículo."
     },
     {
       "id_vaga": "v22",
@@ -1917,10 +1917,10 @@
       ],
       "requisitos_faltantes": [
         "Estatística",
-        "Experiência profissional de 3 anos em análise de dados",
+        "Experiência de três anos com análise de dados",
         "Power BI"
       ],
-      "justificativa": "Vaga v22: 23/100 pela fórmula ponderada. Atendidos (0): nenhum; parciais (2): SQL, Python; não evidenciados (3): Estatística, Experiência profissional de 3 anos em análise de dados, Power BI. Fonte: requisitos da vaga e habilidades/idiomas declarados no currículo."
+      "justificativa": "Vaga v22: 23/100 pela fórmula ponderada. Atendidos (0): nenhum; parciais (2): SQL, Python; não evidenciados (3): Estatística, Experiência de três anos com análise de dados, Power BI. Fonte: requisitos da vaga e habilidades/idiomas declarados no currículo."
     },
     {
       "id_vaga": "v13",
@@ -1935,9 +1935,9 @@
         "JavaScript",
         "React ou Vue",
         "TypeScript",
-        "Acessibilidade"
+        "acessibilidade"
       ],
-      "justificativa": "Vaga v13: 18/100 pela fórmula ponderada. Atendidos (1): Git; parciais (0): nenhum; não evidenciados (6): HTML, CSS, JavaScript, React ou Vue, TypeScript, Acessibilidade. Fonte: requisitos da vaga e habilidades/idiomas declarados no currículo."
+      "justificativa": "Vaga v13: 18/100 pela fórmula ponderada. Atendidos (1): Git; parciais (0): nenhum; não evidenciados (6): HTML, CSS, JavaScript, React ou Vue, TypeScript, acessibilidade. Fonte: requisitos da vaga e habilidades/idiomas declarados no currículo."
     },
     {
       "id_vaga": "v02",
@@ -1950,9 +1950,9 @@
         "Power BI",
         "DAX",
         "Excel",
-        "Modelagem dimensional"
+        "modelagem dimensional"
       ],
-      "justificativa": "Vaga v02: 12/100 pela fórmula ponderada. Atendidos (0): nenhum; parciais (1): SQL; não evidenciados (4): Power BI, DAX, Excel, Modelagem dimensional. Fonte: requisitos da vaga e habilidades/idiomas declarados no currículo."
+      "justificativa": "Vaga v02: 12/100 pela fórmula ponderada. Atendidos (0): nenhum; parciais (1): SQL; não evidenciados (4): Power BI, DAX, Excel, modelagem dimensional. Fonte: requisitos da vaga e habilidades/idiomas declarados no currículo."
     },
     {
       "id_vaga": "v18",
@@ -1964,10 +1964,10 @@
       "requisitos_faltantes": [
         "Redes de computadores",
         "Linux",
-        "Segurança da informação",
-        "Certificação em segurança"
+        "segurança da informação",
+        "certificação em segurança"
       ],
-      "justificativa": "Vaga v18: 9/100 pela fórmula ponderada. Atendidos (1): Python; parciais (0): nenhum; não evidenciados (4): Redes de computadores, Linux, Segurança da informação, Certificação em segurança. Fonte: requisitos da vaga e habilidades/idiomas declarados no currículo."
+      "justificativa": "Vaga v18: 9/100 pela fórmula ponderada. Atendidos (1): Python; parciais (0): nenhum; não evidenciados (4): Redes de computadores, Linux, segurança da informação, certificação em segurança. Fonte: requisitos da vaga e habilidades/idiomas declarados no currículo."
     },
     {
       "id_vaga": "v20",
@@ -1980,9 +1980,9 @@
         "Levantamento de requisitos",
         "Métodos ágeis",
         "Comunicação",
-        "BPMN"
+        "Modelagem de processos (BPMN)"
       ],
-      "justificativa": "Vaga v20: 9/100 pela fórmula ponderada. Atendidos (1): SQL; parciais (0): nenhum; não evidenciados (4): Levantamento de requisitos, Métodos ágeis, Comunicação, BPMN. Fonte: requisitos da vaga e habilidades/idiomas declarados no currículo."
+      "justificativa": "Vaga v20: 9/100 pela fórmula ponderada. Atendidos (1): SQL; parciais (0): nenhum; não evidenciados (4): Levantamento de requisitos, Métodos ágeis, Comunicação, Modelagem de processos (BPMN). Fonte: requisitos da vaga e habilidades/idiomas declarados no currículo."
     },
     {
       "id_vaga": "v24",
@@ -2009,9 +2009,9 @@
       "requisitos_faltantes": [
         "Power BI",
         "Liderança de equipes",
-        "Experiência profissional de 6 anos"
+        "Experiência de seis anos"
       ],
-      "justificativa": "Vaga v27: 8/100 pela fórmula ponderada. Atendidos (0): nenhum; parciais (1): SQL; não evidenciados (3): Power BI, Liderança de equipes, Experiência profissional de 6 anos. Fonte: requisitos da vaga e habilidades/idiomas declarados no currículo."
+      "justificativa": "Vaga v27: 8/100 pela fórmula ponderada. Atendidos (0): nenhum; parciais (1): SQL; não evidenciados (3): Power BI, Liderança de equipes, Experiência de seis anos. Fonte: requisitos da vaga e habilidades/idiomas declarados no currículo."
     },
     {
       "id_vaga": "v15",
@@ -2025,9 +2025,9 @@
         "Redes de computadores",
         "Virtualização",
         "Shell script",
-        "Certificação Linux"
+        "certificação Linux"
       ],
-      "justificativa": "Vaga v15: 7/100 pela fórmula ponderada. Atendidos (1): Docker; parciais (0): nenhum; não evidenciados (5): Linux, Redes de computadores, Virtualização, Shell script, Certificação Linux. Fonte: requisitos da vaga e habilidades/idiomas declarados no currículo."
+      "justificativa": "Vaga v15: 7/100 pela fórmula ponderada. Atendidos (1): Docker; parciais (0): nenhum; não evidenciados (5): Linux, Redes de computadores, Virtualização, Shell script, certificação Linux. Fonte: requisitos da vaga e habilidades/idiomas declarados no currículo."
     },
     {
       "id_vaga": "v26",
@@ -2068,9 +2068,9 @@
         "AWS",
         "CI/CD",
         "Linux",
-        "Experiência profissional de 3 anos"
+        "Experiência de três anos"
       ],
-      "justificativa": "Vaga v16: 0/100 pela fórmula ponderada. Atendidos (0): nenhum; parciais (0): nenhum; não evidenciados (6): Kubernetes, Terraform, AWS, CI/CD, Linux, Experiência profissional de 3 anos. Fonte: requisitos da vaga e habilidades/idiomas declarados no currículo."
+      "justificativa": "Vaga v16: 0/100 pela fórmula ponderada. Atendidos (0): nenhum; parciais (0): nenhum; não evidenciados (6): Kubernetes, Terraform, AWS, CI/CD, Linux, Experiência de três anos. Fonte: requisitos da vaga e habilidades/idiomas declarados no currículo."
     },
     {
       "id_vaga": "v19",
@@ -2082,13 +2082,13 @@
         "Linux",
         "Redes de computadores",
         "Atendimento ao usuário",
-        "Disponibilidade à tarde"
+        "Disponibilidade para o turno da tarde"
       ],
-      "justificativa": "Vaga v19: 0/100 pela fórmula ponderada. Atendidos (0): nenhum; parciais (0): nenhum; não evidenciados (5): Windows, Linux, Redes de computadores, Atendimento ao usuário, Disponibilidade à tarde. Fonte: requisitos da vaga e habilidades/idiomas declarados no currículo."
+      "justificativa": "Vaga v19: 0/100 pela fórmula ponderada. Atendidos (0): nenhum; parciais (0): nenhum; não evidenciados (5): Windows, Linux, Redes de computadores, Atendimento ao usuário, Disponibilidade para o turno da tarde. Fonte: requisitos da vaga e habilidades/idiomas declarados no currículo."
     }
   ],
   "id_vaga_recomendada": "v07",
-  "justificativa_recomendacao": "v07 tem a maior nota entre vagas elegíveis (93/100); empate por ID. Filtros: {\"regimes\":[],\"cidades\":[],\"niveis\":[]}. Vaga v07: 93/100 pela fórmula ponderada. Atendidos (5): Python, Django, SQL, Git, Docker; parciais (0): nenhum; não evidenciados (1): pytest. Fonte: requisitos da vaga e habilidades/idiomas declarados no currículo.",
+  "justificativa_recomendacao": "v07 tem a maior nota entre vagas elegíveis (93/100); empate por ID. Filtros: {\"regimes\":[],\"cidades\":[],\"niveis\":[]}. Vaga v07: 93/100 pela fórmula ponderada. Atendidos (5): Python, Django, SQL, Git, Docker; parciais (0): nenhum; não evidenciados (1): testes com pytest. Fonte: requisitos da vaga e habilidades/idiomas declarados no currículo.",
   "competencias_mais_pedidas": [
     "Python",
     "SQL",
@@ -2099,59 +2099,61 @@
     "Redes de computadores",
     "Power BI",
     "Estatística",
+    "Java",
     "Shell script",
     "Atendimento ao usuário",
-    "AWS",
     "Comunicação",
     "Django",
-    "Java",
     "Kubernetes",
     "pandas",
     "Windows",
     "Apache Airflow",
+    "AWS",
     "CI/CD",
     "Excel",
-    "Experiência profissional de 3 anos",
     "JavaScript",
     "Machine learning",
-    "pytest",
     "React",
     "Spring Boot",
     "Terraform",
     "Testes automatizados",
-    "Acessibilidade",
+    "acessibilidade",
     "APIs REST",
-    "Automação de testes em Java",
-    "Azure",
-    "Banco de dados",
-    "BPMN",
-    "Certificação em segurança",
-    "Certificação Linux",
+    "áreas afins",
+    "banco de dados",
+    "certificação em segurança",
+    "certificação Linux",
     "CSS",
+    "Cursando Sistemas de Informação, Ciência da Computação, Estatística",
     "DAX",
-    "Disponibilidade à tarde",
-    "Experiência profissional de 3 anos em análise de dados",
-    "Experiência profissional de 4 anos em desenvolvimento",
-    "Experiência profissional de 6 anos",
+    "Disponibilidade para o turno da tarde",
+    "experiência com serviços de nuvem (AWS, Azure",
+    "Experiência de quatro anos com desenvolvimento",
+    "Experiência de seis anos",
+    "Experiência de três anos",
+    "Experiência de três anos com análise de dados",
+    "Experiência mínima de três anos na área",
     "FastAPI",
-    "Formação superior em andamento",
-    "GCP",
+    "GCP)",
     "HTML",
     "Kafka",
     "Levantamento de requisitos",
     "Liderança de equipes",
     "Lógica de programação",
     "Métodos ágeis",
-    "Modelagem dimensional",
+    "Modelagem de processos (BPMN)",
+    "modelagem dimensional",
     "Node.js",
-    "Orquestração de dados",
+    "outro orquestrador",
+    "Python (pytest)",
     "Python com Django",
     "R",
     "RabbitMQ",
-    "Segurança da informação",
+    "segurança da informação",
     "Spark",
-    "Teste de software",
-    "Trabalho em equipe",
+    "teste de software",
+    "testes com pytest",
+    "trabalhar em equipe",
     "TypeScript",
     "Virtualização",
     "Visualização de dados",
