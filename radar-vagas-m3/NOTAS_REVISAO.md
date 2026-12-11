@@ -7,7 +7,7 @@ Legenda:
 - ✅ **Já corrigido na nossa cópia.** Ainda não está no seu GitHub.
 - 💡 **Proposta.** Ainda não foi feita.
 
-Última atualização: 09/12/2026.
+Última atualização: 11/12/2026.
 
 ---
 
@@ -128,7 +128,7 @@ Os erros que sobraram são quase todos de redação de experiência ou formaçã
   | f03 | v24 (100), igual | igual | 15 → 2 | Git, Windows, Comunicação |
 
   A diferença no top 5 da f02 vem da extração do modelo na v12 (ver 2.9).
-- **Falta:** o `relatorio/relatorio.typ` ainda diz que os resultados são do modo anotado. É preciso atualizar as tabelas de resultado (ver 2.11).
+- **Relatório:** o `relatorio/relatorio.typ` já foi atualizado com esses resultados (ver 2.13).
 
 ### 💡 2.7 O README contradiz os resultados
 O README diz que o Agno não foi executado, mas `casos_teste/resultado_llm.json` tem uma rodada real com o Groq. Atualizar o README com o estado atual.
@@ -148,9 +148,22 @@ Vale citar na análise de falhas do relatório. O ideal seria rodar a avaliaçã
 O módulo está na subpasta `radar-vagas-m3/`, e o repositório tem uma cópia do kit inteiro e o PDF do enunciado. O enunciado mostra o módulo na raiz. Sugestão: mover o módulo para a raiz e tirar o kit, que pode ficar ao lado (`../kit-ecossistema`).
 
 ### 💡 2.11 Pendências da entrega
-- `relatorio/relatorio.pdf` é uma prévia que não foi compilada pelo Typst. Compilar e preencher os resultados.
+- ~~`relatorio/relatorio.pdf` é uma prévia que não foi compilada pelo Typst.~~ Feito, ver 2.13.
 - `CHECKLIST.md` tem 6 de 40 itens marcados e nenhum responsável.
 - O código está muito compactado (várias instruções por linha). Na arguição, todos precisam explicar partes que não escreveram, então vale reformatar.
+
+### 💡 2.12 O explicador mistura requisitos de vagas diferentes
+- **O que acontece:** testando pela API do AgentOS com o exemplo de 3 vagas da f01 (vf01, vx01, vx02), a pergunta "por que a vx02 ficou com nota menor?" teve a nota certa (38), mas citou Power BI, Apache Airflow e DAX como problemas da vx02. Esses requisitos são da vf01 e da vx01.
+- **Causa:** o agente chamou só a tool `resumo`, que não traz os requisitos de cada vaga, e completou o resto por conta própria.
+- **Proposta:** na instrução do explicador, exigir chamar `ver_vaga` antes de explicar uma vaga específica. Ainda não foi feito.
+- Está no relatório, na análise de falhas.
+
+### ✅ 2.13 Relatório Typst atualizado e compilado
+- O `relatorio/relatorio.typ` dizia que o modelo nunca tinha sido executado, com 26 testes e precisão "não medida". O `relatorio.pdf` era uma prévia feita com ReportLab, não com o Typst.
+- Reescrevemos com os resultados reais: precisão e revocação de 90,9 %, 28 de 30 pares, 57 casos de teste, 178 testes automatizados, a comparação com o exemplo do professor e as falhas encontradas (2.1, 2.2, 2.3, 2.5 e 2.12).
+- Compilado com Typst 0.15.1: 11 páginas no total, sendo 9 de conteúdo (o limite é 12, sem capa, sumário e referências).
+- **Falta:** nomes completos e matrículas na capa (`cover-authors`).
+- O `referencias.bib` foi ajustado para o Agno aparecer com endereço e data de acesso.
 
 ---
 
@@ -204,4 +217,5 @@ Uma observação honesta: na bateria, um valor esperado meu estava errado (v10 d
 - `casos_teste/resultado_llm.json`: sobrescrito com a última rodada, a que gerou as saídas (precisão 0,909 / revocação 0,909).
 - `saidas/f01`, `saidas/f02` e `saidas/f03`: geradas de novo com o modelo e a regra nova das lacunas (2.6).
 - Novo: `apresentacao/apresentacao_radar_vagas.pptx`, a apresentação final em 16 slides, na ordem do modelo do professor, com animações e um slide reservado para o vídeo da demonstração. O gerador está em `apresentacao/gerador/` (`gerar.js` com pptxgenjs e `animar.py` para as animações). Faltam os nomes e e-mails dos integrantes 2 e 3 e o vídeo.
+- `relatorio/relatorio.typ`, `relatorio/relatorio.pdf` e `relatorio/referencias.bib`: relatório com os resultados reais (2.13).
 - Novo: `apresentacao/roteiro/index.html`, o guia de estudo da apresentação, com o roteiro de fala de cada slide e as perguntas prováveis. Ordem de fala: Gabriel (slides 1 a 5), Vitor (6 a 10) e Rafael (11 a 15).

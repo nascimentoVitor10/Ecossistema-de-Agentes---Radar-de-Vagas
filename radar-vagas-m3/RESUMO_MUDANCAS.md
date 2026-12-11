@@ -26,7 +26,8 @@
 - A apresentação final em pptx e o roteiro de estudo (`apresentacao/`).
 
 ## Ainda falta
-- Atualizar as tabelas de resultado do `relatorio/relatorio.typ` e compilar o PDF.
+- Pôr nomes completos e matrículas na capa do relatório (o relatório já está atualizado e compilado, com 11 páginas).
+- Fazer o explicador consultar a vaga antes de explicá-la: num teste, ele misturou requisitos de vagas diferentes.
 - Corrigir o README, que diz que o Agno não foi executado.
 - Preencher o checklist da entrega (6 de 40 itens).
 - Gravar o vídeo da demonstração e pôr os nomes do grupo nos slides.
