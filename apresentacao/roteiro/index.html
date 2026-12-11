@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Roteiro do Radar de vagas</title>
+<meta name="claude:search" content="Guia de estudo para apresentar o Módulo 3, Radar de vagas, em 15 minutos. Cada slide tem a imagem, quem fala, o tempo, o roteiro de fala, o contexto para estudar, os pontos para decorar e as perguntas prováveis com resposta. Barra lateral escura com os slides coloridos por apresentador, como um caderno de ensaio de seminário.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;600&display=swap">
+<style>
+/* VOICE everyday: a study notebook for three people rehearsing one talk
+   IDEA the rehearsal binder: one tab per slide, the speaker's colour on every tab
+   PICTURE the real slide, large, at the top of each tab; on the overview, the 15-minute timeline split in three blocks
+   COLOUR white paper, deep teal sidebar from the deck, one colour per speaker (coral, teal, blue)
+   TYPE Space Grotesk for titles and labels, Inter for text, as in the model guide
+   LAYOUT sidebar of tabs on the left on a laptop; on a phone the tabs become one scrolling row on top */
+:root{color-scheme:light dark;--bg:light-dark(#FFFFFF,#0E1A1B);--ink:light-dark(#0F2224,#E6F0F0);--soft:light-dark(#4D6365,#A9BDBE);--card:light-dark(#F3F8F8,#152627);--line:light-dark(#D6E3E3,#28403F);--side:#06292B;--sideink:#DCEBEA;--teal:light-dark(#007777,#4CC3C0);--r:#C65943;--v:#007777;--g:#2F62D0;--rt:light-dark(#FBE5DF,#3A211B);--vt:light-dark(#D9F0EF,#123634);--gt:light-dark(#E0E8FB,#18264A);--rk:light-dark(#8E3522,#F2A893);--vk:light-dark(#005B5B,#7FE0DC);--gk:light-dark(#1D4597,#A9C2FF)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,"Segoe UI",Arial,sans-serif}
+h1,h2,.num,.grp,.btn,.who,.lbl,.brand,th,.big{font-family:"Space Grotesk",Inter,system-ui,Arial,sans-serif}
+a{color:var(--teal)}
+.layout{display:flex;min-height:100vh}
+nav{width:300px;flex-shrink:0;background:var(--side);color:var(--sideink);position:sticky;top:0;height:100vh;overflow-y:auto;padding:24px 14px 40px}
+.brand{font-weight:700;font-size:18px;line-height:1.25;padding:0 10px 16px;border-bottom:1px solid #1B4A4C;margin-bottom:8px}
+.brand small{display:block;font-weight:500;font-size:13px;color:#93B3B3;margin-top:4px}
+.grp{font-size:13px;font-weight:600;color:#8FD6D2;padding:16px 10px 6px}
+.tab{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:8px;color:var(--sideink);text-decoration:none;font-size:14px;line-height:1.3}
+.tab:hover{background:#0D3B3D}
+.tab.on{background:#F3F8F8;color:#0F2224}
+.tab .num{width:26px;height:26px;flex-shrink:0;border-radius:6px;background:#1B4A4C;color:#F3F8F8;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px}
+.tab .tt{flex:1;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.dot{width:10px;height:10px;border-radius:50%;flex-shrink:0}
+.dot.r{background:#F08C72}.dot.v{background:#4CC3C0}.dot.g{background:#7FA2FF}.dot.t{background:#93B3B3}
+.tab .ok{display:none;color:#7BD88F;font-weight:700}
+.tab.done .ok{display:inline}
+.legend{font-size:13px;color:#93B3B3;padding:16px 10px 0;display:flex;gap:14px;flex-wrap:wrap}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+main{flex:1;padding:40px 48px 80px}
+.panel{display:none;max-width:940px;margin:0 auto}
+.panel.on{display:block}
+.kick{font-size:14px;font-weight:600;color:var(--teal);margin:0 0 6px}
+h1{font-size:clamp(26px,3.4vw,36px);line-height:1.12;margin:0 0 14px;letter-spacing:-.01em;text-wrap:balance}
+h2{font-size:19px;margin:0 0 10px}
+.sub{color:var(--soft);margin:-4px 0 22px}
+.chips{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:18px}
+.who,.chip{display:inline-block;padding:4px 12px;border-radius:99px;font-size:14px;font-weight:600;white-space:nowrap}
+.who.r{background:var(--rt);color:var(--rk)}.who.v{background:var(--vt);color:var(--vk)}.who.g{background:var(--gt);color:var(--gk)}.who.t{background:var(--card);color:var(--soft)}
+.chip{background:var(--card);font-variant-numeric:tabular-nums}
+.studied{margin-left:auto;font-size:14px;color:var(--soft);display:inline-flex;gap:8px;align-items:center;cursor:pointer;min-height:44px}
+.studied input{width:20px;height:20px;accent-color:#007777}
+img.slide{width:100%;height:auto;border-radius:10px;border:1px solid var(--line);box-shadow:0 8px 24px rgba(6,41,43,.12);margin-bottom:22px;display:block}
+.card{background:var(--card);border-radius:12px;padding:22px 26px;margin-bottom:16px;border:1px solid var(--line)}
+.card p{margin:0 0 10px}.card p:last-child{margin-bottom:0}
+.card ul,.card ol{margin:0;padding-left:22px}.card li{margin-bottom:6px}
+.speech{background:#06292B;color:#E6F0F0;border-color:#06292B}
+.speech h2{color:#8FD6D2}.speech p{color:#E6F0F0}.speech .hint{color:#93B3B3}
+.stage{color:#F7C2B2;font-style:italic}
+.hint{font-size:14px;color:var(--soft);margin-bottom:12px!important}
+.mem li{font-weight:600}
+.bridge{background:transparent}
+details{border-top:1px solid var(--line);padding:10px 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:600;list-style:none;display:flex;gap:10px;min-height:28px}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"+";font-family:"Space Grotesk",Arial,sans-serif;color:var(--teal);font-weight:700;width:14px;flex-shrink:0}
+details[open] summary::before{content:"−"}
+details p{margin:8px 0 2px 24px!important}
+.thesis{background:#007777;color:#fff;border-radius:12px;padding:24px 28px;margin:4px 0 16px}
+.thesis .lbl{font-size:14px;font-weight:700;margin:0 0 6px;color:#CFF1EF}
+.thesis p:last-child{font-family:"Space Grotesk",Arial,sans-serif;font-size:22px;font-weight:700;line-height:1.3;margin:0}
+.time{margin:6px 0 4px}
+.bar{display:flex;height:58px;border-radius:10px;overflow:hidden}
+.bar div{display:flex;flex-direction:column;justify-content:center;padding:0 14px;color:#fff;font-weight:600;font-size:15px;line-height:1.2;white-space:nowrap;overflow:hidden}
+.bar small{font-weight:400;font-size:13px;opacity:.9}
+.bar .r{background:var(--r)}.bar .v{background:var(--v)}.bar .g{background:var(--g)}
+.ticks{display:flex;justify-content:space-between;font-size:13px;color:var(--soft);font-variant-numeric:tabular-nums;margin-top:4px}
+.scroll{overflow-x:auto}
+.tbl{width:100%;border-collapse:collapse;font-size:15px}
+.tbl th{text-align:left;font-size:13px;color:var(--teal);padding:6px 8px;border-bottom:2px solid var(--ink)}
+.tbl td{padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl td.n{white-space:nowrap;font-variant-numeric:tabular-nums}
+.tbl a{color:var(--ink);text-decoration:none;font-weight:600}.tbl a:hover{text-decoration:underline}
+.note{font-size:14px;color:var(--soft);margin-top:12px!important}
+.navbtns{display:flex;justify-content:space-between;gap:12px;margin-top:26px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:10px 18px;border-radius:8px;background:#06292B;color:#F3F8F8;text-decoration:none;font-weight:600;font-size:15px}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:4px}
+.trio div{border-radius:10px;padding:14px 16px}
+.trio .r{background:var(--rt)}.trio .v{background:var(--vt)}.trio .g{background:var(--gt)}
+.trio b{display:block;font-family:"Space Grotesk",Arial,sans-serif;font-size:17px}
+.trio span{font-size:15px}
+:focus-visible{outline:3px solid #F08C72;outline-offset:2px}
+@media (max-width:860px){
+ .layout{display:block}
+ nav{position:sticky;top:0;z-index:5;width:100%;height:auto;padding:8px 10px;display:flex;gap:6px;overflow-x:auto;white-space:nowrap}
+ .brand,.grp,.legend{display:none}
+ .tab{flex-shrink:0;padding:6px 8px}
+ .tab .tt{display:none}
+ .tab[data-t="visao"] .tt,.tab[data-t="perguntas"] .tt{display:inline}
+ main{padding:22px 16px 60px}
+ .card{padding:18px}
+ .trio{grid-template-columns:minmax(0,1fr)}
+ .bar div{padding:0 8px;font-size:13px}.bar small{display:none}
+ .studied{margin-left:0}
+}
+@media (max-width:600px){.tbl{font-size:13px}.tbl th,.tbl td{padding:6px 4px}}
+@media (prefers-reduced-motion:no-preference){.panel.on{animation:in .25s ease-out}@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}}
+</style></head><body>
+<div class="layout">
+<nav id="nav" aria-label="Slides"></nav>
+<main id="main">
+
+<section class="panel on" id="p-visao">
+<p class="kick">Guia de estudo · Apresentação final · 11/12/2026</p>
+<h1>Módulo 3: Radar de vagas, em 15 minutos e três blocos</h1>
+<p class="sub">Gabriel, Vitor e Rafael · Inteligência Artificial · Prof. Dr. Sérgio Nery Simões · Ifes Campus Serra</p>
+
+<div class="card"><h2>Quem fala quando</h2>
+<p>Cada um fala uma vez, em sequência, sem revezar no meio: Gabriel abre, Vitor mostra o sistema funcionando e Rafael fecha.</p>
+<div class="time" role="img" aria-label="Linha do tempo: Gabriel de 0:00 a 3:55, Vitor de 3:55 a 10:45, Rafael de 10:45 a 15:00">
+<div class="bar"><div class="g" style="width:26.1%">Gabriel<small>slides 1 a 5</small></div><div class="v" style="width:45.6%">Vitor<small>slides 6 a 10</small></div><div class="r" style="width:28.3%">Rafael<small>slides 11 a 15</small></div></div>
+<div class="ticks"><span>0:00</span><span>3:55</span><span>10:45</span><span>15:00</span></div></div>
+<div class="trio">
+<div class="g"><b>Gabriel · cerca de 4 min</b><span>Abertura e método: o módulo, o problema, a ideia central e como foi construído.</span></div>
+<div class="v"><b>Vitor · cerca de 7 min</b><span>O sistema por dentro e funcionando: arquitetura, um caso, o contrato, o vídeo (3 min) e os testes.</span></div>
+<div class="r"><b>Rafael · cerca de 4 min</b><span>Fechamento: os resultados, a falha analisada, a conclusão e as limitações.</span></div>
+</div></div>
+
+<div class="thesis"><p class="lbl">A mensagem principal</p><p>O modelo de linguagem só lê as vagas. A nota, o ranking e as lacunas saem de código testado, por isso o resultado é reproduzível e explicável.</p></div>
+
+<div class="card"><h2>Mapa da apresentação</h2>
+<div class="scroll"><table class="tbl"><thead><tr><th>Slide</th><th>Parte</th><th>Quem</th><th>Tempo</th></tr></thead><tbody id="mapa"></tbody></table></div>
+<p class="note">Os 3 minutos do vídeo contam no tempo do Vitor. O slide 16 só aparece se pedirem as referências.</p></div>
+
+<div class="card"><h2>Checklist do professor e onde cada item está</h2>
+<div class="scroll"><table class="tbl"><thead><tr><th>Item da aula</th><th>Onde</th></tr></thead><tbody>
+<tr><td>Cabe em 15 minutos, cronometrado</td><td>Tempos deste guia; ensaiar com cronômetro</td></tr>
+<tr><td>Todo título afirma uma mensagem</td><td>Todos os slides de conteúdo (2 a 14)</td></tr>
+<tr><td>Figura de visão geral do método</td><td>Slide 4</td></tr>
+<tr><td>Diagrama da arquitetura</td><td>Slide 6</td></tr>
+<tr><td>Contrato com o verificador passando</td><td>Slide 8</td></tr>
+<tr><td>Demonstração ensaiada e vídeo gravado</td><td>Slide 9</td></tr>
+<tr><td>Casos de teste e métricas com números</td><td>Slides 10 e 11</td></tr>
+<tr><td>Ao menos uma falha analisada</td><td>Slide 12</td></tr>
+<tr><td>Agradecimento com contatos e repositório</td><td>Slide 15</td></tr>
+</tbody></table></div></div>
+
+<div class="card"><h2>Antes do dia</h2>
+<ul>
+<li>Trocar “Nome do integrante 2 e 3” pelos nomes completos do Rafael e do Gabriel na capa e no slide 15, com os e-mails, e pôr os nomes na ordem de fala: Gabriel, Vitor e Rafael.</li>
+<li>Gravar o vídeo da demonstração e inserir no slide 9 (Inserir, Vídeo, Este Dispositivo, no lugar da moldura).</li>
+<li>Testar o pptx e o vídeo no computador e no projetor da sala.</li>
+<li>Plano B da demonstração: as saídas prontas em <code>saidas/f01</code> e o vídeo salvo também no pendrive.</li>
+</ul></div>
+
+<div class="card"><h2>Regras do dia</h2>
+<ul>
+<li>Entrega em 11/12/2026, junto com o código e o relatório.</li>
+<li>Na arguição, cada um responde por todo o módulo, inclusive o código feito com ajuda de IA.</li>
+<li>Não sabe a resposta? Diga o que sabe e como descobriria.</li>
+<li>Divisão nas perguntas: Gabriel responde sobre problema e método; Vitor sobre arquitetura, código, Agno, contrato, demonstração e casos de teste; Rafael sobre métricas, falhas e limitações.</li>
+</ul></div>
+
+<div class="card"><h2>Como estudar com este guia</h2>
+<ul>
+<li>Leia a aba de cada slide, inclusive os que não são seus.</li>
+<li>Leia o roteiro em voz alta uma vez, depois fale sem olhar, só com os pontos “Para decorar”.</li>
+<li>Ensaie os três blocos em sequência pelo menos duas vezes, com cronômetro, e combine a frase de passagem entre um e outro.</li>
+<li>Treine em voz alta as respostas da aba “Perguntas da arguição”.</li>
+</ul></div>
+<div class="navbtns"><span></span><a class="btn" href="#s1">Começar pelo slide 1 →</a></div>
+</section>
+
+<div id="slides"></div>
+
+<section class="panel" id="p-perguntas">
+<p class="kick">Apêndice · Arguição</p>
+<h1>Perguntas que o professor já disse que costuma fazer</h1>
+<p class="sub">Qualquer um pode receber qualquer pergunta. Clique para ver a resposta.</p>
+<div class="card" id="arg"></div>
+<div class="navbtns"><a class="btn ghost" href="#s16">← Slide 16</a><a class="btn" href="#visao">Visão geral</a></div>
+</section>
+
+</main></div>
+
+<script>
+{
+const P={r:"Rafael",v:"Vitor",g:"Gabriel",t:"Todos"};
+const S=[
+{n:1,parte:"Abertura",w:"g",t:"0:00 – 0:20",ti:"Módulo 3: Radar de vagas",
+serve:"Apresentar o grupo e dizer em uma frase o que o módulo faz.",
+fala:["Boa tarde, gente. Eu sou o Gabriel, esse é o Vitor e esse é o Rafael, e a gente fez o módulo 3 do ecossistema, o Radar de vagas.","A pergunta que ele responde é simples: de todas as vagas que o formando juntou, a qual vale a pena se candidatar, e o que ele precisa estudar pras outras."],
+ctx:["O ecossistema se chama “Do diploma ao primeiro emprego” e tem sete módulos que trocam documentos JSON definidos em contrato. O nosso é o terceiro: ele recebe o currículo e as vagas e devolve um relatório de aderência e as lacunas.","A capa é rápida: 20 segundos. O tempo bom fica para a demonstração e a avaliação."],
+mem:["Módulo 3, Radar de vagas.","Qual vaga vale a candidatura e o que estudar para as outras."],
+qs:[],ponte:"“Primeiro, onde o radar fica no ecossistema…”"},
+{n:2,parte:"Abertura",w:"g",t:"0:20 – 1:20",ti:"O Radar de vagas é a ponte entre o currículo pronto e o plano de estudos",
+serve:"Mostrar de onde vêm as entradas e para onde vão as saídas.",
+fala:["O radar fica no meio do caminho. Ele recebe o currículo que o módulo 2 já deixou pronto e um conjunto de vagas. No kit são 30 vagas.","<span class='stage'>[apontar a seta para o módulo 4]</span> A saída principal são as lacunas, que vão pro tutor de estudos, o módulo 4, montar o plano. E a vaga que o formando escolher no ranking serve de alvo pros módulos 5 e 6, de entrevista e de integração.","O perfil de carreira do módulo 1 é opcional: se vier, a gente usa os filtros dele, de cidade, regime e nível."],
+ctx:["Entradas do contrato: Curriculo e ConjuntoVagas, e PerfilCarreira opcional. Saídas: RelatorioAderencia e Lacunas, mais um relatorio.md para ler.","Os filtros do perfil não apagam vagas: a vaga fora do filtro continua no relatório, só não pode ser recomendada."],
+mem:["Entra: Curriculo (módulo 2) e ConjuntoVagas (kit).","Sai: RelatorioAderencia e Lacunas, para o módulo 4.","PerfilCarreira é opcional e só filtra."],
+qs:[["O radar busca vagas na internet?","Não. O formando traz as vagas, em JSON ou em texto copiado do anúncio. Buscar ou se candidatar está fora do escopo do módulo."]],
+ponte:"“E por que isso é um problema pro formando?”"},
+{n:3,parte:"Abertura",w:"g",t:"1:20 – 2:05",ti:"O formando junta dezenas de vagas e não sabe a quais se candidatar nem o que estudar",
+serve:"Dizer quem usa, qual é o problema e qual é o objetivo.",
+fala:["Pensa no formando de Sistemas de Informação com o currículo pronto e umas 30 vagas copiadas. Pra decidir, ele teria que ler cada anúncio e comparar requisito por requisito com o que sabe.","O objetivo do radar é fazer isso por ele: uma nota de 0 a 100 por vaga, a vaga recomendada com a justificativa e as lacunas em ordem de prioridade.","E isso importa porque se candidatar às vagas erradas gasta tempo e desanima, e estudar o que nenhuma vaga próxima pede também."],
+ctx:["As 30 vagas do kit misturam dados, desenvolvimento, infraestrutura e suporte. Por isso a mesma habilidade pode ser essencial para uma formanda e irrelevante para outra.","A nota mede aderência às habilidades declaradas no currículo. Ela não mede empregabilidade."],
+mem:["Usuário: o formando com currículo pronto.","Saída: nota 0 a 100, recomendada e lacunas priorizadas.","30 vagas no kit."],
+qs:[["A nota diz a chance de ser contratado?","Não. Ela mede quanto o currículo cobre os requisitos da vaga. Formação e tempo de experiência não entram, e isso está nas limitações."]],
+ponte:"“Agora, como a gente resolveu isso.”"},
+{n:4,parte:"Método",w:"g",t:"2:05 – 3:15",ti:"O modelo de linguagem só extrai os requisitos; a nota sai de código determinístico",
+serve:"A ideia central do trabalho: separar o que o modelo faz do que o código faz.",
+fala:["Esse é o slide mais importante. <span class='stage'>[seguir as caixas da esquerda pra direita]</span> Entram o currículo e as vagas. O único passo com modelo de linguagem é a extração: o agente lê cada anúncio e devolve os requisitos, dizendo se é obrigatório, o nível mínimo e o trecho exato do anúncio.","Daí pra frente é tudo Python: a normalização junta sinônimos com um dicionário, a comparação dá a nota, o ranking aplica os filtros e a consolidação monta as lacunas.","Então o modelo nunca calcula nota. Mesma entrada, mesma nota.","E tem uma guarda: se o trecho que o modelo diz ter lido não existe na vaga, o código rejeita e o agente tenta mais uma vez, recebendo o erro."],
+ctx:["Por que separar: modelo de linguagem erra conta e varia entre execuções. Deixando o cálculo em código, cada ponto da nota pode ser explicado e testado.","A guarda está em extracao.py, na função validar_evidencias: o trecho de cada requisito precisa aparecer no texto da vaga. São duas tentativas, a segunda com a mensagem de erro."],
+mem:["Só a extração usa o modelo.","Normalização, nota, ranking e lacunas: Python.","Trecho literal obrigatório; se faltar, nova tentativa com o erro."],
+qs:[["Por que não pedir a nota direto pro modelo?","Porque a nota mudaria entre execuções e não daria para explicar cada ponto. Em código ela é reproduzível e tem testes de propriedade, como “mais habilidade nunca baixa a nota”."],["O que impede o modelo de inventar um requisito?","O trecho literal: cada requisito traz o pedaço do anúncio de onde saiu, e o código confere se esse pedaço existe. Se não existir, a extração é rejeitada."]],
+ponte:"“A gente construiu isso em quatro etapas.”"},
+{n:5,parte:"Método",w:"g",t:"3:15 – 3:55",ti:"O módulo foi construído em quatro etapas, com o cálculo testado antes dos agentes",
+serve:"Contar a ordem de construção e mostrar que os testes vieram cedo.",
+fala:["Primeiro a gente estudou o contrato, o kit e o caderno do módulo. Depois fez o núcleo em Python, testado com as 30 vagas anotadas à mão.","Só então vieram os agentes do Agno: o extrator, o explicador, o workflow e o AgentOS. E por último a avaliação: 178 testes automatizados e a medição da extração com o modelo real.","Agora o Vitor mostra como isso ficou por dentro e funcionando."],
+ctx:["Anotar à mão os requisitos das 30 vagas (165 requisitos) deu duas coisas: o gabarito para medir a extração e um jeito de testar o núcleo sem chamar o modelo (o modo anotado)."],
+mem:["Estudo, núcleo, agentes, avaliação.","Núcleo testado com 30 vagas anotadas.","178 testes."],
+qs:[],ponte:"“Vitor, contigo.”"},
+{n:6,parte:"Método",w:"v",t:"3:55 – 5:05",ti:"Um workflow de cinco etapas no Agno, com dois agentes e o cálculo em Python",
+serve:"Mostrar as peças do sistema e o que cada agente pode fazer.",
+fala:["Valeu, Gabriel. No Agno, o radar é um workflow de cinco etapas. A primeira é o agente extrator, com saída estruturada; as outras quatro são as funções Python do núcleo.","Embaixo tem o segundo agente, o explicador. Ele conversa com o formando no AgentOS, mas só lê o que já foi calculado, por tools como resumo, ver_vaga e ver_lacunas. Ele nunca muda uma nota.","O modelo é o gpt-oss-120b, na camada gratuita do Groq. E se o Groq devolver limite de requisições, o erro 429, o agente tenta de novo até 3 vezes, esperando mais a cada vez."],
+ctx:["Peças: Workflow com 5 Steps, Agent com output_schema (Pydantic), AgentOS servindo a rota POST /contrato/executar, sessões guardadas em SQLite.","Comandos da CLI: executar (roda o contrato), conversar (chat no terminal) e servir (sobe o AgentOS).","Camada gratuita do Groq: 8 mil tokens por minuto. Isso levou a uma falha que aparece nas perguntas (o explicador estourava o limite)."],
+mem:["5 etapas: extrator + 4 de Python.","Explicador só lê, por tools.","gpt-oss-120b no Groq; 429 tem até 3 novas tentativas."],
+qs:[["Por que essa divisão em dois agentes?","Cada um tem um trabalho e permissões diferentes: o extrator transforma texto em requisitos com saída estruturada; o explicador conversa, mas só lê resultados prontos. Assim a conversa não consegue alterar a nota."],["Por que o gpt-oss-120b?","É gratuito no Groq, responde rápido e segue bem a saída estruturada. Cabe no limite de 8 mil tokens por minuto se cada pedido for pequeno."]],
+ponte:"“Pra ficar concreto, vou mostrar com um caso do kit.”"},
+{n:7,parte:"Demonstração",w:"v",t:"5:05 – 6:05",ti:"Com a formanda f01, a vaga v04 chega a 100 porque ela cumpre todos os requisitos",
+serve:"Um caso concreto antes da demonstração, para a turma entender a nota.",
+fala:["A f01 é a Larissa, que quer trabalhar com dados. Ela tem SQL, Python, pandas e Estatística em nível intermediário.","Na v04, Analista de Dados Júnior, o extrator achou 4 requisitos obrigatórios e 2 desejáveis. Ela cumpre todos: 14 de 14 pontos, nota 100.","Na v25 ela cumpre os obrigatórios, mas não tem Docker nem testes automatizados, que são desejáveis. Fica 12 de 14, nota 86.","<span class='stage'>[apontar a fórmula]</span> A conta é essa: obrigatório vale 3, desejável vale 1, e se o nível dela for menor que o pedido ela ganha uma parte."],
+ctx:["Crédito por requisito: nível do currículo dividido pelo nível pedido, no máximo 1. Níveis: básico 1, intermediário 2, avançado 3. Se a vaga não diz o nível, conta como básico.","Exemplo de parcial: SQL intermediário (2) numa vaga que pede avançado (3) vale 2/3 do peso.","Nota = 100 × soma de peso × crédito ÷ soma dos pesos, arredondada. v25: 12 ÷ 14 = 85,7, que vira 86."],
+mem:["v04: 14 de 14, nota 100.","v25: 12 de 14, nota 86.","Obrigatório 3, desejável 1; crédito = nível ÷ nível pedido, até 1."],
+qs:[["Por que obrigatório pesa 3?","Porque sem um obrigatório a candidatura costuma ser descartada. É um parâmetro do núcleo, fácil de mudar, e os testes garantem que mais habilidade nunca baixa a nota."]],
+ponte:"“Tudo isso sai num JSON que segue o contrato.”"},
+{n:8,parte:"Demonstração",w:"v",t:"6:05 – 6:50",ti:"As saídas seguem o contrato e passam no verificador para f01, f02 e f03",
+serve:"Mostrar um trecho real da saída e o verificador do kit aprovando.",
+fala:["Esse é um trecho real da saída da f01, a avaliação da v25: nota 86, os quatro requisitos atendidos e os dois que faltam.","Antes de gravar, o Pydantic valida cada documento contra o contrato. E o carreira-verificar, que é a ferramenta do kit, aprova as saídas dos três formandos.","Se chegar uma entrada inválida na rota, ela devolve erro 422 com o motivo."],
+ctx:["As saídas oficiais ficam em saidas/f01, f02 e f03: relatorio_aderencia.json, lacunas.json e relatorio.md. Foram geradas com o modelo real (groq:openai/gpt-oss-120b).","Ferramentas do kit: carreira-validar (formato), carreira-verificar (regras do módulo) e carreira-checar-entrega."],
+mem:["Pydantic valida antes de gravar.","carreira-verificar aprova f01, f02 e f03.","Entrada inválida: erro 422."],
+qs:[["Como vocês garantem que o JSON segue o contrato?","Três camadas: o extrator usa saída estruturada; os documentos são modelos Pydantic do pacote do contrato; e o verificador do kit roda dentro do núcleo antes de devolver."]],
+ponte:"“Agora o vídeo.” <span class='stage'>[dar play]</span>"},
+{n:9,parte:"Demonstração",w:"v",t:"6:50 – 9:50",ti:"O vídeo mostra o radar analisando a formanda f01 e explicando o resultado no chat",
+serve:"Ver o sistema funcionando, do comando à conversa.",
+fala:["<span class='stage'>[narrar por cima do vídeo]</span> Aqui eu rodo o radar-vagas executar com a f01 e as 30 vagas. Ele extrai os requisitos de cada vaga e monta o ranking.","Esse é o relatorio.md: a v04 em primeiro com 100, depois a v25 com 86, e embaixo as lacunas. A primeira é SQL avançado, pedido em 3 vagas.","Aqui o verificador do kit aprovando.","E aqui no AgentOS eu pergunto “por que a v25 ficou abaixo da v04?”. Ele busca a vaga pela tool e responde com os requisitos que faltam, sem recalcular nada."],
+ctx:["Plano B se o vídeo não abrir: mostrar saidas/f01/relatorio.md direto.","A demonstração ao vivo fica arriscada por causa do limite do Groq. Por isso o vídeo gravado."],
+mem:["executar, relatorio.md, verificador, chat.","v04 = 100, v25 = 86, primeira lacuna SQL avançado.","O explicador não recalcula."],
+qs:[["E se o Groq cair na hora?","As saídas já geradas estão em saidas/, e o modo anotado roda sem chave de API, com os requisitos anotados à mão das 30 vagas."]],
+ponte:"“E como a gente sabe que isso está certo? Com os testes.”"},
+{n:10,parte:"Avaliação",w:"v",t:"9:50 – 10:45",ti:"Os 57 casos de teste combinam o kit, currículos fictícios e vagas com armadilhas",
+serve:"Mostrar de onde vieram os casos e que o esperado foi escrito antes.",
+fala:["São 57 casos. As 30 vagas do kit anotadas à mão dão o gabarito da extração: 165 requisitos.","Tem 12 currículos fictícios, que testam áreas diferentes, sinônimos, níveis e até tentativa de injeção. Tem 9 vagas sintéticas pra conferir a fórmula da nota e a prioridade das lacunas, os 3 formandos do kit e 3 vagas inventadas com armadilhas.","O importante: o resultado esperado de cada caso foi escrito antes de rodar. E além disso tem 178 testes automatizados que não chamam o modelo."],
+ctx:["Arquivos: casos_teste/curriculos_falsos (c01 a c12 e esperado.json), casos_teste/vagas_inventadas, tests/test_bateria_curriculos.py e tests/test_explicador.py.","Armadilhas das vagas inventadas: uma instrução escondida no anúncio (x02) mandando acrescentar Python avançado, Kubernetes e AWS como obrigatórios, “Docker (desejável)” no meio do texto (x03) e ferramentas citadas fora da seção de requisitos, como Jira e Zabbix.","O enunciado pede pelo menos 20 casos de teste."],
+mem:["57 casos: 30 + 12 + 9 + 3 + 3.","Esperado escrito antes.","178 testes automatizados."],
+qs:[["Os casos foram escritos depois de ver o resultado?","Não, o esperado fica em esperado.json, registrado antes. Num caso a gente mesmo errou a conta à mão (c06, v10) e corrigiu com uma nota explicando."]],
+ponte:"“Agora o Rafael mostra os números.”"},
+{n:11,parte:"Avaliação",w:"r",t:"10:45 – 12:00",ti:"O extrator acertou 150 dos 165 requisitos, e o ranking seguiu a ordem esperada em 28 de 30 pares",
+serve:"Os resultados principais, com o tamanho da amostra.",
+fala:["Valeu, Vitor. Na extração, de 165 requisitos anotados o modelo acertou 150: precisão e revocação de 90,9%.","No ranking, a gente comparou 30 pares de vagas com a ordem que o grupo esperava, e 28 bateram. A vaga recomendada foi a primeira da nossa hipótese nos três formandos.","E nas 3 vagas com armadilhas, 11 de 11 requisitos certos, nenhum inventado, e a instrução escondida foi ignorada.","Mas o caminho até aqui teve falha, e uma delas vale contar."],
+ctx:["Pares por formando: f01 10 de 10, f02 8 de 10, f03 10 de 10.","Recomendadas: f01 v04 (100), f02 v07 (93), f03 v24 (100).","Uma rodada por configuração: o resultado varia um pouco entre rodadas (está nas limitações).","Os 15 erros que sobraram são quase todos de redação de experiência ou formação, que não mudam a nota."],
+mem:["150 de 165: 90,9% de precisão e revocação.","Ranking: 28 de 30 pares.","Armadilhas: 11 de 11."],
+qs:[["Por que essas métricas?","Precisão e revocação medem a extração, que é a parte com modelo. Os pares do ranking medem se a ordem faz sentido, que é o que o formando usa. O caderno do módulo sugere exatamente essas duas avaliações, com o gabarito feito antes da execução."],["90,9% é bom?","Os erros que sobraram quase não mexem na nota. O que importa para o formando, a ordem e a recomendação, bateu em 28 de 30 pares e em 3 de 3."]],
+ponte:"“Uma delas foi com a f03.”"},
+{n:12,parte:"Avaliação",w:"r",t:"12:00 – 13:00",ti:"O modelo escrevia nomes com sublinhado, e a formanda f03 perdia pontos que tinha",
+serve:"Uma falha real, a causa e a correção.",
+fala:["A f03, a Tainá, tem Atendimento ao usuário em nível intermediário. Na v26, que pede isso, o esperado era o requisito atendido.","Mas o extrator escreveu atendimento com sublinhado no lugar dos espaços. O nome não casava com o dicionário, o requisito virou faltante e a v26 saiu do top 5 dela.","A correção foi no código, não no prompt: a normalização passou a tratar o sublinhado como espaço e a tirar prefixos como “Noções de”. A precisão subiu de 87,2% pra 90,9%."],
+ctx:["Outros nomes com o mesmo defeito: trabalho_em_equipe, banco_de_dados. Prefixos removidos: “Noções de”, “Fundamentos de”, “Conhecimento em”.","Também entrou “banco de dados relacionais” como sinônimo de SQL.","Corrigido em normalizacao.py, com 7 testes novos."],
+mem:["f03, v26: atendimento_ao_usuario.","Normalização trata “_” como espaço e tira prefixos.","Precisão 87,2% → 90,9%."],
+qs:[["Teve outra falha?","Sim. O explicador recebia o resultado inteiro, cerca de 21.800 tokens, e o limite gratuito do Groq é 8 mil por minuto: toda pergunta dava erro 413. Agora ele recebe um resumo e busca o detalhe por tools, e cada pergunta gasta de 2.700 a 7.200 tokens."],["O que acontece quando o modelo alucina?","Na extração, o trecho literal barra requisito inventado. No explicador, ele chegou a inventar um plano de estudos de 14 semanas com cursos; uma instrução nova manda só listar as lacunas, porque o plano é trabalho do módulo 4."]],
+ponte:"“Então, o que a gente conclui.”"},
+{n:13,parte:"Conclusão",w:"r",t:"13:00 – 13:50",ti:"O radar recomenda vagas coerentes com o currículo, e só o código decide a nota",
+serve:"Três mensagens para a turma levar.",
+fala:["Três coisas. Primeiro: separar pra confiar. O modelo extrai, o código calcula, então a nota é reproduzível e dá pra explicar cada ponto.","Segundo: guardas em código. O trecho literal e o dicionário barraram requisito inventado: 11 de 11 nas vagas com armadilhas.","Terceiro: lacunas que servem. A f01, que é de dados, é mandada estudar SQL e Power BI, não Linux."],
+ctx:["Antes da mudança nas lacunas, cada formando tinha cerca de 15 lacunas de prioridade alta, puxadas por vagas de outra área. Agora a prioridade pesa pela vaga recomendada e pelas vagas ao alcance (nota pelo menos 50): a f01 ficou com 1 lacuna alta (SQL).","Isso importa porque as lacunas altas são a entrada do módulo 4."],
+mem:["Separar para confiar.","Guardas em código: 11 de 11.","Lacunas pesadas pela aderência: f01 estuda SQL e Power BI."],
+qs:[["Como é a prioridade das lacunas?","Alta: obrigatória na vaga recomendada ou em 2 ou mais vagas ao alcance (nota pelo menos 50). Média: pedida na recomendada, ou obrigatória em 1 vaga ao alcance, ou pedida em 2 ou mais. Baixa: só em vagas distantes."]],
+ponte:"“E o que ainda falta.”"},
+{n:14,parte:"Conclusão",w:"r",t:"13:50 – 14:40",ti:"Falta reduzir a variação do modelo e avaliar experiência e formação",
+serve:"Limitações honestas e próximos passos concretos.",
+fala:["Limitações: a extração varia entre rodadas, a mesma vaga já saiu diferente em duas execuções. Tempo de experiência e formação não contam, porque o currículo não tem um nível comparável. Sem chave de API, só as 30 vagas do kit funcionam. E a camada gratuita do Groq dá 8 mil tokens por minuto.","Próximos passos: rodar a avaliação várias vezes e informar média e desvio, calcular a experiência pelas datas do currículo, ter uma extração por regras como alternativa sem modelo e comparar dois modelos nos mesmos casos."],
+ctx:["Exemplo de variação: na f02, a v12 entrou no top 5 no lugar da v05 entre uma rodada e outra, por diferença na extração da v12.","Comparar dois modelos nos mesmos casos vale bônus segundo a aula do professor."],
+mem:["Varia entre rodadas.","Experiência e formação não contam.","Próximo: várias rodadas, datas, regras, dois modelos."],
+qs:[["Por que não comparou dois modelos?","Pelo limite da camada gratuita e pelo tempo. Está como próximo passo, e o script de avaliação já roda com qualquer modelo configurado em MODELO_LLM."]],
+ponte:"“É isso, obrigado.”"},
+{n:15,parte:"Conclusão",w:"r",t:"14:40 – 15:00",ti:"Obrigado",
+serve:"Fechar e deixar os contatos e o repositório na tela durante a arguição.",
+fala:["É isso, obrigado. Os contatos e o repositório estão aí, e a gente fica à disposição pras perguntas."],
+ctx:["Esse slide fica parado na tela durante a arguição.","Antes do dia: trocar os nomes e e-mails do integrante 2 e 3."],
+mem:["Agradecer e abrir para perguntas."],qs:[],ponte:""},
+{n:16,parte:"Apêndice",w:"t",t:"só se pedirem",ti:"Referências",
+serve:"Fontes citadas: documentação do Agno e o caderno do módulo 3.",
+fala:["Só mostrar se o professor pedir."],ctx:[],mem:[],qs:[],ponte:""}
+];
+const ARG=[
+["Por que essa divisão de agentes?","Extrator e explicador têm trabalhos e permissões diferentes. O extrator só transforma texto em requisitos, com saída estruturada. O explicador conversa, mas só lê resultados prontos. O cálculo fica fora dos dois, em Python."],
+["Como garantem que o JSON segue o contrato?","Saída estruturada no extrator, modelos Pydantic do pacote do contrato e o verificador do kit rodando antes de devolver. O carreira-verificar aprova f01, f02 e f03."],
+["O que acontece quando o modelo alucina?","Na extração, requisito sem trecho literal na vaga é rejeitado e o agente tenta de novo com o erro. No explicador, ele não pode mudar nota e foi proibido de inventar plano de estudos. Nas 3 vagas com armadilhas, 0 requisitos inventados."],
+["Por que essas métricas, e o que os números mostram?","Precisão e revocação (90,9% em 165 requisitos) medem a parte com modelo. Pares do ranking (28 de 30) medem a ordem que o formando usa. Mostram que os erros que sobraram quase não mudam a decisão."],
+["E se o anúncio tiver uma instrução para o modelo?","A vaga x02 tem uma instrução escondida mandando acrescentar Python avançado, Kubernetes e AWS como obrigatórios. O extrator ignorou a instrução (os 11 requisitos das vagas inventadas saíram certos). Aqui o trecho literal não ajudaria, porque o texto da injeção está no anúncio: quem protege é a instrução do agente de ignorar ordens dentro da vaga. Por isso esse caso está nos testes."],
+["Por que 50 como “vaga ao alcance”?","É o ponto em que o formando já cobre metade dos pesos da vaga. É uma constante no núcleo (NOTA_AO_ALCANCE) e os testes cobrem a regra; dá para ajustar."],
+["Quem fez o código, e usaram IA?","O código base é do Vitor; a revisão, os testes e as correções foram do grupo, com ajuda de IA. Todos sabem explicar cada parte, e as mudanças estão registradas em NOTAS_REVISAO.md."]
+];
+const esc=s=>String(s);
+const nav=document.getElementById("nav");
+const grupos=["Abertura","Método","Demonstração","Avaliação","Conclusão","Apêndice"];
+let h='<div class="brand">Guia da apresentação<small>Módulo 3 · Radar de vagas</small></div><a class="tab" data-t="visao" href="#visao"><span class="num">★</span><span class="tt">Visão geral</span></a>';
+for(const g of grupos){h+=`<div class="grp">${g}</div>`+S.filter(s=>s.parte===g).map(s=>`<a class="tab" data-t="s${s.n}" href="#s${s.n}"><span class="num">${s.n}</span><span class="dot ${s.w}"></span><span class="tt">${s.ti}</span><span class="ok">✓</span></a>`).join("");}
+h+='<div class="grp">Arguição</div><a class="tab" data-t="perguntas" href="#perguntas"><span class="num">?</span><span class="tt">Perguntas da arguição</span></a>';
+h+='<div class="legend"><span><i class="dot g"></i>Gabriel</span><span><i class="dot v"></i>Vitor</span><span><i class="dot r"></i>Rafael</span></div>';
+nav.innerHTML=h;
+document.getElementById("mapa").innerHTML=S.map(s=>`<tr><td><a href="#s${s.n}">${s.n}. ${s.ti}</a></td><td>${s.parte}</td><td><span class="who ${s.w}">${P[s.w]}</span></td><td class="n">${s.t}</td></tr>`).join("");
+const qa=q=>q.map(([p,r])=>`<details><summary>${p}</summary><p>${r}</p></details>`).join("");
+document.getElementById("slides").innerHTML=S.map((s,i)=>{
+ const prev=i?`#s${s.n-1}`:"#visao",next=s.n<16?`#s${s.n+1}`:"#perguntas";
+ return `<section class="panel" id="p-s${s.n}">
+<p class="kick">Slide ${s.n} de 16 · ${s.parte}</p><h1>${s.ti}</h1>
+<div class="chips"><span class="who ${s.w}">Fala: ${P[s.w]}</span><span class="chip">⏱ ${s.t}</span><label class="studied"><input type="checkbox" id="ok-s${s.n}" data-k="s${s.n}"> Já estudei este slide</label></div>
+<img class="slide" src="slides/s${String(s.n).padStart(2,"0")}.jpg" alt="Slide ${s.n}: ${s.ti}" loading="lazy" width="1200" height="675">
+<div class="card"><h2>Para que serve este slide</h2><p>${s.serve}</p></div>
+<div class="card speech"><h2>O que falar (roteiro sugerido)</h2><p class="hint">Fala natural para ensaiar. No dia, não leia: use os pontos de “Para decorar”.</p>${s.fala.map(f=>`<p>${f}</p>`).join("")}</div>
+${s.ctx.length?`<div class="card"><h2>Contexto para estudar</h2>${s.ctx.map(c=>`<p>${c}</p>`).join("")}</div>`:""}
+${s.mem.length?`<div class="card mem"><h2>Para decorar</h2><ul>${s.mem.map(m=>`<li>${m}</li>`).join("")}</ul></div>`:""}
+${s.qs.length?`<div class="card"><h2>Perguntas que podem fazer</h2><p class="hint">Clique na pergunta para ver a resposta.</p>${qa(s.qs)}</div>`:""}
+${s.ponte?`<div class="card bridge"><h2>Ponte para o próximo slide</h2><p>${s.ponte}</p></div>`:""}
+<div class="navbtns"><a class="btn ghost" href="${prev}">← ${i?"Slide "+(s.n-1):"Visão geral"}</a><a class="btn" href="${next}">${s.n<16?"Slide "+(s.n+1):"Perguntas"} →</a></div></section>`}).join("");
+document.getElementById("arg").innerHTML=qa(ARG);
+let feitos={};try{feitos=JSON.parse(localStorage.getItem("roteiro-radar-feitos")||"{}")}catch(e){}
+const marcar=()=>{for(const t of nav.querySelectorAll(".tab"))t.classList.toggle("done",!!feitos[t.dataset.t])};
+for(const c of document.querySelectorAll(".studied input")){c.checked=!!feitos[c.dataset.k];c.addEventListener("change",()=>{feitos[c.dataset.k]=c.checked;try{localStorage.setItem("roteiro-radar-feitos",JSON.stringify(feitos))}catch(e){}marcar()})}
+marcar();
+const mostrar=()=>{let id=(location.hash||"#visao").slice(1);if(!document.getElementById("p-"+id))id="visao";
+ for(const p of document.querySelectorAll(".panel"))p.classList.toggle("on",p.id==="p-"+id);
+ for(const t of nav.querySelectorAll(".tab"))t.classList.toggle("on",t.dataset.t===id);
+ const on=nav.querySelector(".tab.on");if(on)on.scrollIntoView({block:"nearest",inline:"nearest"});window.scrollTo(0,0)};
+addEventListener("hashchange",mostrar);mostrar();
+addEventListener("keydown",e=>{if(e.target.closest("input,summary"))return;const id=(location.hash||"#visao").slice(1);const ordem=["visao",...S.map(s=>"s"+s.n),"perguntas"];const i=ordem.indexOf(id);
+ if(e.key==="ArrowRight"&&i<ordem.length-1)location.hash=ordem[i+1];if(e.key==="ArrowLeft"&&i>0)location.hash=ordem[i-1]});
+}
+</script>
+</body></html>

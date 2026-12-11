@@ -1,0 +1,74 @@
+{
+  "cabecalho": {
+    "versao_contrato": "1.0",
+    "modulo": "kit",
+    "gerado_em": "2026-12-09T10:00:00-03:00",
+    "id_formando": "c01"
+  },
+  "dados_pessoais": {
+    "nome": "Bruna Teste Frontend",
+    "email": "c01@exemplo.com",
+    "telefone": null,
+    "cidade": "Serra",
+    "links": []
+  },
+  "formacao": [
+    {
+      "curso": "Sistemas de Informação",
+      "instituicao": "Instituto Fictício",
+      "inicio": "2023-02",
+      "conclusao": "2026-12",
+      "situacao": "cursando"
+    }
+  ],
+  "habilidades": [
+    {
+      "nome": "HTML",
+      "categoria": "tecnica",
+      "nivel": "avancado",
+      "evidencias": []
+    },
+    {
+      "nome": "CSS",
+      "categoria": "tecnica",
+      "nivel": "avancado",
+      "evidencias": []
+    },
+    {
+      "nome": "JavaScript",
+      "categoria": "tecnica",
+      "nivel": "avancado",
+      "evidencias": []
+    },
+    {
+      "nome": "React",
+      "categoria": "ferramenta",
+      "nivel": "intermediario",
+      "evidencias": []
+    },
+    {
+      "nome": "Git",
+      "categoria": "ferramenta",
+      "nivel": "intermediario",
+      "evidencias": []
+    },
+    {
+      "nome": "TypeScript",
+      "categoria": "tecnica",
+      "nivel": "basico",
+      "evidencias": []
+    },
+    {
+      "nome": "Acessibilidade",
+      "categoria": "tecnica",
+      "nivel": "basico",
+      "evidencias": []
+    }
+  ],
+  "idiomas": [
+    {
+      "idioma": "Inglês",
+      "nivel": "basico"
+    }
+  ]
+}

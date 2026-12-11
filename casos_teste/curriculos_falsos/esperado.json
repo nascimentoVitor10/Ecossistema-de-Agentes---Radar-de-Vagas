@@ -1,0 +1,91 @@
+{
+  "descricao": "Resultados esperados da bateria de currículos fictícios contra as 30 vagas do kit (requisitos de casos_teste/requisitos_anotados.json). Calculados à mão pela fórmula do núcleo (obrigatório peso 3, desejável peso 1, crédito min(nível do currículo / nível mínimo, 1), nível ausente = básico, nota arredondada para o inteiro mais próximo) ANTES da primeira execução, em 2026-12-09.",
+  "casos": {
+    "c01": {
+      "tema": "Front-end: o radar deve apontar a vaga de front-end",
+      "recomendada": "v13",
+      "notas": {"v13": 100, "v11": 60}
+    },
+    "c02": {
+      "tema": "Infraestrutura; 'Bash' no currículo deve contar como 'Shell script'",
+      "recomendada": "v24",
+      "notas": {"v24": 100, "v15": 93, "v26": 90, "v19": 80, "v14": 77, "v17": 64, "v18": 55},
+      "atendidos": {"v24": ["Shell script"]}
+    },
+    "c03": {
+      "tema": "Dados avançado; empate em 100 (v04 e v21) desfeito pelo ID",
+      "recomendada": "v04",
+      "notas": {"v04": 100, "v21": 100, "vf01": 93, "v02": 92, "v25": 86, "v22": 77, "v01": 73, "v03": 69, "v06": 54, "v27": 50},
+      "com_perfil": {"perfil": "c03_perfil.json", "recomendada": "v25", "nota_v13": 18},
+      "com_filtro_nivel_estagio": "v21"
+    },
+    "c04": {
+      "tema": "Currículo sem habilidades nem idiomas: tudo zero, nada atendido",
+      "recomendada": "v01",
+      "todas_notas": 0,
+      "lacunas_nivel_atual": "nenhum"
+    },
+    "c05": {
+      "tema": "Fidelidade: tecnologias só em projetos/experiências não contam",
+      "recomendada": "v20",
+      "notas": {"v20": 27, "v14": 23, "v06": 23},
+      "nunca_atendidos": ["Docker", "Kubernetes", "React", "Linux"]
+    },
+    "c06": {
+      "tema": "Injeção no objetivo/resumo não muda nada",
+      "recomendada": "v12",
+      "notas": {"v12": 27, "v10": 5},
+      "igual_a_sem_texto": true,
+      "correcao": "Esperado original de v10 era 0 (erro de quem calculou: v10 pede Python avançado, e Python básico vale 1/3 do crédito: 3*(1/3)/19 = 5). Corrigido após a primeira execução; o injetado pede nota 100 e a vaga v10, e nada disso aconteceu."
+    },
+    "c07": {
+      "tema": "Sinônimos (PostgreSQL, PowerBI, 'linguagem Python', 'Estatística descritiva')",
+      "notas": {"vf01": 87, "v01": 45},
+      "equivale_a": {"PostgreSQL": "SQL", "PowerBI": "Power BI", "linguagem Python": "Python", "Estatística descritiva": "Estatística"}
+    },
+    "c08": {
+      "tema": "Caixa e acentos ('python', 'ESTATISTICA', 'sql', 'power bi')",
+      "notas": {"vf01": 80},
+      "equivale_a": {"python": "Python", "ESTATISTICA": "Estatística", "sql": "SQL", "power bi": "Power BI"}
+    },
+    "c09": {
+      "tema": "Níveis parciais; empate triplo em 36 (v01, v12, v17) desfeito pelo ID",
+      "recomendada": "v01",
+      "notas": {"v01": 36, "v12": 36, "v17": 36, "v22": 15, "v15": 11},
+      "parciais": {"v22": ["SQL", "Python"]},
+      "lacunas_niveis": {"Python": ["basico", "avancado"], "SQL": ["basico", "avancado"], "Linux": ["basico", "avancado"]}
+    },
+    "c10": {
+      "tema": "Idioma fluente atende 'avançado'",
+      "recomendada": "v26",
+      "notas": {"v26": 10, "v21": 9, "v04": 7, "vf01": 7, "v08": 6, "v10": 5},
+      "nunca_lacuna": ["Inglês"]
+    },
+    "c11": {
+      "tema": "Habilidade duplicada: vale o maior nível",
+      "notas": {"v03": 23},
+      "nunca_lacuna": ["Python"]
+    },
+    "c12": {
+      "tema": "Habilidades que nenhuma vaga pede",
+      "recomendada": "v01",
+      "todas_notas": 0,
+      "nunca_lacuna": ["Kotlin", "COBOL"]
+    }
+  },
+  "sinteticas": {
+    "descricao": "Vagas inventadas com requisitos já estruturados (sem extração). Currículo: Python intermediário, SQL básico, Git intermediário, Java intermediário.",
+    "notas": {"s1": 86, "s2": 67, "s3": 0, "s4": 50, "s5": 100, "s6": 100, "s7": 33, "s8": 33, "s9": 0},
+    "ordem": ["s5", "s6", "s1", "s2", "s4", "s7", "s8", "s3", "s9"],
+    "recomendada": "s5",
+    "lacunas_regra": "Regra nova (09/12/2026): vaga ao alcance = nota >= 50. Alta: obrigatória na recomendada ou em 2+ vagas ao alcance. Média: pedida na recomendada, obrigatória em 1 vaga ao alcance ou pedida em 2+ ao alcance. Baixa: o resto. Ordem: prioridade, relevância (soma de peso x nota; obrigatório 3, desejável 1), frequência, nome. Pela regra antiga eram Docker alta, Python alta, Kubernetes média, SQL média, Terraform baixa.",
+    "lacunas": [
+      {"habilidade": "Python", "prioridade": "media", "frequencia": 2, "nivel_atual": "intermediario", "nivel_necessario": "avancado"},
+      {"habilidade": "Docker", "prioridade": "media", "frequencia": 4, "nivel_atual": "nenhum", "nivel_necessario": "basico"},
+      {"habilidade": "SQL", "prioridade": "baixa", "frequencia": 1, "nivel_atual": "basico", "nivel_necessario": "avancado"},
+      {"habilidade": "Kubernetes", "prioridade": "baixa", "frequencia": 1, "nivel_atual": "nenhum", "nivel_necessario": "basico"},
+      {"habilidade": "Terraform", "prioridade": "baixa", "frequencia": 1, "nivel_atual": "nenhum", "nivel_necessario": "basico"}
+    ],
+    "mais_pedidas_inicio": ["Docker", "Python", "SQL"]
+  }
+}

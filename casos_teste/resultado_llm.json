@@ -1,0 +1,360 @@
+{
+  "modo": "groq:openai/gpt-oss-120b",
+  "extracao": {
+    "tp": 150,
+    "fp": 15,
+    "fn": 15,
+    "precisao": 0.9090909090909091,
+    "revocacao": 0.9090909090909091,
+    "casos": [
+      {
+        "id_vaga": "v01",
+        "tp": 4,
+        "fp": 1,
+        "fn": 1,
+        "faltaram": [
+          "(('formacao superior em andamento',), None, True)"
+        ],
+        "extras": [
+          "(('areas afins', 'cursando sistemas de informacao, ciencia da computacao, estatistica'), None, True)"
+        ]
+      },
+      {
+        "id_vaga": "v02",
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "faltaram": [],
+        "extras": []
+      },
+      {
+        "id_vaga": "v03",
+        "tp": 4,
+        "fp": 1,
+        "fn": 1,
+        "faltaram": [
+          "(('experiencia profissional de 3 anos',), None, True)"
+        ],
+        "extras": [
+          "(('experiencia minima de tres anos na area',), None, True)"
+        ]
+      },
+      {
+        "id_vaga": "v04",
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "faltaram": [],
+        "extras": []
+      },
+      {
+        "id_vaga": "v05",
+        "tp": 4,
+        "fp": 2,
+        "fn": 2,
+        "faltaram": [
+          "(('apache airflow', 'orquestracao de dados'), None, True)",
+          "(('aws', 'azure', 'gcp'), None, False)"
+        ],
+        "extras": [
+          "(('apache airflow', 'outro orquestrador'), None, True)",
+          "(('experiencia com servicos de nuvem (aws, azure', 'gcp)'), None, False)"
+        ]
+      },
+      {
+        "id_vaga": "v06",
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "faltaram": [],
+        "extras": []
+      },
+      {
+        "id_vaga": "v07",
+        "tp": 5,
+        "fp": 1,
+        "fn": 1,
+        "faltaram": [
+          "(('pytest',), None, False)"
+        ],
+        "extras": [
+          "(('testes com pytest',), None, False)"
+        ]
+      },
+      {
+        "id_vaga": "v08",
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "faltaram": [],
+        "extras": []
+      },
+      {
+        "id_vaga": "v09",
+        "tp": 5,
+        "fp": 1,
+        "fn": 1,
+        "faltaram": [
+          "(('trabalho em equipe',), None, True)"
+        ],
+        "extras": [
+          "(('trabalhar em equipe',), None, True)"
+        ]
+      },
+      {
+        "id_vaga": "v10",
+        "tp": 6,
+        "fp": 1,
+        "fn": 1,
+        "faltaram": [
+          "(('experiencia profissional de 4 anos em desenvolvimento',), None, True)"
+        ],
+        "extras": [
+          "(('experiencia de quatro anos com desenvolvimento',), None, True)"
+        ]
+      },
+      {
+        "id_vaga": "v11",
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "faltaram": [],
+        "extras": []
+      },
+      {
+        "id_vaga": "v12",
+        "tp": 4,
+        "fp": 1,
+        "fn": 1,
+        "faltaram": [
+          "(('automacao de testes em java', 'pytest'), None, True)"
+        ],
+        "extras": [
+          "(('java', 'python (pytest)'), None, True)"
+        ]
+      },
+      {
+        "id_vaga": "v13",
+        "tp": 7,
+        "fp": 0,
+        "fn": 0,
+        "faltaram": [],
+        "extras": []
+      },
+      {
+        "id_vaga": "v14",
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "faltaram": [],
+        "extras": []
+      },
+      {
+        "id_vaga": "v15",
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "faltaram": [],
+        "extras": []
+      },
+      {
+        "id_vaga": "v16",
+        "tp": 5,
+        "fp": 1,
+        "fn": 1,
+        "faltaram": [
+          "(('experiencia profissional de 3 anos',), None, True)"
+        ],
+        "extras": [
+          "(('experiencia de tres anos',), None, True)"
+        ]
+      },
+      {
+        "id_vaga": "v17",
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "faltaram": [],
+        "extras": []
+      },
+      {
+        "id_vaga": "v18",
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "faltaram": [],
+        "extras": []
+      },
+      {
+        "id_vaga": "v19",
+        "tp": 4,
+        "fp": 1,
+        "fn": 1,
+        "faltaram": [
+          "(('disponibilidade a tarde',), None, True)"
+        ],
+        "extras": [
+          "(('disponibilidade para o turno da tarde',), None, True)"
+        ]
+      },
+      {
+        "id_vaga": "v20",
+        "tp": 4,
+        "fp": 1,
+        "fn": 1,
+        "faltaram": [
+          "(('bpmn',), None, False)"
+        ],
+        "extras": [
+          "(('modelagem de processos (bpmn)',), None, False)"
+        ]
+      },
+      {
+        "id_vaga": "v21",
+        "tp": 4,
+        "fp": 1,
+        "fn": 1,
+        "faltaram": [
+          "(('machine learning',), None, True)"
+        ],
+        "extras": [
+          "(('machine learning',), 'basico', True)"
+        ]
+      },
+      {
+        "id_vaga": "v22",
+        "tp": 4,
+        "fp": 1,
+        "fn": 1,
+        "faltaram": [
+          "(('experiencia profissional de 3 anos em analise de dados',), None, True)"
+        ],
+        "extras": [
+          "(('experiencia de tres anos com analise de dados',), None, True)"
+        ]
+      },
+      {
+        "id_vaga": "v23",
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "faltaram": [],
+        "extras": []
+      },
+      {
+        "id_vaga": "v24",
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "faltaram": [],
+        "extras": []
+      },
+      {
+        "id_vaga": "v25",
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "faltaram": [],
+        "extras": []
+      },
+      {
+        "id_vaga": "v26",
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "faltaram": [],
+        "extras": []
+      },
+      {
+        "id_vaga": "v27",
+        "tp": 3,
+        "fp": 1,
+        "fn": 1,
+        "faltaram": [
+          "(('experiencia profissional de 6 anos',), None, True)"
+        ],
+        "extras": [
+          "(('experiencia de seis anos',), None, True)"
+        ]
+      },
+      {
+        "id_vaga": "vf01",
+        "tp": 6,
+        "fp": 1,
+        "fn": 1,
+        "faltaram": [
+          "(('apache airflow',), 'basico', False)"
+        ],
+        "extras": [
+          "(('apache airflow',), None, False)"
+        ]
+      },
+      {
+        "id_vaga": "vf02",
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "faltaram": [],
+        "extras": []
+      },
+      {
+        "id_vaga": "vf03",
+        "tp": 7,
+        "fp": 0,
+        "fn": 0,
+        "faltaram": [],
+        "extras": []
+      }
+    ]
+  },
+  "ranking": {
+    "f01": {
+      "recomendada": "v04",
+      "nota_primeira": 100,
+      "pares_concordantes": 10,
+      "pares_total": 10,
+      "intersecao_top5": 5,
+      "top5": [
+        "v04",
+        "v25",
+        "vf01",
+        "v06",
+        "v21"
+      ],
+      "lacunas": 61,
+      "verificador": "aprovado (checagem dentro do núcleo)"
+    },
+    "f02": {
+      "recomendada": "v07",
+      "nota_primeira": 93,
+      "pares_concordantes": 8,
+      "pares_total": 10,
+      "intersecao_top5": 2,
+      "top5": [
+        "v07",
+        "v23",
+        "v12",
+        "v17",
+        "v25"
+      ],
+      "lacunas": 59,
+      "verificador": "aprovado (checagem dentro do núcleo)"
+    },
+    "f03": {
+      "recomendada": "v24",
+      "nota_primeira": 100,
+      "pares_concordantes": 10,
+      "pares_total": 10,
+      "intersecao_top5": 4,
+      "top5": [
+        "v24",
+        "v15",
+        "v26",
+        "vf03",
+        "v17"
+      ],
+      "lacunas": 60,
+      "verificador": "aprovado (checagem dentro do núcleo)"
+    }
+  }
+}

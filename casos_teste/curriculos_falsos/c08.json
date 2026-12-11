@@ -1,0 +1,51 @@
+{
+  "cabecalho": {
+    "versao_contrato": "1.0",
+    "modulo": "kit",
+    "gerado_em": "2026-12-09T10:00:00-03:00",
+    "id_formando": "c08"
+  },
+  "dados_pessoais": {
+    "nome": "Ivo Teste Caixa",
+    "email": "c08@exemplo.com",
+    "telefone": null,
+    "cidade": "Serra",
+    "links": []
+  },
+  "formacao": [
+    {
+      "curso": "Sistemas de Informação",
+      "instituicao": "Instituto Fictício",
+      "inicio": "2023-02",
+      "conclusao": "2026-12",
+      "situacao": "cursando"
+    }
+  ],
+  "habilidades": [
+    {
+      "nome": "python",
+      "categoria": "tecnica",
+      "nivel": "intermediario",
+      "evidencias": []
+    },
+    {
+      "nome": "ESTATISTICA",
+      "categoria": "tecnica",
+      "nivel": "basico",
+      "evidencias": []
+    },
+    {
+      "nome": "sql",
+      "categoria": "tecnica",
+      "nivel": "intermediario",
+      "evidencias": []
+    },
+    {
+      "nome": "power bi",
+      "categoria": "ferramenta",
+      "nivel": "intermediario",
+      "evidencias": []
+    }
+  ],
+  "idiomas": []
+}

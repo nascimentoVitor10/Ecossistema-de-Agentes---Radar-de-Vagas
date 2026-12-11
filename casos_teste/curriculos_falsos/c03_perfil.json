@@ -1,0 +1,24 @@
+{
+  "cabecalho": {
+    "versao_contrato": "1.0",
+    "modulo": "kit",
+    "gerado_em": "2026-12-09T10:00:00-03:00",
+    "id_formando": "c03"
+  },
+  "nome": "Dalva Teste Dados",
+  "interesses": [
+    "dados"
+  ],
+  "disciplinas_preferidas": [],
+  "experiencias_previas": [],
+  "preferencias_regime": [
+    "remoto"
+  ],
+  "preferencias_cidades": [
+    "Vitória"
+  ],
+  "areas_recomendadas": [],
+  "area_escolhida": "Análise de dados",
+  "cargo_pretendido": "Analista de dados júnior",
+  "nivel_pretendido": "junior"
+}
