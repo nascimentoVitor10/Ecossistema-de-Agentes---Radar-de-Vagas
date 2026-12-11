@@ -27,7 +27,11 @@
 
 ## Ainda falta
 - Pôr nomes completos e matrículas na capa do relatório (o relatório já está atualizado e compilado, com 11 páginas).
-- Fazer o explicador consultar a vaga antes de explicá-la: num teste, ele misturou requisitos de vagas diferentes.
 - Corrigir o README, que diz que o Agno não foi executado.
 - Preencher o checklist da entrega (6 de 40 itens).
 - Gravar o vídeo da demonstração e pôr os nomes do grupo nos slides.
+
+## Mudanças de 11/12
+- O módulo saiu de `radar-vagas-m3/` e foi para a raiz do repositório, como pede o enunciado. Agora o `carreira-checar-entrega` dá ✅ rodando na raiz. Recriem o `.venv` na raiz.
+- O explicador misturava requisitos de vagas diferentes ao explicar uma vaga. A instrução agora exige consultar cada vaga antes (`ver_vaga`), e o teste passou.
+- O README estava desatualizado (26 testes, saídas sem modelo) e foi corrigido.

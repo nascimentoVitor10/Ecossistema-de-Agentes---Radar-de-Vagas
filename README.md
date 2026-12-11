@@ -5,12 +5,13 @@ Trabalho prático de Inteligência Artificial, IFES Campus Serra. Implementaçã
 ## Estado desta entrega
 
 - Código Agno **3.2.0**, workflow em cinco etapas, extrator estruturado, agente explicador, SQLite, AgentOS, API e CLI.
-- 26 testes de código aprovados; 1 teste de integração real opt-in não executado. Os três pares de JSON em `saidas/` foram gerados com as 30 vagas e **anotações de referência**, sem LLM, e passaram no validador/verificador do kit. Não são evidência de qualidade do extrator Agno.
-- Dependências Agno/Groq não instaladas no ambiente de construção (falha DNS no PyPI). Confirme a execução real localmente. O PDF acadêmico é uma prévia alternativa gerada com o mesmo conteúdo; a fonte Typst usa o modelo original do kit e precisa ser compilada no Typst para a versão oficial.
+- 178 testes automatizados aprovados (3 ignorados: os de integração real, que só rodam com `RADAR_TESTE_LLM=1`).
+- As saídas de `saidas/f01`, `saidas/f02` e `saidas/f03` foram geradas com o modelo real (`groq:openai/gpt-oss-120b`) e as 30 vagas do kit, e passam no validador e no verificador.
+- Extração medida contra 165 requisitos anotados à mão: precisão e revocação de 90,9 %. Resultados e falhas em `relatorio/relatorio.pdf` (compilado com Typst) e em `NOTAS_REVISAO.md`.
 
 ## 1. Instalação (Windows / PowerShell)
 
-Extraia o ZIP, abra a pasta `radar-vagas-m3` no VS Code e execute na raiz. Recomenda-se Python 3.12 (o núcleo foi testado em 3.13.5).
+Clone o repositório, abra a pasta raiz no VS Code e execute os comandos nela. Recomenda-se Python 3.12. A pasta `kit-ecossistema/` é uma cópia do kit do professor, usada só como referência.
 
 ```powershell
 py -3.12 -m venv .venv
@@ -60,7 +61,7 @@ python scripts/gerar_payload.py
 # Copie o conteúdo do arquivo payload.json para o Try it out da rota /contrato/executar
 ```
 
-Conecte o AgentOS em https://os.agno.com ou Agent UI local ao endereço do servidor; escolha **Radar de vagas — explicador**. Prompt de demonstração: “Execute o exemplo f01 com as 30 vagas do kit, sem perfil. Mostre ranking, lacunas e competências mais pedidas.” Depois: “Por que v04 ficou acima de vf01? Mostre as fontes e o relatório Markdown.” Para texto livre, forneça o currículo JSON e os textos integrais no chat, incluindo regime/nível se ausentes. A tool `analisar_textos` converte as vagas; a tool `analisar_json` recebe os documentos. Para integração rigorosa, prefira a API (não há reescrita pelo LLM). O histórico e os dados da sessão ficam no SQLite. O painel e as tools do AgentOS ainda precisam de teste real no ambiente com Agno.
+Conecte o AgentOS em https://os.agno.com ou Agent UI local ao endereço do servidor; escolha **Radar de vagas — explicador**. Prompt de demonstração: “Execute o exemplo f01 com as 30 vagas do kit, sem perfil. Mostre ranking, lacunas e competências mais pedidas.” Depois: “Por que v04 ficou acima de vf01? Mostre as fontes e o relatório Markdown.” Para texto livre, forneça o currículo JSON e os textos integrais no chat, incluindo regime/nível se ausentes. A tool `analisar_textos` converte as vagas; a tool `analisar_json` recebe os documentos. Para integração rigorosa, prefira a API (não há reescrita pelo LLM). O histórico e os dados da sessão ficam no SQLite.
 
 No terminal, `radar-vagas conversar` usa os mesmos argumentos de `executar` (exceto `--modo-anotado`), calcula a saída, inicia sessão isolada e permite perguntas; `/fim` termina.
 
@@ -71,7 +72,7 @@ pytest -q
 carreira-validar saidas/f01/relatorio_aderencia.json
 carreira-validar saidas/f01/lacunas.json
 carreira-verificar radar_vagas --entrada exemplos/f01/curriculo.json insumos/m3_radar_vagas/conjunto_vagas.json --saida saidas/f01/relatorio_aderencia.json saidas/f01/lacunas.json
-carreira-checar-entrega radar_vagas --kit .
+carreira-checar-entrega radar_vagas --kit kit-ecossistema
 ```
 
 O verificador também deve ser executado para f02 e f03. Os testes executáveis registram as expectativas e estão em `tests/`; `casos_teste/` guarda anotações, hipótese prévia de ranking e resultados. Para teste de integração real:
@@ -87,16 +88,16 @@ O script `--live` extrai as 30 vagas uma vez, mede precisão e revocação contr
 
 ## 5. Relatório e apresentação
 
-`relatorio/relatorio.typ` usa o modelo IFES do kit. Complete nomes e matrículas no cabeçalho. Após execução real, atualize resultados e análise de falhas, e compile:
+`relatorio/relatorio.typ` usa o modelo IFES do kit e já traz os resultados da execução real. Falta completar nomes e matrículas na capa. Para compilar:
 
 ```powershell
 cd relatorio
 typst compile relatorio.typ relatorio.pdf
 cd ..
-carreira-checar-entrega radar_vagas --kit .
+carreira-checar-entrega radar_vagas --kit kit-ecossistema
 ```
 
-Alternativamente, importe a pasta inteira em typst.app ou abra com Tinymist no VS Code. A prévia PDF fornecida não foi compilada pelo Typst. Leia `docs/ENTENDIMENTO_TECNICO.md` para entender cada parte e `docs/APRESENTACAO.md` para um roteiro de 15 minutos. O `CHECKLIST.md` foi marcado apenas onde os critérios foram demonstrados; complete responsáveis, apresentação, GitHub e testes reais.
+Alternativamente, importe a pasta inteira em typst.app ou abra com Tinymist no VS Code. Leia `docs/ENTENDIMENTO_TECNICO.md` para entender cada parte e `docs/APRESENTACAO.md` para um roteiro de 15 minutos. Marquem no `CHECKLIST.md` os itens concluídos e os responsáveis.
 
 ## 6. Limitações e decisões
 

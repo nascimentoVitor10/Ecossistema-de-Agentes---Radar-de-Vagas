@@ -144,18 +144,21 @@ A mesma vaga (v04) foi extraída certo numa rodada e errado em outra. Também ap
 
 Vale citar na análise de falhas do relatório. O ideal seria rodar a avaliação mais de uma vez e informar a média.
 
-### 💡 2.10 Estrutura do repositório
-O módulo está na subpasta `radar-vagas-m3/`, e o repositório tem uma cópia do kit inteiro e o PDF do enunciado. O enunciado mostra o módulo na raiz. Sugestão: mover o módulo para a raiz e tirar o kit, que pode ficar ao lado (`../kit-ecossistema`).
+### ✅ 2.10 Estrutura do repositório
+O módulo estava na subpasta `radar-vagas-m3/`, mas o enunciado pede README, `CHECKLIST.md`, `saidas/`, `casos_teste/` e `relatorio/` na raiz, e o `carreira-checar-entrega` rodado na raiz dava 11 ❌. O conteúdo foi movido para a raiz (`git mv`, o histórico se mantém). Agora o conferidor na raiz dá tudo ✅, exceto o aviso do checklist. A cópia do kit continua em `kit-ecossistema/`, só como referência: `carreira-checar-entrega radar_vagas --kit kit-ecossistema`.
+- Quem já tinha o `.venv` dentro de `radar-vagas-m3/` precisa recriá-lo na raiz (passo 1 do README).
+- O README foi atualizado: a seção "Estado desta entrega" ainda dizia 26 testes e saídas sem modelo.
 
 ### 💡 2.11 Pendências da entrega
 - ~~`relatorio/relatorio.pdf` é uma prévia que não foi compilada pelo Typst.~~ Feito, ver 2.13.
 - `CHECKLIST.md` tem 6 de 40 itens marcados e nenhum responsável.
 - O código está muito compactado (várias instruções por linha). Na arguição, todos precisam explicar partes que não escreveram, então vale reformatar.
 
-### 💡 2.12 O explicador mistura requisitos de vagas diferentes
+### ✅ 2.12 O explicador mistura requisitos de vagas diferentes
 - **O que acontece:** testando pela API do AgentOS com o exemplo de 3 vagas da f01 (vf01, vx01, vx02), a pergunta "por que a vx02 ficou com nota menor?" teve a nota certa (38), mas citou Power BI, Apache Airflow e DAX como problemas da vx02. Esses requisitos são da vf01 e da vx01.
 - **Causa:** o agente chamou só a tool `resumo`, que não traz os requisitos de cada vaga, e completou o resto por conta própria.
-- **Proposta:** na instrução do explicador, exigir chamar `ver_vaga` antes de explicar uma vaga específica. Ainda não foi feito.
+- **Correção:** a instrução do explicador (`src/radar_vagas/agno_runtime.py`) agora diz que o resumo não traz requisitos e exige `ver_vaga` para cada vaga explicada ou comparada; se a pergunta não diz com qual vaga comparar, usa a recomendada.
+- **Teste:** "por que a vx02 ficou com nota menor?" e "por que a vx01 ficou abaixo da vf01?" pela API do AgentOS. O agente chamou `ver_vaga` nas duas vagas e os requisitos citados batem com o JSON. Cada pergunta usou cerca de 7.200 a 7.900 tokens, perto do limite de 8 mil por minuto da camada gratuita.
 - Está no relatório, na análise de falhas.
 
 ### ✅ 2.13 Relatório Typst atualizado e compilado
